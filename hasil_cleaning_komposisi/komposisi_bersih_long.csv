@@ -1,0 +1,3358 @@
+﻿transaction_id,produk_clean,brand_clean,item
+T0001,Roti Tawar,Sari Roti,tepung terigu
+T0001,Roti Tawar,Sari Roti,ragi
+T0001,Roti Tawar,Sari Roti,gula
+T0001,Roti Tawar,Sari Roti,garam
+T0001,Roti Tawar,Sari Roti,air
+T0001,Roti Tawar,Sari Roti,lemak roti
+T0001,Roti Tawar,Sari Roti,pengemulsi
+T0001,Roti Tawar,Sari Roti,kalsium propionat
+T0002,Susu Uht,Ultra Milk,susu sapi
+T0002,Susu Uht,Ultra Milk,vitamin
+T0002,Susu Uht,Ultra Milk,kalsium
+T0002,Susu Uht,Ultra Milk,fosfor
+T0003,Minuman Teh,Teh Kotak,air
+T0003,Minuman Teh,Teh Kotak,gula
+T0003,Minuman Teh,Teh Kotak,teh
+T0003,Minuman Teh,Teh Kotak,vitamin
+T0004,Mie Instan,Indomie,tepung terigu
+T0004,Mie Instan,Indomie,minyak nabati
+T0004,Mie Instan,Indomie,garam
+T0004,Mie Instan,Indomie,tepung tapioka
+T0004,Mie Instan,Indomie,penguat rasa
+T0004,Mie Instan,Indomie,gula
+T0004,Mie Instan,Indomie,mineral
+T0005,Sosis Sapi,So Nice,air
+T0005,Sosis Sapi,So Nice,daging sapi
+T0005,Sosis Sapi,So Nice,tepung tapioka
+T0005,Sosis Sapi,So Nice,gula
+T0005,Sosis Sapi,So Nice,garam
+T0006,Cokelat,Silver Queen,gula
+T0006,Cokelat,Silver Queen,kacang
+T0006,Cokelat,Silver Queen,susu bubuk
+T0006,Cokelat,Silver Queen,kakao
+T0006,Cokelat,Silver Queen,minyak nabati
+T0007,Roti Gandum,Myroti,tepung terigu
+T0007,Roti Gandum,Myroti,air
+T0007,Roti Gandum,Myroti,tepung gandum
+T0007,Roti Gandum,Myroti,gula
+T0007,Roti Gandum,Myroti,margarin ragi
+T0007,Roti Gandum,Myroti,garam
+T0007,Roti Gandum,Myroti,pengemulsi
+T0007,Roti Gandum,Myroti,whey bubuk
+T0007,Roti Gandum,Myroti,kalsium propionat
+T0007,Roti Gandum,Myroti,ekstrat malt
+T0008,Kopi Instan,Kapal Api,gula
+T0008,Kopi Instan,Kapal Api,krimer nabati
+T0008,Kopi Instan,Kapal Api,kopi instan
+T0009,Biskuit,Roma Kelapa,tepung terigu
+T0009,Biskuit,Roma Kelapa,gula
+T0009,Biskuit,Roma Kelapa,minyak nabati
+T0009,Biskuit,Roma Kelapa,tepung tapioka
+T0009,Biskuit,Roma Kelapa,whey bubuk
+T0009,Biskuit,Roma Kelapa,kelapa genjah
+T0009,Biskuit,Roma Kelapa,kalsium karbonat
+T0010,Minuman Isotonik,Pocari Sweat,air
+T0010,Minuman Isotonik,Pocari Sweat,gula
+T0010,Minuman Isotonik,Pocari Sweat,pengatur keasaman
+T0010,Minuman Isotonik,Pocari Sweat,garam
+T0010,Minuman Isotonik,Pocari Sweat,kalium klorida
+T0010,Minuman Isotonik,Pocari Sweat,kalsium laktat
+T0010,Minuman Isotonik,Pocari Sweat,magnesium karbonat
+T0010,Minuman Isotonik,Pocari Sweat,perisa
+T0011,Snack Jagung,Momogi,jagung
+T0011,Snack Jagung,Momogi,minyak nabati
+T0011,Snack Jagung,Momogi,gula
+T0011,Snack Jagung,Momogi,susu bubuk
+T0011,Snack Jagung,Momogi,garam
+T0011,Snack Jagung,Momogi,penguat rasa
+T0011,Snack Jagung,Momogi,pewarna makanan
+T0012,Sereal,Energen,gula
+T0012,Sereal,Energen,krimer nabati
+T0012,Sereal,Energen,tepung terigu
+T0012,Sereal,Energen,susu bubuk
+T0012,Sereal,Energen,oat
+T0012,Sereal,Energen,jagung
+T0012,Sereal,Energen,telur
+T0012,Sereal,Energen,ekstrak malt
+T0012,Sereal,Energen,garam
+T0012,Sereal,Energen,vitamin
+T0013,Saus Sambal,Abc,cabai
+T0013,Saus Sambal,Abc,gula
+T0013,Saus Sambal,Abc,air
+T0013,Saus Sambal,Abc,garam
+T0013,Saus Sambal,Abc,bawang putih
+T0013,Saus Sambal,Abc,pati modifikasi
+T0013,Saus Sambal,Abc,pengatur keasaman
+T0013,Saus Sambal,Abc,natrium benzoat
+T0014,Minuman Serbuk,Marimas,gula
+T0014,Minuman Serbuk,Marimas,pengatur keasaman
+T0014,Minuman Serbuk,Marimas,pemanis buatan
+T0014,Minuman Serbuk,Marimas,aspartam
+T0014,Minuman Serbuk,Marimas,siklamat
+T0014,Minuman Serbuk,Marimas,ekstrak buah
+T0014,Minuman Serbuk,Marimas,pewarna makanan
+T0015,Margarin,Blue Band,minyak nabati
+T0015,Margarin,Blue Band,air
+T0015,Margarin,Blue Band,garam
+T0015,Margarin,Blue Band,pengemulsi
+T0015,Margarin,Blue Band,vitamin
+T0015,Margarin,Blue Band,antioksidan
+T0016,Wafer,Beng-Beng,glukosa
+T0016,Wafer,Beng-Beng,gula
+T0016,Wafer,Beng-Beng,susu bubuk
+T0016,Wafer,Beng-Beng,tepung terigu
+T0016,Wafer,Beng-Beng,minyak nabati
+T0016,Wafer,Beng-Beng,lemak kakao
+T0016,Wafer,Beng-Beng,kakao massa
+T0016,Wafer,Beng-Beng,sereal
+T0016,Wafer,Beng-Beng,pengemulsi
+T0017,Keripik Kentang,Chitato,kentang
+T0017,Keripik Kentang,Chitato,minyak kelapa sawit
+T0017,Keripik Kentang,Chitato,bumbu rasa sapi panggang
+T0017,Keripik Kentang,Chitato,penguat rasa
+T0017,Keripik Kentang,Chitato,msg
+T0017,Keripik Kentang,Chitato,garam
+T0017,Keripik Kentang,Chitato,susu bubuk
+T0018,Minuman Energi,Extra Joss,gula
+T0018,Minuman Energi,Extra Joss,pengatur keasaman
+T0018,Minuman Energi,Extra Joss,vitamin
+T0018,Minuman Energi,Extra Joss,ekstrak ginseng
+T0018,Minuman Energi,Extra Joss,royal jelly
+T0018,Minuman Energi,Extra Joss,pemanis buatan
+T0018,Minuman Energi,Extra Joss,aspartam
+T0018,Minuman Energi,Extra Joss,acesulfame-k
+T0019,Penyedap Rasa,Masako Sapi,garam
+T0019,Penyedap Rasa,Masako Sapi,gula
+T0019,Penyedap Rasa,Masako Sapi,penguat rasa
+T0019,Penyedap Rasa,Masako Sapi,msg
+T0019,Penyedap Rasa,Masako Sapi,disodium inosinat
+T0019,Penyedap Rasa,Masako Sapi,disodium guanilat
+T0019,Penyedap Rasa,Masako Sapi,ekstrak daging sapi
+T0019,Penyedap Rasa,Masako Sapi,lemak sapi
+T0019,Penyedap Rasa,Masako Sapi,rempah-rempah
+T0019,Penyedap Rasa,Masako Sapi,bawang merah
+T0020,Kecap Manis,Abc,gula
+T0020,Kecap Manis,Abc,ekstrak kedelai
+T0020,Kecap Manis,Abc,air
+T0020,Kecap Manis,Abc,garam
+T0020,Kecap Manis,Abc,natrium benzoat
+T0021,Keripik Singkong,Kusuka,singkong
+T0021,Keripik Singkong,Kusuka,minyak kelapa sawit
+T0021,Keripik Singkong,Kusuka,garam
+T0021,Keripik Singkong,Kusuka,gula
+T0021,Keripik Singkong,Kusuka,msg
+T0021,Keripik Singkong,Kusuka,bumbu rasa keju
+T0022,Susu Kental Manis,Frisian Flag,gula
+T0022,Susu Kental Manis,Frisian Flag,susu sapi
+T0022,Susu Kental Manis,Frisian Flag,minyak nabati
+T0022,Susu Kental Manis,Frisian Flag,whey bubuk
+T0022,Susu Kental Manis,Frisian Flag,susu bubuk skim
+T0022,Susu Kental Manis,Frisian Flag,maltodekstrin
+T0022,Susu Kental Manis,Frisian Flag,vitamin
+T0022,Susu Kental Manis,Frisian Flag,mineral
+T0023,Jus Buah Kemasan,Buavita Jeruk,air
+T0023,Jus Buah Kemasan,Buavita Jeruk,konsentrat jeruk
+T0023,Jus Buah Kemasan,Buavita Jeruk,gula
+T0023,Jus Buah Kemasan,Buavita Jeruk,vitamin
+T0023,Jus Buah Kemasan,Buavita Jeruk,perisa
+T0024,Biskuit Gandum,Belvita,tepung gandum
+T0024,Biskuit Gandum,Belvita,tepung terigu
+T0024,Biskuit Gandum,Belvita,gula
+T0024,Biskuit Gandum,Belvita,minyak nabati
+T0024,Biskuit Gandum,Belvita,oat
+T0024,Biskuit Gandum,Belvita,susu bubuk
+T0024,Biskuit Gandum,Belvita,pengembang
+T0024,Biskuit Gandum,Belvita,garam
+T0024,Biskuit Gandum,Belvita,lesitin kedelai
+T0025,Permen Mint,Mentos,gula
+T0025,Permen Mint,Mentos,sirup glukosa
+T0025,Permen Mint,Mentos,minyak kelapa hidrogenasi
+T0025,Permen Mint,Mentos,pati jagung
+T0025,Permen Mint,Mentos,garam
+T0025,Permen Mint,Mentos,pengental
+T0025,Permen Mint,Mentos,perisa
+T0026,Sarden Kaleng,Abc,ikan sarden
+T0026,Sarden Kaleng,Abc,saus tomat
+T0026,Sarden Kaleng,Abc,garam
+T0026,Sarden Kaleng,Abc,gula
+T0026,Sarden Kaleng,Abc,bawang putih
+T0026,Sarden Kaleng,Abc,bawang merah
+T0026,Sarden Kaleng,Abc,cabai
+T0027,Bubur Instan,Super Bubur,beras
+T0027,Bubur Instan,Super Bubur,garam
+T0027,Bubur Instan,Super Bubur,gula
+T0027,Bubur Instan,Super Bubur,penguat rasa
+T0027,Bubur Instan,Super Bubur,ekstrak ayam
+T0027,Bubur Instan,Super Bubur,bawang goreng
+T0027,Bubur Instan,Super Bubur,sayuran kering
+T0027,Bubur Instan,Super Bubur,kerupuk
+T0028,Wafer Cokelat,Kitkat,gula
+T0028,Wafer Cokelat,Kitkat,susu bubuk
+T0028,Wafer Cokelat,Kitkat,tepung terigu
+T0028,Wafer Cokelat,Kitkat,lemak kakao
+T0028,Wafer Cokelat,Kitkat,kakao massa
+T0028,Wafer Cokelat,Kitkat,minyak nabati
+T0028,Wafer Cokelat,Kitkat,lesitin kedelai
+T0028,Wafer Cokelat,Kitkat,ragi
+T0029,Minuman Cokelat,Milo,ekstrak malt
+T0029,Minuman Cokelat,Milo,barli
+T0029,Minuman Cokelat,Milo,susu bubuk skim
+T0029,Minuman Cokelat,Milo,gula
+T0029,Minuman Cokelat,Milo,minyak nabati
+T0029,Minuman Cokelat,Milo,bubuk kakao
+T0029,Minuman Cokelat,Milo,mineral
+T0029,Minuman Cokelat,Milo,vitamin
+T0030,Kacang Atom,Garuda,kacang tanah
+T0030,Kacang Atom,Garuda,tepung tapioka
+T0030,Kacang Atom,Garuda,minyak nabati
+T0030,Kacang Atom,Garuda,gula
+T0030,Kacang Atom,Garuda,garam
+T0030,Kacang Atom,Garuda,bawang putih
+T0030,Kacang Atom,Garuda,msg
+T0031,Teh Celup,Sariwangi,teh hitam
+T0032,Santan Kemasan,Kara,ekstrak santan kelapa
+T0032,Santan Kemasan,Kara,air
+T0032,Santan Kemasan,Kara,penstabil
+T0033,Mayonais,Kewpie,minyak kedelai
+T0033,Mayonais,Kewpie,telur
+T0033,Mayonais,Kewpie,cuka
+T0033,Mayonais,Kewpie,air
+T0033,Mayonais,Kewpie,gula
+T0033,Mayonais,Kewpie,garam
+T0033,Mayonais,Kewpie,msg
+T0034,Air Mineral,Aqua,mineral
+T0035,Biskuit Cokelat,Oreo,tepung terigu
+T0035,Biskuit Cokelat,Oreo,gula
+T0035,Biskuit Cokelat,Oreo,minyak nabati
+T0035,Biskuit Cokelat,Oreo,cokelat
+T0035,Biskuit Cokelat,Oreo,fruktosa
+T0035,Biskuit Cokelat,Oreo,pati jagung
+T0035,Biskuit Cokelat,Oreo,garam
+T0035,Biskuit Cokelat,Oreo,pengemulsi
+T0035,Biskuit Cokelat,Oreo,lesitin kedelai
+T0035,Biskuit Cokelat,Oreo,perisa
+T0036,Mie Instan Sehat,Lemonilo,tepung terigu
+T0036,Mie Instan Sehat,Lemonilo,tepung mocaf
+T0036,Mie Instan Sehat,Lemonilo,bayam
+T0036,Mie Instan Sehat,Lemonilo,garam
+T0036,Mie Instan Sehat,Lemonilo,bawang putih
+T0036,Mie Instan Sehat,Lemonilo,bubuk kaldu ayam
+T0036,Mie Instan Sehat,Lemonilo,bumbu rempah
+T0037,Keripik Kentang,Piattos,tepung kentang
+T0037,Keripik Kentang,Piattos,minyak nabati
+T0037,Keripik Kentang,Piattos,tepung tapioka
+T0037,Keripik Kentang,Piattos,bumbu rasa sapi panggang
+T0037,Keripik Kentang,Piattos,msg
+T0037,Keripik Kentang,Piattos,gula
+T0037,Keripik Kentang,Piattos,garam
+T0038,Yogurt Drink,Cimory,air
+T0038,Yogurt Drink,Cimory,gula
+T0038,Yogurt Drink,Cimory,susu bubuk full cream
+T0038,Yogurt Drink,Cimory,susu bubuk skim
+T0038,Yogurt Drink,Cimory,penstabil
+T0038,Yogurt Drink,Cimory,konsentrat buah
+T0038,Yogurt Drink,Cimory,kultur bakteri
+T0039,Keju Cheddar,Kraft,keju cheddar
+T0039,Keju Cheddar,Kraft,air
+T0039,Keju Cheddar,Kraft,padatan susu
+T0039,Keju Cheddar,Kraft,minyak nabati
+T0039,Keju Cheddar,Kraft,pengemulsi
+T0039,Keju Cheddar,Kraft,pati jagung
+T0039,Keju Cheddar,Kraft,garam
+T0039,Keju Cheddar,Kraft,pengatur keasaman
+T0040,Teh Kemasan,Teh Botol Sosro,air
+T0040,Teh Kemasan,Teh Botol Sosro,gula
+T0040,Teh Kemasan,Teh Botol Sosro,ekstrak teh melati
+T0041,Susu Fermentasi,Yakult,air
+T0041,Susu Fermentasi,Yakult,gula
+T0041,Susu Fermentasi,Yakult,susu bubuk skim
+T0041,Susu Fermentasi,Yakult,dekstrosa
+T0041,Susu Fermentasi,Yakult,perisa
+T0041,Susu Fermentasi,Yakult,kultur bakteri l casei shirota strain
+T0042,Kopi Botol,Good Day,air
+T0042,Kopi Botol,Good Day,gula
+T0042,Kopi Botol,Good Day,kopi instan
+T0042,Kopi Botol,Good Day,krimer nabati
+T0042,Kopi Botol,Good Day,susu bubuk skim
+T0042,Kopi Botol,Good Day,bubuk kakao
+T0042,Kopi Botol,Good Day,perisa
+T0043,Minuman Vitamin,You C1000,gula
+T0043,Minuman Vitamin,You C1000,fruktosa
+T0043,Minuman Vitamin,You C1000,sari buah jeruk
+T0043,Minuman Vitamin,You C1000,vitamin
+T0043,Minuman Vitamin,You C1000,beta karoten
+T0043,Minuman Vitamin,You C1000,air
+T0044,Selai Buah,Morin,gula
+T0044,Selai Buah,Morin,buah stroberi
+T0044,Selai Buah,Morin,pengental
+T0044,Selai Buah,Morin,pengatur keasaman
+T0044,Selai Buah,Morin,natrium benzoat
+T0044,Selai Buah,Morin,pewarna makanan
+T0045,Keripik Singkong,Qtela,singkong
+T0045,Keripik Singkong,Qtela,minyak kelapa sawit
+T0045,Keripik Singkong,Qtela,bumbu rasa barbeque
+T0045,Keripik Singkong,Qtela,msg
+T0045,Keripik Singkong,Qtela,disodium inosinat
+T0045,Keripik Singkong,Qtela,disodium guanilat
+T0046,Permen Kopi,Kopiko,gula
+T0046,Permen Kopi,Kopiko,glukosa
+T0046,Permen Kopi,Kopiko,minyak nabati
+T0046,Permen Kopi,Kopiko,ekstrak kopi
+T0046,Permen Kopi,Kopiko,mentega
+T0046,Permen Kopi,Kopiko,lesitin kedelai
+T0046,Permen Kopi,Kopiko,pewarna makanan
+T0046,Permen Kopi,Kopiko,garam
+T0047,Cokelat Susu,Cadbury,gula
+T0047,Cokelat Susu,Cadbury,padatan susu
+T0047,Cokelat Susu,Cadbury,lemak kakao
+T0047,Cokelat Susu,Cadbury,kakao massa
+T0047,Cokelat Susu,Cadbury,minyak nabati
+T0047,Cokelat Susu,Cadbury,pengemulsi
+T0047,Cokelat Susu,Cadbury,lesitin kedelai
+T0047,Cokelat Susu,Cadbury,pgpr
+T0047,Cokelat Susu,Cadbury,perisa
+T0048,Tepung Bumbu,Sajiku,tepung tapioka
+T0048,Tepung Bumbu,Sajiku,tepung gandum
+T0048,Tepung Bumbu,Sajiku,garam
+T0048,Tepung Bumbu,Sajiku,penguat rasa
+T0048,Tepung Bumbu,Sajiku,msg
+T0048,Tepung Bumbu,Sajiku,bawang putih
+T0048,Tepung Bumbu,Sajiku,merica
+T0048,Tepung Bumbu,Sajiku,bawang merah
+T0048,Tepung Bumbu,Sajiku,bubuk kari
+T0049,Sosis Siap Makan,Kanzler Singles,daging ayam
+T0049,Sosis Siap Makan,Kanzler Singles,daging sapi
+T0049,Sosis Siap Makan,Kanzler Singles,air
+T0049,Sosis Siap Makan,Kanzler Singles,tepung tapioka
+T0049,Sosis Siap Makan,Kanzler Singles,protein kedelai
+T0049,Sosis Siap Makan,Kanzler Singles,bumbu sosis
+T0049,Sosis Siap Makan,Kanzler Singles,pengental
+T0049,Sosis Siap Makan,Kanzler Singles,garam
+T0050,Es Krim,Paddle Pop,air
+T0050,Es Krim,Paddle Pop,gula
+T0050,Es Krim,Paddle Pop,padatan susu
+T0050,Es Krim,Paddle Pop,susu bubuk skim
+T0050,Es Krim,Paddle Pop,whey
+T0050,Es Krim,Paddle Pop,minyak nabati
+T0050,Es Krim,Paddle Pop,sirup glukosa
+T0050,Es Krim,Paddle Pop,penstabil
+T0050,Es Krim,Paddle Pop,pengemulsi
+T0050,Es Krim,Paddle Pop,perisa
+T0051,Minuman Soda,Coca-Cola,air
+T0051,Minuman Soda,Coca-Cola,gula
+T0051,Minuman Soda,Coca-Cola,pewarna makanan
+T0051,Minuman Soda,Coca-Cola,pengatur keasaman
+T0051,Minuman Soda,Coca-Cola,konsentrat kola
+T0051,Minuman Soda,Coca-Cola,kafein
+T0052,Selai Cokelat,Nutella,gula
+T0052,Selai Cokelat,Nutella,minyak nabati
+T0052,Selai Cokelat,Nutella,palma
+T0052,Selai Cokelat,Nutella,hazelnut
+T0052,Selai Cokelat,Nutella,susu bubuk skim
+T0052,Selai Cokelat,Nutella,bubuk kakao
+T0052,Selai Cokelat,Nutella,lesitin kedelai
+T0052,Selai Cokelat,Nutella,vanilin
+T0053,Roti Panggang,Aoka,tepung terigu
+T0053,Roti Panggang,Aoka,isian rasa
+T0053,Roti Panggang,Aoka,susukeju
+T0053,Roti Panggang,Aoka,air
+T0053,Roti Panggang,Aoka,gula
+T0053,Roti Panggang,Aoka,susu uht
+T0053,Roti Panggang,Aoka,margarin
+T0053,Roti Panggang,Aoka,ragi
+T0053,Roti Panggang,Aoka,sorbitol
+T0053,Roti Panggang,Aoka,garam
+T0054,Susu Cair,Indomilk,susu sapi
+T0054,Susu Cair,Indomilk,air
+T0054,Susu Cair,Indomilk,gula
+T0054,Susu Cair,Indomilk,susu bubuk skim
+T0054,Susu Cair,Indomilk,lemak susu
+T0054,Susu Cair,Indomilk,penstabil
+T0054,Susu Cair,Indomilk,perisa
+T0054,Susu Cair,Indomilk,vitamin
+T0055,Biskuit Choco Chip,Good Time,tepung terigu
+T0055,Biskuit Choco Chip,Good Time,cokelat
+T0055,Biskuit Choco Chip,Good Time,margarin
+T0055,Biskuit Choco Chip,Good Time,gula
+T0055,Biskuit Choco Chip,Good Time,mentega
+T0055,Biskuit Choco Chip,Good Time,fruktosa
+T0055,Biskuit Choco Chip,Good Time,telur
+T0055,Biskuit Choco Chip,Good Time,garam
+T0055,Biskuit Choco Chip,Good Time,pengembang
+T0055,Biskuit Choco Chip,Good Time,perisa
+T0056,Wafer Hazelnut,Loacker,tepung gandum
+T0056,Wafer Hazelnut,Loacker,minyak kelapa
+T0056,Wafer Hazelnut,Loacker,sirup glukosa
+T0056,Wafer Hazelnut,Loacker,gula
+T0056,Wafer Hazelnut,Loacker,hazelnut
+T0056,Wafer Hazelnut,Loacker,whey bubuk
+T0056,Wafer Hazelnut,Loacker,susu bubuk skim
+T0056,Wafer Hazelnut,Loacker,tepung kedelai
+T0057,Kacang Kulit,Dua Kelinci,kacang tanah
+T0057,Kacang Kulit,Dua Kelinci,garam
+T0058,Oatmeal,Quaker Oats,100 oat utuh
+T0058,Oatmeal,Quaker Oats,tepung gandum
+T0059,Madu Murni,Madu Tj,100 madu
+T0060,Sirup,Marjan,gula
+T0060,Sirup,Marjan,air
+T0060,Sirup,Marjan,perisa
+T0060,Sirup,Marjan,pengatur keasaman
+T0060,Sirup,Marjan,pewarna makanan
+T0061,Saus Tiram,Saori,air
+T0061,Saus Tiram,Saori,gula
+T0061,Saus Tiram,Saori,ekstrak tiram
+T0061,Saus Tiram,Saori,garam
+T0061,Saus Tiram,Saori,pengental
+T0061,Saus Tiram,Saori,protein kedelai terhidrolisis
+T0061,Saus Tiram,Saori,penguat rasa
+T0061,Saus Tiram,Saori,pewarna makanan
+T0062,Jeli Serbuk,Nutrijell,karagenan
+T0062,Jeli Serbuk,Nutrijell,konnyaku bubuk
+T0062,Jeli Serbuk,Nutrijell,serat pangan
+T0062,Jeli Serbuk,Nutrijell,gula
+T0062,Jeli Serbuk,Nutrijell,kalsium
+T0062,Jeli Serbuk,Nutrijell,vitamin
+T0062,Jeli Serbuk,Nutrijell,perisa
+T0063,Sambal Tabur,Boncabe,cabai
+T0063,Sambal Tabur,Boncabe,bawang merah
+T0063,Sambal Tabur,Boncabe,bawang putih
+T0063,Sambal Tabur,Boncabe,garam
+T0063,Sambal Tabur,Boncabe,gula
+T0063,Sambal Tabur,Boncabe,penguat rasa
+T0063,Sambal Tabur,Boncabe,msg
+T0063,Sambal Tabur,Boncabe,minyak nabati
+T0064,Minuman Isotonik,Mizone,air
+T0064,Minuman Isotonik,Mizone,fruktosa
+T0064,Minuman Isotonik,Mizone,gula
+T0064,Minuman Isotonik,Mizone,pengatur keasaman
+T0064,Minuman Isotonik,Mizone,elektrolit
+T0064,Minuman Isotonik,Mizone,garam
+T0064,Minuman Isotonik,Mizone,kalium klorida
+T0064,Minuman Isotonik,Mizone,magnesium sulfat
+T0064,Minuman Isotonik,Mizone,vitamin
+T0064,Minuman Isotonik,Mizone,perisa
+T0065,Keripik Jagung,Happytos,jagung utuh
+T0065,Keripik Jagung,Happytos,minyak kelapa sawit
+T0065,Keripik Jagung,Happytos,bumbu rasa jagung bakar
+T0065,Keripik Jagung,Happytos,msg
+T0065,Keripik Jagung,Happytos,gula
+T0065,Keripik Jagung,Happytos,garam
+T0066,Kornet Sapi,Pronas,daging sapi
+T0066,Kornet Sapi,Pronas,air
+T0066,Kornet Sapi,Pronas,tepung tapioka
+T0066,Kornet Sapi,Pronas,protein kedelai
+T0066,Kornet Sapi,Pronas,garam
+T0066,Kornet Sapi,Pronas,gula
+T0066,Kornet Sapi,Pronas,bumbu-bumbu
+T0066,Kornet Sapi,Pronas,penguat rasa
+T0066,Kornet Sapi,Pronas,msg
+T0066,Kornet Sapi,Pronas,natrium nitrit
+T0067,Keju Lembaran,Emina Cheese,keju cheddar
+T0067,Keju Lembaran,Emina Cheese,air
+T0067,Keju Lembaran,Emina Cheese,pengemulsi
+T0067,Keju Lembaran,Emina Cheese,pengatur keasaman
+T0067,Keju Lembaran,Emina Cheese,susu bubuk skim
+T0067,Keju Lembaran,Emina Cheese,mentega
+T0067,Keju Lembaran,Emina Cheese,pati modifikasi
+T0067,Keju Lembaran,Emina Cheese,garam
+T0068,Sari Kacang Hijau,Ultra Jaya,sari kacang hijau
+T0068,Sari Kacang Hijau,Ultra Jaya,gula merah
+T0068,Sari Kacang Hijau,Ultra Jaya,jahe
+T0068,Sari Kacang Hijau,Ultra Jaya,air
+T0068,Sari Kacang Hijau,Ultra Jaya,gula
+T0068,Sari Kacang Hijau,Ultra Jaya,penstabil
+T0068,Sari Kacang Hijau,Ultra Jaya,garam
+T0069,Air Kelapa Kemasan,Hydro Coco,air kelapa
+T0069,Air Kelapa Kemasan,Hydro Coco,gula
+T0069,Air Kelapa Kemasan,Hydro Coco,pengatur keasaman
+T0069,Air Kelapa Kemasan,Hydro Coco,perisa
+T0070,Wafer Stick,Astor,gula
+T0070,Wafer Stick,Astor,tepung terigu
+T0070,Wafer Stick,Astor,minyak nabati
+T0070,Wafer Stick,Astor,cokelat
+T0070,Wafer Stick,Astor,susu bubuk
+T0070,Wafer Stick,Astor,tepung tapioka
+T0070,Wafer Stick,Astor,pewarna makanan
+T0070,Wafer Stick,Astor,lesitin kedelai
+T0070,Wafer Stick,Astor,garam
+T0070,Wafer Stick,Astor,perisa
+T0071,Snack Cokelat,Kinder Joy,gula
+T0071,Snack Cokelat,Kinder Joy,minyak nabati
+T0071,Snack Cokelat,Kinder Joy,susu bubuk skim
+T0071,Snack Cokelat,Kinder Joy,bubuk kakao
+T0071,Snack Cokelat,Kinder Joy,tepung terigu
+T0071,Snack Cokelat,Kinder Joy,mentega kakao
+T0071,Snack Cokelat,Kinder Joy,kakao massa
+T0071,Snack Cokelat,Kinder Joy,lesitin kedelai
+T0071,Snack Cokelat,Kinder Joy,vanilin
+T0072,Permen Karet,Happydent,gum base
+T0072,Permen Karet,Happydent,pemanis
+T0072,Permen Karet,Happydent,sorbitol
+T0072,Permen Karet,Happydent,maltitol
+T0072,Permen Karet,Happydent,xylitol
+T0072,Permen Karet,Happydent,perisa
+T0072,Permen Karet,Happydent,pengental
+T0072,Permen Karet,Happydent,pelapis
+T0072,Permen Karet,Happydent,kalsium karbonat
+T0072,Permen Karet,Happydent,aspartam
+T0073,Margarin,Palmia,minyak nabati
+T0073,Margarin,Palmia,air
+T0073,Margarin,Palmia,garam
+T0073,Margarin,Palmia,pengemulsi
+T0073,Margarin,Palmia,vitamin
+T0073,Margarin,Palmia,antioksidan
+T0073,Margarin,Palmia,bha
+T0073,Margarin,Palmia,bht
+T0073,Margarin,Palmia,pewarna makanan
+T0074,Bubuk Cokelat,Chocolatos,gula
+T0074,Bubuk Cokelat,Chocolatos,krimer nabati
+T0074,Bubuk Cokelat,Chocolatos,bubuk kakao
+T0074,Bubuk Cokelat,Chocolatos,susu bubuk
+T0074,Bubuk Cokelat,Chocolatos,pati jagung
+T0074,Bubuk Cokelat,Chocolatos,garam
+T0074,Bubuk Cokelat,Chocolatos,perisa
+T0074,Bubuk Cokelat,Chocolatos,pemanis buatan
+T0074,Bubuk Cokelat,Chocolatos,sukralosa
+T0075,Sereal Bintang,Honey Stars,sereal
+T0075,Sereal Bintang,Honey Stars,tepung gandum
+T0075,Sereal Bintang,Honey Stars,semolina jagung
+T0075,Sereal Bintang,Honey Stars,gula
+T0075,Sereal Bintang,Honey Stars,sirup glukosa
+T0075,Sereal Bintang,Honey Stars,madu
+T0075,Sereal Bintang,Honey Stars,minyak nabati
+T0075,Sereal Bintang,Honey Stars,mineral
+T0075,Sereal Bintang,Honey Stars,vitamin
+T0075,Sereal Bintang,Honey Stars,pewarna makanan
+T0076,Krimer Kental Manis,Carnation,gula
+T0076,Krimer Kental Manis,Carnation,minyak nabati
+T0076,Krimer Kental Manis,Carnation,whey bubuk
+T0076,Krimer Kental Manis,Carnation,susu bubuk skim
+T0076,Krimer Kental Manis,Carnation,maltodekstrin
+T0076,Krimer Kental Manis,Carnation,penstabil
+T0076,Krimer Kental Manis,Carnation,vitamin
+T0077,Yogurt Squeeze,Cimory,susu sapi
+T0077,Yogurt Squeeze,Cimory,air
+T0077,Yogurt Squeeze,Cimory,gula
+T0077,Yogurt Squeeze,Cimory,buah
+T0077,Yogurt Squeeze,Cimory,susu bubuk full cream
+T0077,Yogurt Squeeze,Cimory,penstabil
+T0077,Yogurt Squeeze,Cimory,kultur bakteri
+T0077,Yogurt Squeeze,Cimory,lactobacillus bulgaricus
+T0078,Susu Bubuk,Dancow,susu sapi
+T0078,Susu Bubuk,Dancow,susu bubuk skim
+T0078,Susu Bubuk,Dancow,minyak nabati
+T0078,Susu Bubuk,Dancow,gula
+T0078,Susu Bubuk,Dancow,serat pangan
+T0078,Susu Bubuk,Dancow,mineral
+T0078,Susu Bubuk,Dancow,vitamin
+T0078,Susu Bubuk,Dancow,lesitin kedelai
+T0079,Cookies Gandum,Quaker Cookies,tepung gandum
+T0079,Cookies Gandum,Quaker Cookies,oat
+T0079,Cookies Gandum,Quaker Cookies,gula
+T0079,Cookies Gandum,Quaker Cookies,minyak nabati
+T0079,Cookies Gandum,Quaker Cookies,cokelat
+T0079,Cookies Gandum,Quaker Cookies,fruktosa
+T0079,Cookies Gandum,Quaker Cookies,pengembang
+T0079,Cookies Gandum,Quaker Cookies,garam
+T0079,Cookies Gandum,Quaker Cookies,perisa
+T0080,Minuman Energi,Kratingdaeng,air
+T0080,Minuman Energi,Kratingdaeng,gula
+T0080,Minuman Energi,Kratingdaeng,kafein
+T0080,Minuman Energi,Kratingdaeng,taurin
+T0080,Minuman Energi,Kratingdaeng,inositol
+T0080,Minuman Energi,Kratingdaeng,vitamin
+T0080,Minuman Energi,Kratingdaeng,pewarna makanan
+T0080,Minuman Energi,Kratingdaeng,perisa
+T0081,Mie Instan Cup,Pop Mie,tepung terigu
+T0081,Mie Instan Cup,Pop Mie,minyak nabati
+T0081,Mie Instan Cup,Pop Mie,garam
+T0081,Mie Instan Cup,Pop Mie,bumbu rasa ayambaso
+T0081,Mie Instan Cup,Pop Mie,sayuran kering
+T0081,Mie Instan Cup,Pop Mie,cabai
+T0081,Mie Instan Cup,Pop Mie,penguat rasa
+T0081,Mie Instan Cup,Pop Mie,msg
+T0081,Mie Instan Cup,Pop Mie,pewarna makanan
+T0082,Minuman Nata De Coco,Mogu Mogu,air
+T0082,Minuman Nata De Coco,Mogu Mogu,nata de coco
+T0082,Minuman Nata De Coco,Mogu Mogu,fruktosa
+T0082,Minuman Nata De Coco,Mogu Mogu,gula
+T0082,Minuman Nata De Coco,Mogu Mogu,pengatur keasaman
+T0082,Minuman Nata De Coco,Mogu Mogu,perisa
+T0082,Minuman Nata De Coco,Mogu Mogu,natrium benzoat
+T0083,Sosis Sapi,Kanzler,daging sapi
+T0083,Sosis Sapi,Kanzler,air
+T0083,Sosis Sapi,Kanzler,protein kedelai
+T0083,Sosis Sapi,Kanzler,garam
+T0083,Sosis Sapi,Kanzler,bumbu-bumbu
+T0083,Sosis Sapi,Kanzler,msg
+T0083,Sosis Sapi,Kanzler,penstabil
+T0083,Sosis Sapi,Kanzler,antioksidan
+T0083,Sosis Sapi,Kanzler,natrium nitrit
+T0084,Mi Instan Goreng,Indomie,tepung terigu
+T0084,Mi Instan Goreng,Indomie,minyak nabati
+T0084,Mi Instan Goreng,Indomie,garam
+T0084,Mi Instan Goreng,Indomie,bumbu
+T0084,Mi Instan Goreng,Indomie,gula
+T0084,Mi Instan Goreng,Indomie,msg
+T0084,Mi Instan Goreng,Indomie,bawang putih
+T0084,Mi Instan Goreng,Indomie,bawang merah
+T0084,Mi Instan Goreng,Indomie,ekstrak ayam
+T0084,Mi Instan Goreng,Indomie,kecap manis
+T0084,Mi Instan Goreng,Indomie,cabai
+T0084,Mi Instan Goreng,Indomie,bawang goreng
+T0085,Keripik Kentang,Lay'S / Chitato,kentang
+T0085,Keripik Kentang,Lay'S / Chitato,minyak kelapa sawit
+T0085,Keripik Kentang,Lay'S / Chitato,bumbu rasa sapi panggang
+T0085,Keripik Kentang,Lay'S / Chitato,ekstrak daging sapi
+T0085,Keripik Kentang,Lay'S / Chitato,msg
+T0085,Keripik Kentang,Lay'S / Chitato,disodium inosinat
+T0085,Keripik Kentang,Lay'S / Chitato,disodium guanilat
+T0086,Susu Bubuk Cokelat,Milo,ekstrak malt
+T0086,Susu Bubuk Cokelat,Milo,barli
+T0086,Susu Bubuk Cokelat,Milo,susu bubuk skim
+T0086,Susu Bubuk Cokelat,Milo,gula
+T0086,Susu Bubuk Cokelat,Milo,minyak nabati
+T0086,Susu Bubuk Cokelat,Milo,bubuk kakao
+T0086,Susu Bubuk Cokelat,Milo,mineral
+T0086,Susu Bubuk Cokelat,Milo,vitamin
+T0086,Susu Bubuk Cokelat,Milo,pemanis glikosida steviol
+T0087,Margarin,Blue Band,minyak nabati
+T0087,Margarin,Blue Band,air
+T0087,Margarin,Blue Band,garam
+T0087,Margarin,Blue Band,pengemulsi
+T0087,Margarin,Blue Band,vitamin
+T0087,Margarin,Blue Band,antioksidan
+T0087,Margarin,Blue Band,perisa
+T0087,Margarin,Blue Band,pewarna makanan
+T0088,Yoghurt Drink,Cimory,susu sapi
+T0088,Yoghurt Drink,Cimory,air
+T0088,Yoghurt Drink,Cimory,gula
+T0088,Yoghurt Drink,Cimory,susu bubuk full cream
+T0088,Yoghurt Drink,Cimory,susu bubuk skim
+T0088,Yoghurt Drink,Cimory,penstabil
+T0088,Yoghurt Drink,Cimory,kultur bakteri
+T0088,Yoghurt Drink,Cimory,lactobacillus bulgaricus
+T0088,Yoghurt Drink,Cimory,streptococcus thermophilus
+T0089,Biskuit Cokelat,Oreo,tepung terigu
+T0089,Biskuit Cokelat,Oreo,gula
+T0089,Biskuit Cokelat,Oreo,minyak nabati
+T0089,Biskuit Cokelat,Oreo,bubuk kakao
+T0089,Biskuit Cokelat,Oreo,fruktosa
+T0089,Biskuit Cokelat,Oreo,garam
+T0089,Biskuit Cokelat,Oreo,pengembang
+T0089,Biskuit Cokelat,Oreo,lesitin kedelai
+T0089,Biskuit Cokelat,Oreo,perisa
+T0090,Kacang Atom,Garuda,kacang tanah
+T0090,Kacang Atom,Garuda,tepung tapioka
+T0090,Kacang Atom,Garuda,minyak nabati
+T0090,Kacang Atom,Garuda,gula
+T0090,Kacang Atom,Garuda,garam
+T0090,Kacang Atom,Garuda,bawang putih
+T0090,Kacang Atom,Garuda,msg
+T0090,Kacang Atom,Garuda,aspartam
+T0091,Keju Slice,Kraft,keju cheddar
+T0091,Keju Slice,Kraft,air
+T0091,Keju Slice,Kraft,padatan susu
+T0091,Keju Slice,Kraft,minyak nabati
+T0091,Keju Slice,Kraft,pengemulsi
+T0091,Keju Slice,Kraft,pengatur keasaman
+T0091,Keju Slice,Kraft,garam
+T0091,Keju Slice,Kraft,asam laktat
+T0091,Keju Slice,Kraft,pengawet
+T0091,Keju Slice,Kraft,asam sorbat
+T0092,Teh Kemasan,Teh Pucuk Harum,air
+T0092,Teh Kemasan,Teh Pucuk Harum,gula
+T0092,Teh Kemasan,Teh Pucuk Harum,ekstrak teh melati
+T0092,Teh Kemasan,Teh Pucuk Harum,perisa
+T0092,Teh Kemasan,Teh Pucuk Harum,penstabil
+T0093,Minuman Bulir,Floridina,air
+T0093,Minuman Bulir,Floridina,gula
+T0093,Minuman Bulir,Floridina,bulir jeruk
+T0093,Minuman Bulir,Floridina,konsentrat jeruk
+T0093,Minuman Bulir,Floridina,vitamin
+T0093,Minuman Bulir,Floridina,pengatur keasaman
+T0093,Minuman Bulir,Floridina,perisa
+T0094,Kopi Siap Minum,Kopi Kenangan Hanya Untukmu,air
+T0094,Kopi Siap Minum,Kopi Kenangan Hanya Untukmu,susu bubuk skim
+T0094,Kopi Siap Minum,Kopi Kenangan Hanya Untukmu,gula
+T0094,Kopi Siap Minum,Kopi Kenangan Hanya Untukmu,ekstrak kopi
+T0094,Kopi Siap Minum,Kopi Kenangan Hanya Untukmu,lemak susu
+T0094,Kopi Siap Minum,Kopi Kenangan Hanya Untukmu,penstabil
+T0095,Kopi Instan,Luwak White Koffie,gula
+T0095,Kopi Instan,Luwak White Koffie,krimer nabati
+T0095,Kopi Instan,Luwak White Koffie,kopi instan
+T0096,Susu Steril,Bear Brand,susu sapi
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,gula
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,pengatur keasaman
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,ekstrak jeruk
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,vitamin
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,pemanis buatan
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,aspartam
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,acesulfame-k
+T0097,Minuman Serbuk,Nutrisari Jeruk Peras,pewarna makanan
+T0098,Keripik Kentang,Chitato Sapi Panggang,kentang
+T0098,Keripik Kentang,Chitato Sapi Panggang,minyak kelapa sawit
+T0098,Keripik Kentang,Chitato Sapi Panggang,bumbu sapi panggang
+T0098,Keripik Kentang,Chitato Sapi Panggang,msg
+T0098,Keripik Kentang,Chitato Sapi Panggang,disodium inosinat
+T0098,Keripik Kentang,Chitato Sapi Panggang,disodium guanilat
+T0098,Keripik Kentang,Chitato Sapi Panggang,gandum
+T0098,Keripik Kentang,Chitato Sapi Panggang,susu sapi
+T0098,Keripik Kentang,Chitato Sapi Panggang,kedelai
+T0099,Keripik Singkong,Qtela Singkong Original,singkong
+T0099,Keripik Singkong,Qtela Singkong Original,minyak kelapa sawit
+T0099,Keripik Singkong,Qtela Singkong Original,amonium bikarbonat
+T0099,Keripik Singkong,Qtela Singkong Original,garam
+T0099,Keripik Singkong,Qtela Singkong Original,penguat rasa
+T0100,Snack Jaring,Taro Net Seaweed,tepung terigu
+T0100,Snack Jaring,Taro Net Seaweed,minyak nabati
+T0100,Snack Jaring,Taro Net Seaweed,pati jagung
+T0100,Snack Jaring,Taro Net Seaweed,bumbu rasa rumput laut
+T0100,Snack Jaring,Taro Net Seaweed,penguat rasa
+T0100,Snack Jaring,Taro Net Seaweed,hidrolisat protein nabati
+T0101,Kacang Atom,Garuda Kacang Atom,kacang tanah
+T0101,Kacang Atom,Garuda Kacang Atom,tepung tapioka
+T0101,Kacang Atom,Garuda Kacang Atom,minyak nabati
+T0101,Kacang Atom,Garuda Kacang Atom,gula
+T0101,Kacang Atom,Garuda Kacang Atom,garam
+T0101,Kacang Atom,Garuda Kacang Atom,bawang putih
+T0101,Kacang Atom,Garuda Kacang Atom,penguat rasa
+T0102,Keripik Singkong,Kusuka Keripik Singkong,singkong
+T0102,Keripik Singkong,Kusuka Keripik Singkong,minyak kelapa sawit
+T0102,Keripik Singkong,Kusuka Keripik Singkong,gula
+T0102,Keripik Singkong,Kusuka Keripik Singkong,garam
+T0102,Keripik Singkong,Kusuka Keripik Singkong,bumbu rasa barbeque
+T0103,Mie Cup,Pop Mie Rasa Baso,tepung terigu
+T0103,Mie Cup,Pop Mie Rasa Baso,minyak nabati
+T0103,Mie Cup,Pop Mie Rasa Baso,garam
+T0103,Mie Cup,Pop Mie Rasa Baso,bumbu
+T0103,Mie Cup,Pop Mie Rasa Baso,msg
+T0103,Mie Cup,Pop Mie Rasa Baso,bawang putih
+T0103,Mie Cup,Pop Mie Rasa Baso,bawang merah
+T0103,Mie Cup,Pop Mie Rasa Baso,perisa
+T0104,Bakso Kemasan,Bakso Sumber Selera,daging sapi
+T0104,Bakso Kemasan,Bakso Sumber Selera,tepung tapioka
+T0104,Bakso Kemasan,Bakso Sumber Selera,garam
+T0104,Bakso Kemasan,Bakso Sumber Selera,bawang putih
+T0104,Bakso Kemasan,Bakso Sumber Selera,penguat rasa
+T0104,Bakso Kemasan,Bakso Sumber Selera,isolat protein kedelai
+T0105,Sosis Siap Makan,Kanzler Singles,daging sapi
+T0105,Sosis Siap Makan,Kanzler Singles,air
+T0105,Sosis Siap Makan,Kanzler Singles,es
+T0105,Sosis Siap Makan,Kanzler Singles,minyak nabati
+T0105,Sosis Siap Makan,Kanzler Singles,garam
+T0105,Sosis Siap Makan,Kanzler Singles,penstabil
+T0105,Sosis Siap Makan,Kanzler Singles,rempah-rempah
+T0106,Nugget Ayam,Fiesta Chicken Nugget,daging ayam
+T0106,Nugget Ayam,Fiesta Chicken Nugget,tepung roti
+T0106,Nugget Ayam,Fiesta Chicken Nugget,air
+T0106,Nugget Ayam,Fiesta Chicken Nugget,pati jagung
+T0106,Nugget Ayam,Fiesta Chicken Nugget,protein kedelai
+T0106,Nugget Ayam,Fiesta Chicken Nugget,garam
+T0106,Nugget Ayam,Fiesta Chicken Nugget,gula
+T0106,Nugget Ayam,Fiesta Chicken Nugget,bumbu
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,tepung terigu
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,tepung sagu
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,garam
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,penguat rasa
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,bawang putih
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,bawang merah
+T0107,Tepung Bumbu,Sajiku Tepung Bumbu,rempah-rempah
+T0108,Kecap Manis,Bango,gula
+T0108,Kecap Manis,Bango,kedelai hitam
+T0108,Kecap Manis,Bango,air
+T0108,Kecap Manis,Bango,garam
+T0109,Saus Tiram,Saori,ekstrak tiram
+T0109,Saus Tiram,Saori,air
+T0109,Saus Tiram,Saori,gula
+T0109,Saus Tiram,Saori,garam
+T0109,Saus Tiram,Saori,pengental
+T0109,Saus Tiram,Saori,penguat rasa
+T0109,Saus Tiram,Saori,kalium sorbat
+T0110,Kaldu Bubuk,Masako Ayam,garam
+T0110,Kaldu Bubuk,Masako Ayam,gula
+T0110,Kaldu Bubuk,Masako Ayam,penguat rasa
+T0110,Kaldu Bubuk,Masako Ayam,ekstrak daging ayam
+T0110,Kaldu Bubuk,Masako Ayam,lemak ayam
+T0110,Kaldu Bubuk,Masako Ayam,bawang merah
+T0110,Kaldu Bubuk,Masako Ayam,bawang putih
+T0111,Wafer Cokelat,Beng-Beng,glukosa
+T0111,Wafer Cokelat,Beng-Beng,gula
+T0111,Wafer Cokelat,Beng-Beng,susu bubuk
+T0111,Wafer Cokelat,Beng-Beng,tepung terigu
+T0111,Wafer Cokelat,Beng-Beng,minyak nabati
+T0111,Wafer Cokelat,Beng-Beng,lemak kakao
+T0111,Wafer Cokelat,Beng-Beng,kakao massa
+T0111,Wafer Cokelat,Beng-Beng,sereal
+T0111,Wafer Cokelat,Beng-Beng,beras ketan
+T0111,Wafer Cokelat,Beng-Beng,maltodekstrin
+T0112,Wafer,Roma Wafello,tepung terigu
+T0112,Wafer,Roma Wafello,gula
+T0112,Wafer,Roma Wafello,minyak nabati
+T0112,Wafer,Roma Wafello,bubuk kakao
+T0112,Wafer,Roma Wafello,whey bubuk
+T0112,Wafer,Roma Wafello,pewarna makanan
+T0112,Wafer,Roma Wafello,lesitin kedelai
+T0113,Biskuit Sandwich,Slai O'Lai,tepung terigu
+T0113,Biskuit Sandwich,Slai O'Lai,selai strawberry
+T0113,Biskuit Sandwich,Slai O'Lai,gula
+T0113,Biskuit Sandwich,Slai O'Lai,minyak nabati
+T0113,Biskuit Sandwich,Slai O'Lai,glukosa
+T0113,Biskuit Sandwich,Slai O'Lai,susu bubuk
+T0113,Biskuit Sandwich,Slai O'Lai,tepung tapioka
+T0113,Biskuit Sandwich,Slai O'Lai,garam
+T0113,Biskuit Sandwich,Slai O'Lai,pengembang
+T0114,Susu Kedelai,V-Soy,air
+T0114,Susu Kedelai,V-Soy,kacang kedelai
+T0114,Susu Kedelai,V-Soy,gula
+T0114,Susu Kedelai,V-Soy,minyak kelapa sawit
+T0114,Susu Kedelai,V-Soy,vitamin
+T0114,Susu Kedelai,V-Soy,mineral
+T0115,Minuman Isotonik,Mizone,air
+T0115,Minuman Isotonik,Mizone,gula
+T0115,Minuman Isotonik,Mizone,pengatur keasaman
+T0115,Minuman Isotonik,Mizone,garam
+T0115,Minuman Isotonik,Mizone,kalium klorida
+T0115,Minuman Isotonik,Mizone,pemanis buatan
+T0115,Minuman Isotonik,Mizone,perisa
+T0116,Larutan Penyegar,Cap Badak,air
+T0116,Larutan Penyegar,Cap Badak,gypsum fibrosum
+T0116,Larutan Penyegar,Cap Badak,cornu antelopis
+T0116,Larutan Penyegar,Cap Badak,galcareous spar
+T0116,Larutan Penyegar,Cap Badak,rasa stroberi
+T0117,Teh Kemasan,Teh Botol Sosro,air
+T0117,Teh Kemasan,Teh Botol Sosro,gula
+T0117,Teh Kemasan,Teh Botol Sosro,ekstrak teh melati
+T0118,Susu Cokelat,Indomilk Cokelat,susu sapi
+T0118,Susu Cokelat,Indomilk Cokelat,air
+T0118,Susu Cokelat,Indomilk Cokelat,gula
+T0118,Susu Cokelat,Indomilk Cokelat,susu bubuk skim
+T0118,Susu Cokelat,Indomilk Cokelat,bubuk kakao
+T0118,Susu Cokelat,Indomilk Cokelat,penstabil
+T0118,Susu Cokelat,Indomilk Cokelat,vitamin
+T0119,Yoghurt Drink,Cimory Strawberry,susu sapi
+T0119,Yoghurt Drink,Cimory Strawberry,air
+T0119,Yoghurt Drink,Cimory Strawberry,gula
+T0119,Yoghurt Drink,Cimory Strawberry,susu bubuk full cream
+T0119,Yoghurt Drink,Cimory Strawberry,penstabil
+T0119,Yoghurt Drink,Cimory Strawberry,kultur bakteri
+T0119,Yoghurt Drink,Cimory Strawberry,perisa
+T0120,Mi Instan,Indomie Kari Ayam,tepung terigu
+T0120,Mi Instan,Indomie Kari Ayam,minyak nabati
+T0120,Mi Instan,Indomie Kari Ayam,garam
+T0120,Mi Instan,Indomie Kari Ayam,bumbu kari
+T0120,Mi Instan,Indomie Kari Ayam,msg
+T0120,Mi Instan,Indomie Kari Ayam,bawang putih
+T0120,Mi Instan,Indomie Kari Ayam,bubuk kari
+T0120,Mi Instan,Indomie Kari Ayam,cabai
+T0121,Mi Instan,Mie Sedaap Goreng,tepung terigu
+T0121,Mi Instan,Mie Sedaap Goreng,minyak nabati
+T0121,Mi Instan,Mie Sedaap Goreng,garam
+T0121,Mi Instan,Mie Sedaap Goreng,bumbu
+T0121,Mi Instan,Mie Sedaap Goreng,kecap manis
+T0121,Mi Instan,Mie Sedaap Goreng,saus sambal
+T0121,Mi Instan,Mie Sedaap Goreng,bawang goreng kriuk
+T0122,Minuman Soda,Big Cola,air
+T0122,Minuman Soda,Big Cola,gula
+T0122,Minuman Soda,Big Cola,pewarna makanan
+T0122,Minuman Soda,Big Cola,pengatur keasaman
+T0122,Minuman Soda,Big Cola,kafein
+T0123,Air Mineral,Le Minerale,air
+T0123,Air Mineral,Le Minerale,bikarbonat
+T0123,Air Mineral,Le Minerale,kalsium
+T0123,Air Mineral,Le Minerale,magnesium
+T0123,Air Mineral,Le Minerale,natrium
+T0123,Air Mineral,Le Minerale,klorida
+T0123,Air Mineral,Le Minerale,kalium
+T0124,Keju Oles,Prochiz Spready,air
+T0124,Keju Oles,Prochiz Spready,keju cheddar
+T0124,Keju Oles,Prochiz Spready,minyak nabati
+T0124,Keju Oles,Prochiz Spready,pengental
+T0124,Keju Oles,Prochiz Spready,pengemulsi
+T0124,Keju Oles,Prochiz Spready,garam
+T0124,Keju Oles,Prochiz Spready,pengawet
+T0125,Selai Cokelat,Morin Cokelat,gula
+T0125,Selai Cokelat,Morin Cokelat,minyak nabati
+T0125,Selai Cokelat,Morin Cokelat,bubuk kakao
+T0125,Selai Cokelat,Morin Cokelat,lesitin kedelai
+T0125,Selai Cokelat,Morin Cokelat,perisa
+T0126,Mentega / Margarin,Simas Palmia,minyak nabati
+T0126,Mentega / Margarin,Simas Palmia,air
+T0126,Mentega / Margarin,Simas Palmia,garam
+T0126,Mentega / Margarin,Simas Palmia,pengemulsi
+T0126,Mentega / Margarin,Simas Palmia,vitamin
+T0126,Mentega / Margarin,Simas Palmia,pewarna makanan
+T0127,Kornet Sapi,Pronas,daging sapi
+T0127,Kornet Sapi,Pronas,protein kedelai
+T0127,Kornet Sapi,Pronas,air
+T0127,Kornet Sapi,Pronas,tepung terigu
+T0127,Kornet Sapi,Pronas,garam
+T0127,Kornet Sapi,Pronas,gula
+T0127,Kornet Sapi,Pronas,bumbu
+T0127,Kornet Sapi,Pronas,natrium nitrit
+T0128,Kerupuk Udang,Finna,tepung tapioka
+T0128,Kerupuk Udang,Finna,udang
+T0128,Kerupuk Udang,Finna,gula
+T0128,Kerupuk Udang,Finna,telur
+T0128,Kerupuk Udang,Finna,garam
+T0129,Permen,Kopiko,gula
+T0129,Permen,Kopiko,glukosa
+T0129,Permen,Kopiko,minyak nabati
+T0129,Permen,Kopiko,ekstrak kopi
+T0129,Permen,Kopiko,mentega
+T0129,Permen,Kopiko,lesitin kedelai
+T0129,Permen,Kopiko,garam
+T0130,Cokelat Batang,Silverqueen Cashew,gula
+T0130,Cokelat Batang,Silverqueen Cashew,kacang mete
+T0130,Cokelat Batang,Silverqueen Cashew,susu bubuk
+T0130,Cokelat Batang,Silverqueen Cashew,kakao massa
+T0130,Cokelat Batang,Silverqueen Cashew,lemak kakao
+T0130,Cokelat Batang,Silverqueen Cashew,lesitin kedelai
+T0131,Susu Kental Manis,Frisian Flag,gula
+T0131,Susu Kental Manis,Frisian Flag,susu bubuk skim
+T0131,Susu Kental Manis,Frisian Flag,minyak nabati
+T0131,Susu Kental Manis,Frisian Flag,whey bubuk
+T0131,Susu Kental Manis,Frisian Flag,laktosa
+T0131,Susu Kental Manis,Frisian Flag,vitamin
+T0132,Mi Instan,Indomie Soto Mie,tepung terigu
+T0132,Mi Instan,Indomie Soto Mie,minyak nabati
+T0132,Mi Instan,Indomie Soto Mie,garam
+T0132,Mi Instan,Indomie Soto Mie,bumbu rasa soto
+T0132,Mi Instan,Indomie Soto Mie,msg
+T0132,Mi Instan,Indomie Soto Mie,serbuk jeruk nipis
+T0132,Mi Instan,Indomie Soto Mie,daun bawang kering
+T0133,Mi Instan,Indomie Ayam Bawang,tepung terigu
+T0133,Mi Instan,Indomie Ayam Bawang,minyak nabati
+T0133,Mi Instan,Indomie Ayam Bawang,garam
+T0133,Mi Instan,Indomie Ayam Bawang,bumbu ayam
+T0133,Mi Instan,Indomie Ayam Bawang,msg
+T0133,Mi Instan,Indomie Ayam Bawang,bawang putih
+T0133,Mi Instan,Indomie Ayam Bawang,bawang merah
+T0133,Mi Instan,Indomie Ayam Bawang,minyak bawang
+T0134,Mi Instan,Indomie Rendang,tepung terigu
+T0134,Mi Instan,Indomie Rendang,minyak nabati
+T0134,Mi Instan,Indomie Rendang,garam
+T0134,Mi Instan,Indomie Rendang,bumbu rendang
+T0134,Mi Instan,Indomie Rendang,msg
+T0134,Mi Instan,Indomie Rendang,kecap manis
+T0134,Mi Instan,Indomie Rendang,minyak bumbu rendang
+T0134,Mi Instan,Indomie Rendang,cabai
+T0135,Mi Instan,Indomie Empal Gentong,tepung terigu
+T0135,Mi Instan,Indomie Empal Gentong,minyak nabati
+T0135,Mi Instan,Indomie Empal Gentong,garam
+T0135,Mi Instan,Indomie Empal Gentong,bumbu empal
+T0135,Mi Instan,Indomie Empal Gentong,msg
+T0135,Mi Instan,Indomie Empal Gentong,susu bubuk
+T0135,Mi Instan,Indomie Empal Gentong,rempah-rempah
+T0135,Mi Instan,Indomie Empal Gentong,daun kucai kering
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,tepung terigu
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,minyak nabati
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,garam
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,bumbu seblak
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,ekstrak kencur
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,msg
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,kerupuk kering
+T0136,Mi Instan,Indomie Seblak Hot Jeletot,cabai
+T0137,Mi Instan,Indomie Soto Padang,tepung terigu
+T0137,Mi Instan,Indomie Soto Padang,minyak nabati
+T0137,Mi Instan,Indomie Soto Padang,garam
+T0137,Mi Instan,Indomie Soto Padang,bumbu soto padang
+T0137,Mi Instan,Indomie Soto Padang,msg
+T0137,Mi Instan,Indomie Soto Padang,dendeng sapi kering
+T0137,Mi Instan,Indomie Soto Padang,sambal ijo
+T0138,Mi Instan,Mie Sedaap Soto,tepung terigu
+T0138,Mi Instan,Mie Sedaap Soto,minyak nabati
+T0138,Mi Instan,Mie Sedaap Soto,garam
+T0138,Mi Instan,Mie Sedaap Soto,bumbu soto
+T0138,Mi Instan,Mie Sedaap Soto,msg
+T0138,Mi Instan,Mie Sedaap Soto,serbuk gurih
+T0138,Mi Instan,Mie Sedaap Soto,jeruk nipis
+T0138,Mi Instan,Mie Sedaap Soto,bawang goreng
+T0139,Mi Instan,Mie Sedaap Kari Spesial,tepung terigu
+T0139,Mi Instan,Mie Sedaap Kari Spesial,minyak nabati
+T0139,Mi Instan,Mie Sedaap Kari Spesial,garam
+T0139,Mi Instan,Mie Sedaap Kari Spesial,bumbu kari kental
+T0139,Mi Instan,Mie Sedaap Kari Spesial,msg
+T0139,Mi Instan,Mie Sedaap Kari Spesial,bubuk kari
+T0139,Mi Instan,Mie Sedaap Kari Spesial,susu skim
+T0140,Mi Instan,Mie Sedaap White Curry,tepung terigu
+T0140,Mi Instan,Mie Sedaap White Curry,minyak nabati
+T0140,Mi Instan,Mie Sedaap White Curry,garam
+T0140,Mi Instan,Mie Sedaap White Curry,krimer nabati
+T0140,Mi Instan,Mie Sedaap White Curry,bumbu kari putih
+T0140,Mi Instan,Mie Sedaap White Curry,msg
+T0140,Mi Instan,Mie Sedaap White Curry,gula
+T0140,Mi Instan,Mie Sedaap White Curry,bubuk bawang
+T0141,Mi Instan,Mie Sedaap Korean Spicy,tepung terigu
+T0141,Mi Instan,Mie Sedaap Korean Spicy,minyak nabati
+T0141,Mi Instan,Mie Sedaap Korean Spicy,garam
+T0141,Mi Instan,Mie Sedaap Korean Spicy,bumbu pedas korea
+T0141,Mi Instan,Mie Sedaap Korean Spicy,msg
+T0141,Mi Instan,Mie Sedaap Korean Spicy,cabai
+T0141,Mi Instan,Mie Sedaap Korean Spicy,ekstrak ayam
+T0141,Mi Instan,Mie Sedaap Korean Spicy,rumput laut kering
+T0142,Mi Instan,Supermi Ayam Bawang,tepung terigu
+T0142,Mi Instan,Supermi Ayam Bawang,minyak nabati
+T0142,Mi Instan,Supermi Ayam Bawang,garam
+T0142,Mi Instan,Supermi Ayam Bawang,bubuk kaldu ayam
+T0142,Mi Instan,Supermi Ayam Bawang,msg
+T0142,Mi Instan,Supermi Ayam Bawang,bawang merah
+T0142,Mi Instan,Supermi Ayam Bawang,minyak bawang
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,tepung terigu
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,minyak nabati
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,garam
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,msg
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,bubuk kaldu ayam
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,kecap bumbu
+T0143,Mi Instan,Sarimi Isi 2 Ayam Bawang,cabai
+T0144,Susu Uht,Ultra Milk Cokelat,susu sapi
+T0144,Susu Uht,Ultra Milk Cokelat,gula
+T0144,Susu Uht,Ultra Milk Cokelat,cokelat
+T0144,Susu Uht,Ultra Milk Cokelat,penstabil
+T0144,Susu Uht,Ultra Milk Cokelat,perisa
+T0145,Susu Uht,Ultra Milk Stroberi,susu sapi
+T0145,Susu Uht,Ultra Milk Stroberi,gula
+T0145,Susu Uht,Ultra Milk Stroberi,penstabil
+T0145,Susu Uht,Ultra Milk Stroberi,perisa
+T0145,Susu Uht,Ultra Milk Stroberi,ekstrak stroberi
+T0145,Susu Uht,Ultra Milk Stroberi,pewarna makanan
+T0146,Susu Uht,Ultra Milk Taro,susu sapi
+T0146,Susu Uht,Ultra Milk Taro,gula
+T0146,Susu Uht,Ultra Milk Taro,perisa
+T0146,Susu Uht,Ultra Milk Taro,penstabil
+T0146,Susu Uht,Ultra Milk Taro,ekstrak umbi talas
+T0147,Susu Uht,Ultra Milk Karamel,susu sapi
+T0147,Susu Uht,Ultra Milk Karamel,gula
+T0147,Susu Uht,Ultra Milk Karamel,pewarna makanan
+T0147,Susu Uht,Ultra Milk Karamel,penstabil
+T0147,Susu Uht,Ultra Milk Karamel,garam
+T0148,Susu Anak,Bebelac 3 Madu,susu bubuk full cream
+T0148,Susu Anak,Bebelac 3 Madu,laktosa
+T0148,Susu Anak,Bebelac 3 Madu,sirup glukosa
+T0148,Susu Anak,Bebelac 3 Madu,minyak nabati
+T0148,Susu Anak,Bebelac 3 Madu,madu
+T0148,Susu Anak,Bebelac 3 Madu,fos
+T0148,Susu Anak,Bebelac 3 Madu,gos
+T0148,Susu Anak,Bebelac 3 Madu,vitamin
+T0148,Susu Anak,Bebelac 3 Madu,mineral
+T0149,Susu Anak,Bebelac 4 Vanila,susu bubuk skim
+T0149,Susu Anak,Bebelac 4 Vanila,minyak nabati
+T0149,Susu Anak,Bebelac 4 Vanila,laktosa
+T0149,Susu Anak,Bebelac 4 Vanila,perisa
+T0149,Susu Anak,Bebelac 4 Vanila,minyak ikan
+T0149,Susu Anak,Bebelac 4 Vanila,kalsium
+T0149,Susu Anak,Bebelac 4 Vanila,vitamin
+T0149,Susu Anak,Bebelac 4 Vanila,fos
+T0149,Susu Anak,Bebelac 4 Vanila,gos
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,susu bubuk skim
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,maltodekstrin
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,minyak nabati
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,gula
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,ekstrak madu
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,minyak ikan
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,zat besi
+T0150,Susu Anak,Sgm Eksplor 1+ Madu,vitamin
+T0151,Susu Anak,Dancow 1+ Madu,susu sapi
+T0151,Susu Anak,Dancow 1+ Madu,susu bubuk skim
+T0151,Susu Anak,Dancow 1+ Madu,gula
+T0151,Susu Anak,Dancow 1+ Madu,madu
+T0151,Susu Anak,Dancow 1+ Madu,serat pangan
+T0151,Susu Anak,Dancow 1+ Madu,minyak nabati
+T0151,Susu Anak,Dancow 1+ Madu,vitamin
+T0151,Susu Anak,Dancow 1+ Madu,mineral
+T0152,Susu Anak,Dancow Fortigro Cokelat,susu sapi
+T0152,Susu Anak,Dancow Fortigro Cokelat,gula
+T0152,Susu Anak,Dancow Fortigro Cokelat,cokelat
+T0152,Susu Anak,Dancow Fortigro Cokelat,ekstrak malt
+T0152,Susu Anak,Dancow Fortigro Cokelat,minyak nabati
+T0152,Susu Anak,Dancow Fortigro Cokelat,lesitin kedelai
+T0153,Yoghurt Drink,Cimory Blueberry,susu sapi
+T0153,Yoghurt Drink,Cimory Blueberry,air
+T0153,Yoghurt Drink,Cimory Blueberry,gula
+T0153,Yoghurt Drink,Cimory Blueberry,susu bubuk full cream
+T0153,Yoghurt Drink,Cimory Blueberry,penstabil
+T0153,Yoghurt Drink,Cimory Blueberry,perisa
+T0153,Yoghurt Drink,Cimory Blueberry,kultur bakteri
+T0154,Yoghurt Drink,Cimory Mangga,susu sapi
+T0154,Yoghurt Drink,Cimory Mangga,air
+T0154,Yoghurt Drink,Cimory Mangga,gula
+T0154,Yoghurt Drink,Cimory Mangga,susu bubuk skim
+T0154,Yoghurt Drink,Cimory Mangga,jus mangga
+T0154,Yoghurt Drink,Cimory Mangga,penstabil
+T0154,Yoghurt Drink,Cimory Mangga,kultur bakteri
+T0155,Yoghurt Drink,Cimory Leci,susu sapi
+T0155,Yoghurt Drink,Cimory Leci,air
+T0155,Yoghurt Drink,Cimory Leci,gula
+T0155,Yoghurt Drink,Cimory Leci,susu bubuk full cream
+T0155,Yoghurt Drink,Cimory Leci,ekstrak leci
+T0155,Yoghurt Drink,Cimory Leci,kultur bakteri asam laktat
+T0156,Yoghurt Drink,Cimory Mixed Berry,susu sapi
+T0156,Yoghurt Drink,Cimory Mixed Berry,air
+T0156,Yoghurt Drink,Cimory Mixed Berry,gula
+T0156,Yoghurt Drink,Cimory Mixed Berry,susu bubuk skim
+T0156,Yoghurt Drink,Cimory Mixed Berry,ekstrak buah beri
+T0156,Yoghurt Drink,Cimory Mixed Berry,kultur bakteri
+T0157,Es Krim,Wall'S Populaire Cokelat,air
+T0157,Es Krim,Wall'S Populaire Cokelat,gula
+T0157,Es Krim,Wall'S Populaire Cokelat,susu bubuk skim
+T0157,Es Krim,Wall'S Populaire Cokelat,minyak nabati
+T0157,Es Krim,Wall'S Populaire Cokelat,cokelat
+T0157,Es Krim,Wall'S Populaire Cokelat,pengemulsi
+T0157,Es Krim,Wall'S Populaire Cokelat,penstabil
+T0157,Es Krim,Wall'S Populaire Cokelat,perisa
+T0158,Es Krim,Wall'S Cornetto Vanilla,air
+T0158,Es Krim,Wall'S Cornetto Vanilla,wafer cone
+T0158,Es Krim,Wall'S Cornetto Vanilla,gula
+T0158,Es Krim,Wall'S Cornetto Vanilla,minyak nabati
+T0158,Es Krim,Wall'S Cornetto Vanilla,susu bubuk skim
+T0158,Es Krim,Wall'S Cornetto Vanilla,butiran kacang
+T0158,Es Krim,Wall'S Cornetto Vanilla,cokelat
+T0159,Es Krim,Wall'S Magnum Classic,susu sapi
+T0159,Es Krim,Wall'S Magnum Classic,gula
+T0159,Es Krim,Wall'S Magnum Classic,cokelat
+T0159,Es Krim,Wall'S Magnum Classic,lemak kakao
+T0159,Es Krim,Wall'S Magnum Classic,kacang almond
+T0159,Es Krim,Wall'S Magnum Classic,susu bubuk skim
+T0159,Es Krim,Wall'S Magnum Classic,penstabil
+T0160,Es Krim,Aice Mochi Vanilla,air
+T0160,Es Krim,Aice Mochi Vanilla,gula
+T0160,Es Krim,Aice Mochi Vanilla,sirup glukosa
+T0160,Es Krim,Aice Mochi Vanilla,tepung ketan
+T0160,Es Krim,Aice Mochi Vanilla,susu bubuk skim
+T0160,Es Krim,Aice Mochi Vanilla,minyak nabati
+T0160,Es Krim,Aice Mochi Vanilla,perisa
+T0161,Es Krim,Aice Sweet Corn,air
+T0161,Es Krim,Aice Sweet Corn,gula
+T0161,Es Krim,Aice Sweet Corn,susu bubuk full cream
+T0161,Es Krim,Aice Sweet Corn,wafer cone
+T0161,Es Krim,Aice Sweet Corn,ekstrak jagung manis
+T0161,Es Krim,Aice Sweet Corn,minyak nabati
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,air
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,gula
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,santan kelapa
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,kacang hijau
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,susu bubuk skim
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,penstabil
+T0162,Es Krim,Campina Hula-Hula Kacang Hijau,garam
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,garam
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,gula
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,msg
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,bawang merah
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,bawang putih
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,ekstrak daging ayam
+T0163,Bumbu Instan,Bumbu Racik Nasi Goreng,kecap manis bubuk
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,garam
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,ketumbar
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,kunyit
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,bawang putih
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,msg
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,jahe
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,gula
+T0164,Bumbu Instan,Bumbu Racik Ayam Goreng,lengkuas
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,garam
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,gula
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,ekstrak asam jawa
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,bawang merah
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,bawang putih
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,lengkuas
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,msg
+T0165,Bumbu Instan,Bumbu Racik Sayur Asem,terasi
+T0166,Bumbu Instan,Royco Kaldu Sapi,garam
+T0166,Bumbu Instan,Royco Kaldu Sapi,gula
+T0166,Bumbu Instan,Royco Kaldu Sapi,msg
+T0166,Bumbu Instan,Royco Kaldu Sapi,ekstrak daging sapi
+T0166,Bumbu Instan,Royco Kaldu Sapi,lemak sapi
+T0166,Bumbu Instan,Royco Kaldu Sapi,bawang putih
+T0166,Bumbu Instan,Royco Kaldu Sapi,merica
+T0167,Bumbu Instan,Royco Sup Krim Ayam,tepung terigu
+T0167,Bumbu Instan,Royco Sup Krim Ayam,susu bubuk skim
+T0167,Bumbu Instan,Royco Sup Krim Ayam,garam
+T0167,Bumbu Instan,Royco Sup Krim Ayam,pati jagung
+T0167,Bumbu Instan,Royco Sup Krim Ayam,ekstrak daging ayam
+T0167,Bumbu Instan,Royco Sup Krim Ayam,msg
+T0167,Bumbu Instan,Royco Sup Krim Ayam,seledri
+T0168,Teh Kemasan,Teh Pucuk Harum Less Sugar,air
+T0168,Teh Kemasan,Teh Pucuk Harum Less Sugar,gula
+T0168,Teh Kemasan,Teh Pucuk Harum Less Sugar,ekstrak teh melati
+T0168,Teh Kemasan,Teh Pucuk Harum Less Sugar,perisa
+T0169,Teh Kemasan,Teh Botol Sosro Tawar,air
+T0169,Teh Kemasan,Teh Botol Sosro Tawar,ekstrak teh melati
+T0169,Teh Kemasan,Teh Botol Sosro Tawar,tanpa gula
+T0170,Teh Kemasan,Teh Kotak Rasa Apel,air
+T0170,Teh Kemasan,Teh Kotak Rasa Apel,gula
+T0170,Teh Kemasan,Teh Kotak Rasa Apel,ekstrak teh hitam
+T0170,Teh Kemasan,Teh Kotak Rasa Apel,konsentrat jus apel
+T0170,Teh Kemasan,Teh Kotak Rasa Apel,pengatur keasaman
+T0170,Teh Kemasan,Teh Kotak Rasa Apel,perisa
+T0171,Teh Kemasan,Teh Kotak Lemon,air
+T0171,Teh Kemasan,Teh Kotak Lemon,gula
+T0171,Teh Kemasan,Teh Kotak Lemon,ekstrak teh hitam
+T0171,Teh Kemasan,Teh Kotak Lemon,konsentrat jus lemon
+T0171,Teh Kemasan,Teh Kotak Lemon,pengatur keasaman
+T0172,Teh Kemasan,Teh Javana,air
+T0172,Teh Kemasan,Teh Javana,gula
+T0172,Teh Kemasan,Teh Javana,ekstrak teh melati
+T0172,Teh Kemasan,Teh Javana,perisa
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,air
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,susu bubuk skim
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,gula
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,ekstrak kopi
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,cokelat
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,lemak susu
+T0173,Kopi Kemasan,Kopi Kenangan Mantancino,penstabil
+T0174,Kopi Kemasan,Nescafe Uht French Vanilla,air
+T0174,Kopi Kemasan,Nescafe Uht French Vanilla,gula
+T0174,Kopi Kemasan,Nescafe Uht French Vanilla,kopi instan
+T0174,Kopi Kemasan,Nescafe Uht French Vanilla,susu bubuk skim
+T0174,Kopi Kemasan,Nescafe Uht French Vanilla,perisa
+T0174,Kopi Kemasan,Nescafe Uht French Vanilla,penstabil
+T0175,Kopi Kemasan,Nescafe Kaleng Original,air
+T0175,Kopi Kemasan,Nescafe Kaleng Original,gula
+T0175,Kopi Kemasan,Nescafe Kaleng Original,kopi instan
+T0175,Kopi Kemasan,Nescafe Kaleng Original,krimer nabati
+T0175,Kopi Kemasan,Nescafe Kaleng Original,susu bubuk skim
+T0175,Kopi Kemasan,Nescafe Kaleng Original,pengatur keasaman
+T0176,Kopi Kemasan,Good Day Cappuccino,air
+T0176,Kopi Kemasan,Good Day Cappuccino,gula
+T0176,Kopi Kemasan,Good Day Cappuccino,kopi instan
+T0176,Kopi Kemasan,Good Day Cappuccino,krimer nabati
+T0176,Kopi Kemasan,Good Day Cappuccino,susu bubuk skim
+T0176,Kopi Kemasan,Good Day Cappuccino,perisa
+T0176,Kopi Kemasan,Good Day Cappuccino,bubuk kakao
+T0177,Kopi Bubuk,Kopi Kapal Api Special Mix,gula
+T0177,Kopi Bubuk,Kopi Kapal Api Special Mix,kopi bubuk
+T0178,Kopi Bubuk,Kopi Abc Susu,gula
+T0178,Kopi Bubuk,Kopi Abc Susu,kopi bubuk
+T0178,Kopi Bubuk,Kopi Abc Susu,krimer nabati
+T0178,Kopi Bubuk,Kopi Abc Susu,susu bubuk skim
+T0179,Kopi Bubuk,Indocafe Coffeemix,gula
+T0179,Kopi Bubuk,Indocafe Coffeemix,krimer nabati
+T0179,Kopi Bubuk,Indocafe Coffeemix,kopi instan
+T0180,Keripik Kentang,Chitato Rasa Keju,kentang
+T0180,Keripik Kentang,Chitato Rasa Keju,minyak kelapa sawit
+T0180,Keripik Kentang,Chitato Rasa Keju,bumbu rasa keju
+T0180,Keripik Kentang,Chitato Rasa Keju,msg
+T0180,Keripik Kentang,Chitato Rasa Keju,garam
+T0180,Keripik Kentang,Chitato Rasa Keju,susu bubuk
+T0180,Keripik Kentang,Chitato Rasa Keju,whey bubuk
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,kentang
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,minyak kelapa sawit
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,bumbu rumput laut
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,msg
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,gula
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,serpihan rumput laut
+T0181,Keripik Kentang,Lays Rasa Rumput Laut,kecap bubuk
+T0182,Keripik Kentang,Potabee Sapi Panggang,kentang
+T0182,Keripik Kentang,Potabee Sapi Panggang,minyak kelapa sawit
+T0182,Keripik Kentang,Potabee Sapi Panggang,bumbu sapi panggang
+T0182,Keripik Kentang,Potabee Sapi Panggang,msg
+T0182,Keripik Kentang,Potabee Sapi Panggang,gula
+T0182,Keripik Kentang,Potabee Sapi Panggang,bawang putih
+T0182,Keripik Kentang,Potabee Sapi Panggang,ekstrak daging
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,tepung terigu
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,minyak nabati
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,pati jagung
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,bumbu barbeque
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,msg
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,gula
+T0183,Snack Ringan,Taro Net Rasa Kentang Barbeque,ekstrak daging
+T0184,Snack Ringan,Chiki Balls Keju,jagung
+T0184,Snack Ringan,Chiki Balls Keju,minyak nabati
+T0184,Snack Ringan,Chiki Balls Keju,bumbu keju
+T0184,Snack Ringan,Chiki Balls Keju,susu bubuk
+T0184,Snack Ringan,Chiki Balls Keju,garam
+T0184,Snack Ringan,Chiki Balls Keju,msg
+T0184,Snack Ringan,Chiki Balls Keju,pewarna makanan
+T0185,Snack Ringan,Jetz Choco Fiesta,gula
+T0185,Snack Ringan,Jetz Choco Fiesta,tepung terigu
+T0185,Snack Ringan,Jetz Choco Fiesta,minyak nabati
+T0185,Snack Ringan,Jetz Choco Fiesta,tepung tapioka
+T0185,Snack Ringan,Jetz Choco Fiesta,bubuk kakao
+T0185,Snack Ringan,Jetz Choco Fiesta,garam
+T0185,Snack Ringan,Jetz Choco Fiesta,pengembang
+T0186,Snack Ringan,Sukro Dua Kelinci,kacang tanah
+T0186,Snack Ringan,Sukro Dua Kelinci,tepung tapioka
+T0186,Snack Ringan,Sukro Dua Kelinci,minyak nabati
+T0186,Snack Ringan,Sukro Dua Kelinci,bawang putih
+T0186,Snack Ringan,Sukro Dua Kelinci,garam
+T0186,Snack Ringan,Sukro Dua Kelinci,gula
+T0186,Snack Ringan,Sukro Dua Kelinci,msg
+T0187,Snack Ringan,Kacang Garuda Rosta,kacang tanah
+T0187,Snack Ringan,Kacang Garuda Rosta,tepung terigu
+T0187,Snack Ringan,Kacang Garuda Rosta,minyak nabati
+T0187,Snack Ringan,Kacang Garuda Rosta,bumbu bawang
+T0187,Snack Ringan,Kacang Garuda Rosta,gula
+T0187,Snack Ringan,Kacang Garuda Rosta,garam
+T0187,Snack Ringan,Kacang Garuda Rosta,msg
+T0188,Cokelat,Silverqueen Almond,gula
+T0188,Cokelat,Silverqueen Almond,kacang almond
+T0188,Cokelat,Silverqueen Almond,susu bubuk full cream
+T0188,Cokelat,Silverqueen Almond,lemak kakao
+T0188,Cokelat,Silverqueen Almond,kakao massa
+T0188,Cokelat,Silverqueen Almond,pengemulsi
+T0189,Cokelat,Silverqueen Green Tea,gula
+T0189,Cokelat,Silverqueen Green Tea,kacang mete
+T0189,Cokelat,Silverqueen Green Tea,minyak nabati
+T0189,Cokelat,Silverqueen Green Tea,susu bubuk
+T0189,Cokelat,Silverqueen Green Tea,ekstrak teh hijau
+T0189,Cokelat,Silverqueen Green Tea,pengemulsi
+T0190,Cokelat,Cadbury Dairy Milk Oreo,gula
+T0190,Cokelat,Cadbury Dairy Milk Oreo,padatan susu
+T0190,Cokelat,Cadbury Dairy Milk Oreo,lemak kakao
+T0190,Cokelat,Cadbury Dairy Milk Oreo,kakao massa
+T0190,Cokelat,Cadbury Dairy Milk Oreo,serpihan biskuit oreo
+T0190,Cokelat,Cadbury Dairy Milk Oreo,minyak nabati
+T0191,Cokelat,Chunky Bar Original,gula
+T0191,Cokelat,Chunky Bar Original,kacang mete
+T0191,Cokelat,Chunky Bar Original,susu bubuk
+T0191,Cokelat,Chunky Bar Original,kakao massa
+T0191,Cokelat,Chunky Bar Original,lemak kakao
+T0191,Cokelat,Chunky Bar Original,lesitin kedelai
+T0192,Minuman Serbuk,Nutrisari Sweet Orange,gula
+T0192,Minuman Serbuk,Nutrisari Sweet Orange,ekstrak jeruk manis
+T0192,Minuman Serbuk,Nutrisari Sweet Orange,vitamin
+T0192,Minuman Serbuk,Nutrisari Sweet Orange,pengatur keasaman
+T0192,Minuman Serbuk,Nutrisari Sweet Orange,pemanis buatan
+T0193,Minuman Serbuk,Nutrisari Mangga Gandaria,gula
+T0193,Minuman Serbuk,Nutrisari Mangga Gandaria,ekstrak mangga
+T0193,Minuman Serbuk,Nutrisari Mangga Gandaria,pengatur keasaman
+T0193,Minuman Serbuk,Nutrisari Mangga Gandaria,vitamin
+T0193,Minuman Serbuk,Nutrisari Mangga Gandaria,perisa
+T0194,Minuman Serbuk,Milo 3 In 1,ekstrak malt
+T0194,Minuman Serbuk,Milo 3 In 1,gula
+T0194,Minuman Serbuk,Milo 3 In 1,susu bubuk skim
+T0194,Minuman Serbuk,Milo 3 In 1,bubuk kakao
+T0194,Minuman Serbuk,Milo 3 In 1,minyak nabati
+T0194,Minuman Serbuk,Milo 3 In 1,vitamin
+T0194,Minuman Serbuk,Milo 3 In 1,mineral
+T0195,Roti,Sari Roti Roti Gandum,tepung terigu
+T0195,Roti,Sari Roti Roti Gandum,tepung gandum
+T0195,Roti,Sari Roti Roti Gandum,air
+T0195,Roti,Sari Roti Roti Gandum,ragi
+T0195,Roti,Sari Roti Roti Gandum,gula
+T0195,Roti,Sari Roti Roti Gandum,garam
+T0195,Roti,Sari Roti Roti Gandum,lemak roti
+T0195,Roti,Sari Roti Roti Gandum,kalsium propionat
+T0196,Roti,Sari Roti Roti Sisir,tepung terigu
+T0196,Roti,Sari Roti Roti Sisir,air
+T0196,Roti,Sari Roti Roti Sisir,margarin
+T0196,Roti,Sari Roti Roti Sisir,gula
+T0196,Roti,Sari Roti Roti Sisir,ragi
+T0196,Roti,Sari Roti Roti Sisir,garam
+T0196,Roti,Sari Roti Roti Sisir,telur
+T0196,Roti,Sari Roti Roti Sisir,kalsium propionat
+T0197,Roti,Myroti Sandwich Cokelat,tepung terigu
+T0197,Roti,Myroti Sandwich Cokelat,air
+T0197,Roti,Myroti Sandwich Cokelat,cokelat
+T0197,Roti,Myroti Sandwich Cokelat,gula
+T0197,Roti,Myroti Sandwich Cokelat,margarin
+T0197,Roti,Myroti Sandwich Cokelat,ragi
+T0197,Roti,Myroti Sandwich Cokelat,garam
+T0197,Roti,Myroti Sandwich Cokelat,susu skim
+T0198,Roti,Aoka Rasa Blueberry,tepung terigu
+T0198,Roti,Aoka Rasa Blueberry,selai blueberry
+T0198,Roti,Aoka Rasa Blueberry,gula
+T0198,Roti,Aoka Rasa Blueberry,margarin
+T0198,Roti,Aoka Rasa Blueberry,air
+T0198,Roti,Aoka Rasa Blueberry,ragi
+T0198,Roti,Aoka Rasa Blueberry,susu uht
+T0198,Roti,Aoka Rasa Blueberry,garam
+T0199,Biskuit / Wafer,Roma Malkist Crackers,tepung terigu
+T0199,Biskuit / Wafer,Roma Malkist Crackers,minyak nabati
+T0199,Biskuit / Wafer,Roma Malkist Crackers,gula
+T0199,Biskuit / Wafer,Roma Malkist Crackers,tepung tapioka
+T0199,Biskuit / Wafer,Roma Malkist Crackers,susu bubuk skim
+T0199,Biskuit / Wafer,Roma Malkist Crackers,ekstrak malt
+T0199,Biskuit / Wafer,Roma Malkist Crackers,garam
+T0199,Biskuit / Wafer,Roma Malkist Crackers,ragi
+T0200,Biskuit / Wafer,Roma Malkist Abon,tepung terigu
+T0200,Biskuit / Wafer,Roma Malkist Abon,minyak nabati
+T0200,Biskuit / Wafer,Roma Malkist Abon,gula
+T0200,Biskuit / Wafer,Roma Malkist Abon,abon sapi
+T0200,Biskuit / Wafer,Roma Malkist Abon,tepung tapioka
+T0200,Biskuit / Wafer,Roma Malkist Abon,garam
+T0200,Biskuit / Wafer,Roma Malkist Abon,ekstrak malt
+T0200,Biskuit / Wafer,Roma Malkist Abon,ragi
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,tepung terigu
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,gula
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,minyak nabati
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,bubuk kakao
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,susu bubuk skim
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,pengembang
+T0201,Biskuit / Wafer,Tango Wafer Cokelat,garam
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,tepung terigu
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,gula
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,minyak nabati
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,susu bubuk skim
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,perisa
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,pengembang
+T0202,Biskuit / Wafer,Tango Wafer Vanilla,garam
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,tepung terigu
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,minyak nabati
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,krim keju
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,gula
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,tepung tapioka
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,susu bubuk
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,ragi
+T0203,Biskuit / Wafer,Gery Saluut Malkist Keju,garam
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,tepung terigu
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,minyak nabati
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,gula
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,bubuk keju
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,whey bubuk
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,garam
+T0204,Biskuit / Wafer,Nabati Richeese Wafer,pewarna makanan
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,tepung terigu
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,minyak nabati
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,gula
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,cokelat
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,whey bubuk
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,garam
+T0205,Biskuit / Wafer,Nabati Richoco Wafer,lesitin kedelai
+T0206,Air Mineral,Le Minerale Galon,air
+T0206,Air Mineral,Le Minerale Galon,bikarbonat
+T0206,Air Mineral,Le Minerale Galon,kalsium
+T0206,Air Mineral,Le Minerale Galon,magnesium
+T0206,Air Mineral,Le Minerale Galon,natrium
+T0206,Air Mineral,Le Minerale Galon,kalium
+T0207,Air Mineral,Cleo,air
+T0207,Air Mineral,Cleo,mineral
+T0208,Air Mineral,Pristine 8.6+,mineral
+T0208,Air Mineral,Pristine 8.6+,alkali
+T0209,Air Mineral,Vit,air
+T0209,Air Mineral,Vit,kalsium
+T0209,Air Mineral,Vit,magnesium
+T0209,Air Mineral,Vit,klorida
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,tepung terigu
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,minyak nabati
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,garam
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,bumbu
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,kecap manis
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,cabai
+T0210,Mie Instan Cup,Pop Mie Rasa Ayam Goreng,bawang goreng
+T0211,Mie Instan Cup,Pop Mie Rasa Soto Spesial,tepung terigu
+T0211,Mie Instan Cup,Pop Mie Rasa Soto Spesial,minyak nabati
+T0211,Mie Instan Cup,Pop Mie Rasa Soto Spesial,garam
+T0211,Mie Instan Cup,Pop Mie Rasa Soto Spesial,bumbu soto
+T0211,Mie Instan Cup,Pop Mie Rasa Soto Spesial,serbuk jeruk nipis
+T0211,Mie Instan Cup,Pop Mie Rasa Soto Spesial,sayuran kering
+T0212,Mie Instan Cup,Pop Mie Rasa Kari Ayam,tepung terigu
+T0212,Mie Instan Cup,Pop Mie Rasa Kari Ayam,minyak nabati
+T0212,Mie Instan Cup,Pop Mie Rasa Kari Ayam,garam
+T0212,Mie Instan Cup,Pop Mie Rasa Kari Ayam,bumbu kari
+T0212,Mie Instan Cup,Pop Mie Rasa Kari Ayam,susu skim
+T0212,Mie Instan Cup,Pop Mie Rasa Kari Ayam,sayuran kering
+T0213,Mie Instan,Lemonilo Kari Ayam,tepung terigu
+T0213,Mie Instan,Lemonilo Kari Ayam,tepung mocaf
+T0213,Mie Instan,Lemonilo Kari Ayam,kunyit
+T0213,Mie Instan,Lemonilo Kari Ayam,garam
+T0213,Mie Instan,Lemonilo Kari Ayam,saripati ayam
+T0213,Mie Instan,Lemonilo Kari Ayam,bumbu rempah
+T0214,Mie Instan,Lemonilo Pedas Korea,tepung terigu
+T0214,Mie Instan,Lemonilo Pedas Korea,tepung mocaf
+T0214,Mie Instan,Lemonilo Pedas Korea,garam
+T0214,Mie Instan,Lemonilo Pedas Korea,cabai
+T0214,Mie Instan,Lemonilo Pedas Korea,bubuk keju
+T0214,Mie Instan,Lemonilo Pedas Korea,bumbu rempah
+T0215,Mie Instan,Gaga 100 Extra Pedas Jalapeno,tepung terigu
+T0215,Mie Instan,Gaga 100 Extra Pedas Jalapeno,minyak nabati
+T0215,Mie Instan,Gaga 100 Extra Pedas Jalapeno,garam
+T0215,Mie Instan,Gaga 100 Extra Pedas Jalapeno,bumbu pedas jalapeno
+T0215,Mie Instan,Gaga 100 Extra Pedas Jalapeno,msg
+T0215,Mie Instan,Gaga 100 Extra Pedas Jalapeno,cabai
+T0216,Mie Instan,Gaga 100 Extra Pedas Lada Hitam,tepung terigu
+T0216,Mie Instan,Gaga 100 Extra Pedas Lada Hitam,minyak nabati
+T0216,Mie Instan,Gaga 100 Extra Pedas Lada Hitam,garam
+T0216,Mie Instan,Gaga 100 Extra Pedas Lada Hitam,bumbu lada hitam
+T0216,Mie Instan,Gaga 100 Extra Pedas Lada Hitam,msg
+T0216,Mie Instan,Gaga 100 Extra Pedas Lada Hitam,kecap manis
+T0217,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,tepung terigu
+T0217,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,minyak nabati
+T0217,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,garam
+T0217,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,bubuk kaldu ayam
+T0217,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,msg
+T0217,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,bawang merah
+T0218,Mie Instan,Sarimi Gelas Rasa Soto,tepung terigu
+T0218,Mie Instan,Sarimi Gelas Rasa Soto,minyak nabati
+T0218,Mie Instan,Sarimi Gelas Rasa Soto,garam
+T0218,Mie Instan,Sarimi Gelas Rasa Soto,bubuk bumbu soto
+T0218,Mie Instan,Sarimi Gelas Rasa Soto,msg
+T0218,Mie Instan,Sarimi Gelas Rasa Soto,jeruk nipis kering
+T0219,Teh Kemasan,Teh Gelas,air
+T0219,Teh Kemasan,Teh Gelas,gula
+T0219,Teh Kemasan,Teh Gelas,ekstrak teh daun
+T0219,Teh Kemasan,Teh Gelas,perisa
+T0220,Teh Kemasan,Teh Javana Gula Batu,air
+T0220,Teh Kemasan,Teh Javana Gula Batu,gula batu
+T0220,Teh Kemasan,Teh Javana Gula Batu,ekstrak teh melati
+T0220,Teh Kemasan,Teh Javana Gula Batu,perisa
+T0221,Minuman Teh,Fruit Tea Apel,air
+T0221,Minuman Teh,Fruit Tea Apel,gula
+T0221,Minuman Teh,Fruit Tea Apel,ekstrak teh hitam
+T0221,Minuman Teh,Fruit Tea Apel,konsentrat jus apel
+T0221,Minuman Teh,Fruit Tea Apel,perisa
+T0221,Minuman Teh,Fruit Tea Apel,pengatur keasaman
+T0222,Minuman Teh,Fruit Tea Blackcurrant,air
+T0222,Minuman Teh,Fruit Tea Blackcurrant,gula
+T0222,Minuman Teh,Fruit Tea Blackcurrant,ekstrak teh hitam
+T0222,Minuman Teh,Fruit Tea Blackcurrant,konsentrat jus blackcurrant
+T0222,Minuman Teh,Fruit Tea Blackcurrant,perisa
+T0223,Minuman Berperisa,Ale-Ale Jeruk,air
+T0223,Minuman Berperisa,Ale-Ale Jeruk,gula
+T0223,Minuman Berperisa,Ale-Ale Jeruk,pengatur keasaman
+T0223,Minuman Berperisa,Ale-Ale Jeruk,perisa
+T0223,Minuman Berperisa,Ale-Ale Jeruk,pemanis buatan
+T0223,Minuman Berperisa,Ale-Ale Jeruk,pewarna makanan
+T0224,Minuman Berperisa,Ale-Ale Stroberi,air
+T0224,Minuman Berperisa,Ale-Ale Stroberi,gula
+T0224,Minuman Berperisa,Ale-Ale Stroberi,pengatur keasaman
+T0224,Minuman Berperisa,Ale-Ale Stroberi,perisa
+T0224,Minuman Berperisa,Ale-Ale Stroberi,pemanis buatan
+T0224,Minuman Berperisa,Ale-Ale Stroberi,pewarna makanan
+T0225,Kopi Kemasan,Golda Coffee Dolce Latte,air
+T0225,Kopi Kemasan,Golda Coffee Dolce Latte,gula
+T0225,Kopi Kemasan,Golda Coffee Dolce Latte,ekstrak kopi
+T0225,Kopi Kemasan,Golda Coffee Dolce Latte,susu bubuk skim
+T0225,Kopi Kemasan,Golda Coffee Dolce Latte,krimer nabati
+T0225,Kopi Kemasan,Golda Coffee Dolce Latte,penstabil
+T0226,Kopi Kemasan,Kopi Kenangan Avocado Coffee,air
+T0226,Kopi Kemasan,Kopi Kenangan Avocado Coffee,susu bubuk skim
+T0226,Kopi Kemasan,Kopi Kenangan Avocado Coffee,gula
+T0226,Kopi Kemasan,Kopi Kenangan Avocado Coffee,ekstrak kopi
+T0226,Kopi Kemasan,Kopi Kenangan Avocado Coffee,perisa
+T0226,Kopi Kemasan,Kopi Kenangan Avocado Coffee,penstabil
+T0227,Kopi Kemasan,Good Day Tiramisu,air
+T0227,Kopi Kemasan,Good Day Tiramisu,gula
+T0227,Kopi Kemasan,Good Day Tiramisu,kopi instan
+T0227,Kopi Kemasan,Good Day Tiramisu,krimer nabati
+T0227,Kopi Kemasan,Good Day Tiramisu,susu bubuk skim
+T0227,Kopi Kemasan,Good Day Tiramisu,perisa
+T0228,Kopi Instan,Kopi Abc Susu,gula
+T0228,Kopi Instan,Kopi Abc Susu,krimer nabati
+T0228,Kopi Instan,Kopi Abc Susu,kopi instan
+T0228,Kopi Instan,Kopi Abc Susu,susu bubuk skim
+T0229,Kopi Instan,Kopi Abc Mocca,gula
+T0229,Kopi Instan,Kopi Abc Mocca,krimer nabati
+T0229,Kopi Instan,Kopi Abc Mocca,kopi instan
+T0229,Kopi Instan,Kopi Abc Mocca,susu bubuk skim
+T0229,Kopi Instan,Kopi Abc Mocca,bubuk kakao
+T0229,Kopi Instan,Kopi Abc Mocca,perisa
+T0230,Kopi Instan,Luwak White Koffie Tarik Malaka,gula
+T0230,Kopi Instan,Luwak White Koffie Tarik Malaka,krimer nabati
+T0230,Kopi Instan,Luwak White Koffie Tarik Malaka,kopi instan
+T0230,Kopi Instan,Luwak White Koffie Tarik Malaka,susu bubuk skim
+T0230,Kopi Instan,Luwak White Koffie Tarik Malaka,ekstrak susu kental manis
+T0231,Kopi Instan,Torabika Susu,gula
+T0231,Kopi Instan,Torabika Susu,krimer nabati
+T0231,Kopi Instan,Torabika Susu,kopi instan
+T0231,Kopi Instan,Torabika Susu,susu bubuk full cream
+T0232,Kopi Instan,Torabika Cappuccino,gula
+T0232,Kopi Instan,Torabika Cappuccino,krimer nabati
+T0232,Kopi Instan,Torabika Cappuccino,kopi instan
+T0232,Kopi Instan,Torabika Cappuccino,choco granule
+T0232,Kopi Instan,Torabika Cappuccino,susu bubuk skim
+T0233,Susu Uht,Indomilk Uht Stroberi,susu sapi
+T0233,Susu Uht,Indomilk Uht Stroberi,air
+T0233,Susu Uht,Indomilk Uht Stroberi,gula
+T0233,Susu Uht,Indomilk Uht Stroberi,perisa
+T0233,Susu Uht,Indomilk Uht Stroberi,ekstrak stroberi
+T0233,Susu Uht,Indomilk Uht Stroberi,pewarna makanan
+T0234,Susu Uht,Indomilk Uht Melon,susu sapi
+T0234,Susu Uht,Indomilk Uht Melon,air
+T0234,Susu Uht,Indomilk Uht Melon,gula
+T0234,Susu Uht,Indomilk Uht Melon,perisa
+T0234,Susu Uht,Indomilk Uht Melon,ekstrak melon
+T0234,Susu Uht,Indomilk Uht Melon,pewarna makanan
+T0235,Susu Uht,Ultra Milk Moka,susu sapi
+T0235,Susu Uht,Ultra Milk Moka,gula
+T0235,Susu Uht,Ultra Milk Moka,cokelat
+T0235,Susu Uht,Ultra Milk Moka,ekstrak kopi
+T0235,Susu Uht,Ultra Milk Moka,penstabil
+T0236,Susu Uht,Frisian Flag Coconut Delight,susu sapi
+T0236,Susu Uht,Frisian Flag Coconut Delight,gula
+T0236,Susu Uht,Frisian Flag Coconut Delight,air kelapa
+T0236,Susu Uht,Frisian Flag Coconut Delight,susu bubuk skim
+T0236,Susu Uht,Frisian Flag Coconut Delight,perisa
+T0237,Susu Fermentasi,Cimory Yogurt Drink Lychee,susu sapi
+T0237,Susu Fermentasi,Cimory Yogurt Drink Lychee,air
+T0237,Susu Fermentasi,Cimory Yogurt Drink Lychee,gula
+T0237,Susu Fermentasi,Cimory Yogurt Drink Lychee,ekstrak leci
+T0237,Susu Fermentasi,Cimory Yogurt Drink Lychee,penstabil
+T0237,Susu Fermentasi,Cimory Yogurt Drink Lychee,kultur bakteri
+T0238,Susu Fermentasi,Cimory Yogurt Drink Mango,susu sapi
+T0238,Susu Fermentasi,Cimory Yogurt Drink Mango,air
+T0238,Susu Fermentasi,Cimory Yogurt Drink Mango,gula
+T0238,Susu Fermentasi,Cimory Yogurt Drink Mango,konsentrat mangga
+T0238,Susu Fermentasi,Cimory Yogurt Drink Mango,penstabil
+T0238,Susu Fermentasi,Cimory Yogurt Drink Mango,kultur bakteri
+T0239,Susu Fermentasi,Yakult Light,air
+T0239,Susu Fermentasi,Yakult Light,maltitol
+T0239,Susu Fermentasi,Yakult Light,susu bubuk skim
+T0239,Susu Fermentasi,Yakult Light,polidekstrosa
+T0239,Susu Fermentasi,Yakult Light,perisa
+T0239,Susu Fermentasi,Yakult Light,kultur bakteri
+T0240,Minuman Cokelat,Chocolatos Drink,gula
+T0240,Minuman Cokelat,Chocolatos Drink,krimer nabati
+T0240,Minuman Cokelat,Chocolatos Drink,bubuk kakao
+T0240,Minuman Cokelat,Chocolatos Drink,susu bubuk
+T0240,Minuman Cokelat,Chocolatos Drink,pati jagung
+T0240,Minuman Cokelat,Chocolatos Drink,ekstrak malt
+T0240,Minuman Cokelat,Chocolatos Drink,garam
+T0241,Minuman Cokelat,Beng-Beng Drink,gula
+T0241,Minuman Cokelat,Beng-Beng Drink,krimer nabati
+T0241,Minuman Cokelat,Beng-Beng Drink,susu bubuk
+T0241,Minuman Cokelat,Beng-Beng Drink,kakao massa
+T0241,Minuman Cokelat,Beng-Beng Drink,ekstrak malt
+T0241,Minuman Cokelat,Beng-Beng Drink,garam
+T0241,Minuman Cokelat,Beng-Beng Drink,perisa
+T0242,Snack Jagung,Oishi Sponge Crunch Cokelat,jagung
+T0242,Snack Jagung,Oishi Sponge Crunch Cokelat,gula
+T0242,Snack Jagung,Oishi Sponge Crunch Cokelat,minyak nabati
+T0242,Snack Jagung,Oishi Sponge Crunch Cokelat,cokelat
+T0242,Snack Jagung,Oishi Sponge Crunch Cokelat,susu bubuk
+T0242,Snack Jagung,Oishi Sponge Crunch Cokelat,susu kental manis
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,jagung
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,gula
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,minyak nabati
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,whey bubuk
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,susu bubuk
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,perisa
+T0243,Snack Jagung,Oishi Sponge Crunch Stroberi,pewarna makanan
+T0244,Keripik Kentang,Japota Sapi Panggang,kentang
+T0244,Keripik Kentang,Japota Sapi Panggang,minyak nabati
+T0244,Keripik Kentang,Japota Sapi Panggang,bumbu sapi panggang
+T0244,Keripik Kentang,Japota Sapi Panggang,msg
+T0244,Keripik Kentang,Japota Sapi Panggang,susu bubuk
+T0244,Keripik Kentang,Japota Sapi Panggang,bubuk bawang
+T0245,Keripik Kentang,Japota Rumput Laut,kentang
+T0245,Keripik Kentang,Japota Rumput Laut,minyak nabati
+T0245,Keripik Kentang,Japota Rumput Laut,bumbu rumput laut
+T0245,Keripik Kentang,Japota Rumput Laut,rumput laut kering
+T0245,Keripik Kentang,Japota Rumput Laut,msg
+T0245,Keripik Kentang,Japota Rumput Laut,gula
+T0246,Keripik Kentang,Chitato Lite Nori Seaweed,kentang
+T0246,Keripik Kentang,Chitato Lite Nori Seaweed,minyak kelapa sawit
+T0246,Keripik Kentang,Chitato Lite Nori Seaweed,bumbu nori
+T0246,Keripik Kentang,Chitato Lite Nori Seaweed,rumput laut
+T0246,Keripik Kentang,Chitato Lite Nori Seaweed,msg
+T0246,Keripik Kentang,Chitato Lite Nori Seaweed,gula
+T0247,Keripik Singkong,Qtela Balado,singkong
+T0247,Keripik Singkong,Qtela Balado,minyak kelapa sawit
+T0247,Keripik Singkong,Qtela Balado,bumbu balado
+T0247,Keripik Singkong,Qtela Balado,msg
+T0247,Keripik Singkong,Qtela Balado,cabai
+T0247,Keripik Singkong,Qtela Balado,gula
+T0248,Keripik Singkong,Kusuka Keju Bakar,singkong
+T0248,Keripik Singkong,Kusuka Keju Bakar,minyak kelapa sawit
+T0248,Keripik Singkong,Kusuka Keju Bakar,bumbu keju bakar
+T0248,Keripik Singkong,Kusuka Keju Bakar,gula
+T0248,Keripik Singkong,Kusuka Keju Bakar,garam
+T0248,Keripik Singkong,Kusuka Keju Bakar,susu bubuk
+T0248,Keripik Singkong,Kusuka Keju Bakar,msg
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,tepung tapioka
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,minyak nabati
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,bumbu sapi panggang
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,msg
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,garam
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,gula
+T0249,Snack Gandum,Pilus Garuda Sapi Panggang,ekstrak daging
+T0250,Snack Gandum,Pilus Garuda Pedas,tepung tapioka
+T0250,Snack Gandum,Pilus Garuda Pedas,minyak nabati
+T0250,Snack Gandum,Pilus Garuda Pedas,bumbu pedas
+T0250,Snack Gandum,Pilus Garuda Pedas,cabai
+T0250,Snack Gandum,Pilus Garuda Pedas,msg
+T0250,Snack Gandum,Pilus Garuda Pedas,garam
+T0250,Snack Gandum,Pilus Garuda Pedas,gula
+T0251,Wafer,Nabati Richeese Black,tepung terigu
+T0251,Wafer,Nabati Richeese Black,minyak nabati
+T0251,Wafer,Nabati Richeese Black,gula
+T0251,Wafer,Nabati Richeese Black,bubuk keju
+T0251,Wafer,Nabati Richeese Black,pewarna makanan
+T0251,Wafer,Nabati Richeese Black,whey bubuk
+T0252,Wafer,Nabati Pink Lava,tepung terigu
+T0252,Wafer,Nabati Pink Lava,minyak nabati
+T0252,Wafer,Nabati Pink Lava,gula
+T0252,Wafer,Nabati Pink Lava,krim stroberi
+T0252,Wafer,Nabati Pink Lava,susu bubuk
+T0252,Wafer,Nabati Pink Lava,garam
+T0252,Wafer,Nabati Pink Lava,pewarna makanan
+T0253,Biskuit,Oreo Strawberry,tepung terigu
+T0253,Biskuit,Oreo Strawberry,gula
+T0253,Biskuit,Oreo Strawberry,minyak nabati
+T0253,Biskuit,Oreo Strawberry,bubuk kakao
+T0253,Biskuit,Oreo Strawberry,krim stroberi
+T0253,Biskuit,Oreo Strawberry,garam
+T0253,Biskuit,Oreo Strawberry,pengembang
+T0254,Biskuit,Oreo Blueberry,tepung terigu
+T0254,Biskuit,Oreo Blueberry,gula
+T0254,Biskuit,Oreo Blueberry,minyak nabati
+T0254,Biskuit,Oreo Blueberry,bubuk kakao
+T0254,Biskuit,Oreo Blueberry,krim blueberry
+T0254,Biskuit,Oreo Blueberry,ekstrak es krim
+T0254,Biskuit,Oreo Blueberry,garam
+T0255,Biskuit,Roma Sari Gandum,tepung gandum
+T0255,Biskuit,Roma Sari Gandum,minyak nabati
+T0255,Biskuit,Roma Sari Gandum,gula
+T0255,Biskuit,Roma Sari Gandum,ekstrak malt
+T0255,Biskuit,Roma Sari Gandum,garam
+T0255,Biskuit,Roma Sari Gandum,susu bubuk skim
+T0255,Biskuit,Roma Sari Gandum,pengembang
+T0256,Biskuit,Roma Sari Gandum Cokelat,tepung gandum
+T0256,Biskuit,Roma Sari Gandum Cokelat,minyak nabati
+T0256,Biskuit,Roma Sari Gandum Cokelat,gula
+T0256,Biskuit,Roma Sari Gandum Cokelat,ekstrak malt
+T0256,Biskuit,Roma Sari Gandum Cokelat,cokelat
+T0256,Biskuit,Roma Sari Gandum Cokelat,kakao massa
+T0257,Biskuit,Gery Saluut Malkist Cokelat,tepung terigu
+T0257,Biskuit,Gery Saluut Malkist Cokelat,minyak nabati
+T0257,Biskuit,Gery Saluut Malkist Cokelat,cokelat
+T0257,Biskuit,Gery Saluut Malkist Cokelat,gula
+T0257,Biskuit,Gery Saluut Malkist Cokelat,tepung tapioka
+T0257,Biskuit,Gery Saluut Malkist Cokelat,susu bubuk
+T0257,Biskuit,Gery Saluut Malkist Cokelat,ragi
+T0257,Biskuit,Gery Saluut Malkist Cokelat,garam
+T0258,Biskuit,Biskuat Cokelat,tepung terigu
+T0258,Biskuit,Biskuat Cokelat,gula
+T0258,Biskuit,Biskuat Cokelat,minyak nabati
+T0258,Biskuit,Biskuat Cokelat,bubuk kakao
+T0258,Biskuit,Biskuat Cokelat,vitamin
+T0258,Biskuit,Biskuat Cokelat,mineral
+T0258,Biskuit,Biskuat Cokelat,ekstrak malt
+T0259,Biskuit,Slai O'Lai Nanas,tepung terigu
+T0259,Biskuit,Slai O'Lai Nanas,selai nanas
+T0259,Biskuit,Slai O'Lai Nanas,gula
+T0259,Biskuit,Slai O'Lai Nanas,minyak nabati
+T0259,Biskuit,Slai O'Lai Nanas,glukosa
+T0259,Biskuit,Slai O'Lai Nanas,susu bubuk
+T0259,Biskuit,Slai O'Lai Nanas,tepung tapioka
+T0259,Biskuit,Slai O'Lai Nanas,garam
+T0260,Biskuit,Slai O'Lai Blueberry,tepung terigu
+T0260,Biskuit,Slai O'Lai Blueberry,selai blueberry
+T0260,Biskuit,Slai O'Lai Blueberry,gula
+T0260,Biskuit,Slai O'Lai Blueberry,minyak nabati
+T0260,Biskuit,Slai O'Lai Blueberry,glukosa
+T0260,Biskuit,Slai O'Lai Blueberry,susu bubuk
+T0260,Biskuit,Slai O'Lai Blueberry,garam
+T0261,Permen,Yupi Gummy Bears,sirup glukosa
+T0261,Permen,Yupi Gummy Bears,gula
+T0261,Permen,Yupi Gummy Bears,air
+T0261,Permen,Yupi Gummy Bears,penstabil
+T0261,Permen,Yupi Gummy Bears,pengatur keasaman
+T0261,Permen,Yupi Gummy Bears,perisa
+T0261,Permen,Yupi Gummy Bears,pewarna makanan
+T0262,Permen,Yupi Strawberry Kiss,sirup glukosa
+T0262,Permen,Yupi Strawberry Kiss,gula
+T0262,Permen,Yupi Strawberry Kiss,air
+T0262,Permen,Yupi Strawberry Kiss,penstabil
+T0262,Permen,Yupi Strawberry Kiss,jus stroberi
+T0262,Permen,Yupi Strawberry Kiss,perisa
+T0262,Permen,Yupi Strawberry Kiss,pewarna makanan
+T0263,Permen,Relaxa,gula
+T0263,Permen,Relaxa,glukosa
+T0263,Permen,Relaxa,ekstrak mint
+T0263,Permen,Relaxa,perisa
+T0263,Permen,Relaxa,pewarna makanan
+T0264,Permen,Fox'S Crystal Clear,gula
+T0264,Permen,Fox'S Crystal Clear,sirup glukosa
+T0264,Permen,Fox'S Crystal Clear,pengatur keasaman
+T0264,Permen,Fox'S Crystal Clear,ekstrak buah-buahan
+T0264,Permen,Fox'S Crystal Clear,pewarna makanan
+T0265,Permen,Nano Nano Asam Manis Pedas,gula
+T0265,Permen,Nano Nano Asam Manis Pedas,sirup glukosa
+T0265,Permen,Nano Nano Asam Manis Pedas,garam
+T0265,Permen,Nano Nano Asam Manis Pedas,pengatur keasaman
+T0265,Permen,Nano Nano Asam Manis Pedas,ekstrak asam jawa
+T0265,Permen,Nano Nano Asam Manis Pedas,cabai
+T0266,Permen,Hexos Mint,gula
+T0266,Permen,Hexos Mint,glukosa
+T0266,Permen,Hexos Mint,ekstrak mint
+T0266,Permen,Hexos Mint,menthol
+T0266,Permen,Hexos Mint,eucalyptus oil
+T0267,Permen Karet,Big Babol Stroberi,gula
+T0267,Permen Karet,Big Babol Stroberi,gum base
+T0267,Permen Karet,Big Babol Stroberi,sirup glukosa
+T0267,Permen Karet,Big Babol Stroberi,pengatur keasaman
+T0267,Permen Karet,Big Babol Stroberi,perisa
+T0267,Permen Karet,Big Babol Stroberi,pewarna makanan
+T0268,Cokelat,Beng-Beng Share It,glukosa
+T0268,Cokelat,Beng-Beng Share It,gula
+T0268,Cokelat,Beng-Beng Share It,susu bubuk
+T0268,Cokelat,Beng-Beng Share It,tepung terigu
+T0268,Cokelat,Beng-Beng Share It,minyak nabati
+T0268,Cokelat,Beng-Beng Share It,lemak kakao
+T0268,Cokelat,Beng-Beng Share It,kakao massa
+T0268,Cokelat,Beng-Beng Share It,sereal
+T0269,Cokelat,Choki Choki,gula
+T0269,Cokelat,Choki Choki,minyak nabati
+T0269,Cokelat,Choki Choki,bubuk kakao
+T0269,Cokelat,Choki Choki,whey bubuk
+T0269,Cokelat,Choki Choki,susu bubuk skim
+T0269,Cokelat,Choki Choki,lesitin kedelai
+T0270,Cokelat,Delfi Dairy Milk,gula
+T0270,Cokelat,Delfi Dairy Milk,susu bubuk full cream
+T0270,Cokelat,Delfi Dairy Milk,lemak kakao
+T0270,Cokelat,Delfi Dairy Milk,kakao massa
+T0270,Cokelat,Delfi Dairy Milk,lesitin kedelai
+T0270,Cokelat,Delfi Dairy Milk,perisa
+T0271,Kecap Manis,Kecap Sedaap,gula
+T0271,Kecap Manis,Kecap Sedaap,air
+T0271,Kecap Manis,Kecap Sedaap,kedelai hitam
+T0271,Kecap Manis,Kecap Sedaap,garam
+T0271,Kecap Manis,Kecap Sedaap,penguat rasa
+T0271,Kecap Manis,Kecap Sedaap,natrium benzoat
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,air
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,cabai
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,gula
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,garam
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,bawang putih
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,pati modifikasi
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,pengatur keasaman
+T0272,Saus Sambal,Saus Sambal Indofood Pedas,pengawet
+T0273,Saus Sambal,Saus Sambal Indofood Ekstra Pedas,air
+T0273,Saus Sambal,Saus Sambal Indofood Ekstra Pedas,cabai
+T0273,Saus Sambal,Saus Sambal Indofood Ekstra Pedas,gula
+T0273,Saus Sambal,Saus Sambal Indofood Ekstra Pedas,garam
+T0273,Saus Sambal,Saus Sambal Indofood Ekstra Pedas,bawang putih
+T0273,Saus Sambal,Saus Sambal Indofood Ekstra Pedas,pengatur keasaman
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,garam
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,gula
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,ekstrak daging ayam
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,terasi bubuk
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,bawang merah
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,bawang putih
+T0274,Bumbu Instan,Sasa Bumbu Nasi Goreng Jawa,msg
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,tepung terigu
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,tepung tapioka
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,garam
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,msg
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,bawang putih
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,merica
+T0275,Bumbu Instan,Sasa Tepung Bumbu Serbaguna,pengembang
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,rempah-rempah
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,garam
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,gula
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,minyak nabati
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,santan bubuk
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,msg
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,bawang merah
+T0276,Bumbu Instan,Indofood Bumbu Opor Ayam,bawang putih
+T0277,Bumbu Instan,Indofood Bumbu Rendang,rempah-rempah
+T0277,Bumbu Instan,Indofood Bumbu Rendang,garam
+T0277,Bumbu Instan,Indofood Bumbu Rendang,minyak nabati
+T0277,Bumbu Instan,Indofood Bumbu Rendang,kelapa sangrai
+T0277,Bumbu Instan,Indofood Bumbu Rendang,gula
+T0277,Bumbu Instan,Indofood Bumbu Rendang,msg
+T0277,Bumbu Instan,Indofood Bumbu Rendang,bawang putih
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,garam
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,gula
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,ekstrak daging sapi
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,lemak sapi
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,msg
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,bawang putih
+T0278,Penyedap Rasa,Sasa Kaldu Sapi,lada putih
+T0279,Madu,Madu Rasa Original,madu
+T0279,Madu,Madu Rasa Original,glukosa
+T0279,Madu,Madu Rasa Original,fruktosa
+T0280,Madu,Madu Rasa Jeruk Nipis,madu
+T0280,Madu,Madu Rasa Jeruk Nipis,glukosa
+T0280,Madu,Madu Rasa Jeruk Nipis,fruktosa
+T0280,Madu,Madu Rasa Jeruk Nipis,ekstrak jeruk nipis
+T0280,Madu,Madu Rasa Jeruk Nipis,perisa
+T0281,Sirup,Sirup Abc Jeruk Florida,gula
+T0281,Sirup,Sirup Abc Jeruk Florida,air
+T0281,Sirup,Sirup Abc Jeruk Florida,konsentrat jeruk florida
+T0281,Sirup,Sirup Abc Jeruk Florida,pengatur keasaman
+T0281,Sirup,Sirup Abc Jeruk Florida,perisa
+T0281,Sirup,Sirup Abc Jeruk Florida,pewarna makanan
+T0282,Sirup,Sirup Abc Leci,gula
+T0282,Sirup,Sirup Abc Leci,air
+T0282,Sirup,Sirup Abc Leci,perisa
+T0282,Sirup,Sirup Abc Leci,pengatur keasaman
+T0282,Sirup,Sirup Abc Leci,natrium benzoat
+T0283,Margarin,Forvita Margarin,minyak nabati
+T0283,Margarin,Forvita Margarin,air
+T0283,Margarin,Forvita Margarin,garam
+T0283,Margarin,Forvita Margarin,pengemulsi
+T0283,Margarin,Forvita Margarin,perisa
+T0283,Margarin,Forvita Margarin,vitamin
+T0284,Mentega,Anchor Unsalted Butter,susu sapi
+T0284,Mentega,Anchor Unsalted Butter,air
+T0285,Selai,Ceres Meses Hagelslag,gula
+T0285,Selai,Ceres Meses Hagelslag,kakao massa
+T0285,Selai,Ceres Meses Hagelslag,lemak kakao
+T0285,Selai,Ceres Meses Hagelslag,pelapis
+T0285,Selai,Ceres Meses Hagelslag,lesitin kedelai
+T0285,Selai,Ceres Meses Hagelslag,perisa
+T0286,Selai,Skippy Peanut Butter Creamy,kacang tanah panggang
+T0286,Selai,Skippy Peanut Butter Creamy,gula
+T0286,Selai,Skippy Peanut Butter Creamy,minyak nabati
+T0286,Selai,Skippy Peanut Butter Creamy,garam
+T0287,Selai,Skippy Peanut Butter Chunky,kacang tanah panggang
+T0287,Selai,Skippy Peanut Butter Chunky,potongan kacang tanah
+T0287,Selai,Skippy Peanut Butter Chunky,gula
+T0287,Selai,Skippy Peanut Butter Chunky,minyak nabati
+T0287,Selai,Skippy Peanut Butter Chunky,garam
+T0288,Agar-Agar,Swallow Globe Agar-Agar Powder,bubuk agar-agar ekstrak rumput laut
+T0288,Agar-Agar,Swallow Globe Agar-Agar Powder,pewarna makanan
+T0289,Beras,Beras Maknyuss,beras setra ramos kualitas premium tanpa pemutih
+T0289,Beras,Beras Maknyuss,tanpa pengawet
+T0289,Beras,Beras Maknyuss,tanpa pewangi
+T0290,Minyak Goreng,Bimoli Minyak Goreng,minyak kelapa sawit
+T0290,Minyak Goreng,Bimoli Minyak Goreng,vitamin
+T0291,Minyak Goreng,Sunco Minyak Goreng,minyak kelapa sawit
+T0291,Minyak Goreng,Sunco Minyak Goreng,vitamin
+T0291,Minyak Goreng,Sunco Minyak Goreng,antioksidan
+T0292,Minyak Goreng,Filma Minyak Goreng,minyak kelapa sawit
+T0292,Minyak Goreng,Filma Minyak Goreng,vitamin
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,kacang tanah
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,tepung terigu
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,minyak nabati
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,bumbu barbeque
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,garam
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,gula
+T0293,Kacang,Kacang Dua Kelinci Sukro Barbeque,msg
+T0294,Kacang,Kacang Dua Kelinci Tic Tac,tepung tapioka
+T0294,Kacang,Kacang Dua Kelinci Tic Tac,minyak nabati
+T0294,Kacang,Kacang Dua Kelinci Tic Tac,bawang putih
+T0294,Kacang,Kacang Dua Kelinci Tic Tac,garam
+T0294,Kacang,Kacang Dua Kelinci Tic Tac,gula
+T0294,Kacang,Kacang Dua Kelinci Tic Tac,msg
+T0295,Es Krim,Campina Neapolitan,air
+T0295,Es Krim,Campina Neapolitan,gula
+T0295,Es Krim,Campina Neapolitan,susu bubuk skim
+T0295,Es Krim,Campina Neapolitan,minyak nabati
+T0295,Es Krim,Campina Neapolitan,cokelat
+T0295,Es Krim,Campina Neapolitan,ekstrak stroberi
+T0295,Es Krim,Campina Neapolitan,perisa
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,air
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,gula
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,susu bubuk
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,minyak nabati
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,cokelat
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,butiran kacang
+T0296,Es Krim,Joyday Crunchy Chocolate Vanilla,perisa
+T0297,Saus Sambal,Sasa Sambal Asli,cabai
+T0297,Saus Sambal,Sasa Sambal Asli,air
+T0297,Saus Sambal,Sasa Sambal Asli,gula
+T0297,Saus Sambal,Sasa Sambal Asli,garam
+T0297,Saus Sambal,Sasa Sambal Asli,bawang putih
+T0297,Saus Sambal,Sasa Sambal Asli,pati modifikasi
+T0297,Saus Sambal,Sasa Sambal Asli,pengatur keasaman
+T0297,Saus Sambal,Sasa Sambal Asli,msg
+T0297,Saus Sambal,Sasa Sambal Asli,natrium benzoat
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,cabai
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,air
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,gula
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,garam
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,bawang putih
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,pati modifikasi
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,pengatur keasaman
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,msg
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,natrium benzoat
+T0298,Saus Sambal,Sasa Sambal Ekstra Pedas,perisa
+T0299,Minuman Kopi,Good Day Avocado Delight,air
+T0299,Minuman Kopi,Good Day Avocado Delight,gula
+T0299,Minuman Kopi,Good Day Avocado Delight,kopi instan
+T0299,Minuman Kopi,Good Day Avocado Delight,susu bubuk skim
+T0299,Minuman Kopi,Good Day Avocado Delight,krimer nabati
+T0299,Minuman Kopi,Good Day Avocado Delight,pengemulsi
+T0299,Minuman Kopi,Good Day Avocado Delight,perisa
+T0299,Minuman Kopi,Good Day Avocado Delight,natrium benzoat
+T0300,Minuman Kopi,Kopiko Lucky Day,air
+T0300,Minuman Kopi,Kopiko Lucky Day,susu sapi
+T0300,Minuman Kopi,Kopiko Lucky Day,gula
+T0300,Minuman Kopi,Kopiko Lucky Day,kopi instan
+T0300,Minuman Kopi,Kopiko Lucky Day,krimer nabati
+T0300,Minuman Kopi,Kopiko Lucky Day,pengemulsi
+T0300,Minuman Kopi,Kopiko Lucky Day,pengatur keasaman
+T0300,Minuman Kopi,Kopiko Lucky Day,natrium benzoat
+T0301,Minuman Isotonik,Mizone Rasa Lychee,air
+T0301,Minuman Isotonik,Mizone Rasa Lychee,gula
+T0301,Minuman Isotonik,Mizone Rasa Lychee,fruktosa
+T0301,Minuman Isotonik,Mizone Rasa Lychee,pengatur keasaman
+T0301,Minuman Isotonik,Mizone Rasa Lychee,garam
+T0301,Minuman Isotonik,Mizone Rasa Lychee,kalium klorida
+T0301,Minuman Isotonik,Mizone Rasa Lychee,kalsium laktat
+T0301,Minuman Isotonik,Mizone Rasa Lychee,natrium benzoat
+T0301,Minuman Isotonik,Mizone Rasa Lychee,perisa
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,air
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,gula
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,sirup glukosa
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,karagenan
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,konnyaku bubuk
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,pengatur keasaman
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,perisa
+T0302,Jelly Drink,Okky Jelly Drink Stroberi,natrium benzoat
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,gula
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,sari komposisi kedelai
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,air
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,garam
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,bawang hitam
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,natrium benzoat
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,pengatur keasaman
+T0303,Kecap Manis,Abc Kecap Manis Black Garlic,penguat rasa
+T0304,Saus Cabai,Belibis Saus Tomat,pasta tomat
+T0304,Saus Cabai,Belibis Saus Tomat,air
+T0304,Saus Cabai,Belibis Saus Tomat,gula
+T0304,Saus Cabai,Belibis Saus Tomat,garam
+T0304,Saus Cabai,Belibis Saus Tomat,pati modifikasi
+T0304,Saus Cabai,Belibis Saus Tomat,bawang putih
+T0304,Saus Cabai,Belibis Saus Tomat,pengatur keasaman
+T0304,Saus Cabai,Belibis Saus Tomat,natrium benzoat
+T0305,Minuman Soda,Big Cola Stroberi,air
+T0305,Minuman Soda,Big Cola Stroberi,gula
+T0305,Minuman Soda,Big Cola Stroberi,pengatur keasaman
+T0305,Minuman Soda,Big Cola Stroberi,natrium benzoat
+T0305,Minuman Soda,Big Cola Stroberi,perisa
+T0305,Minuman Soda,Big Cola Stroberi,pewarna makanan
+T0306,Sirup,Marjan Boudoin Cocopandan,gula
+T0306,Sirup,Marjan Boudoin Cocopandan,air
+T0306,Sirup,Marjan Boudoin Cocopandan,pengatur keasaman
+T0306,Sirup,Marjan Boudoin Cocopandan,perisa
+T0306,Sirup,Marjan Boudoin Cocopandan,natrium benzoat
+T0306,Sirup,Marjan Boudoin Cocopandan,pewarna makanan
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,cabai
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,gula
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,minyak nabati
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,terasi
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,garam
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,air
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,pati modifikasi
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,msg
+T0307,Sambal Tradisional,Finna Paket Sambal Uleg Terasi,natrium benzoat
+T0308,Minuman Energi,Hemaviton Jreng Plus,gula
+T0308,Minuman Energi,Hemaviton Jreng Plus,pengatur keasaman
+T0308,Minuman Energi,Hemaviton Jreng Plus,taurin
+T0308,Minuman Energi,Hemaviton Jreng Plus,ekstrak ginseng
+T0308,Minuman Energi,Hemaviton Jreng Plus,vitamin
+T0308,Minuman Energi,Hemaviton Jreng Plus,aspartam
+T0308,Minuman Energi,Hemaviton Jreng Plus,natrium benzoat
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,air
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,gula
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,cabai
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,ekstrak tiram
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,garam
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,pati modifikasi
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,msg
+T0309,Saus Tiram,Saori Saus Tiram Selera Pedas,natrium benzoat
+T0310,Minuman Jus,Jus Abc Kacang Hijau,sari kacang hijau
+T0310,Minuman Jus,Jus Abc Kacang Hijau,air
+T0310,Minuman Jus,Jus Abc Kacang Hijau,gula
+T0310,Minuman Jus,Jus Abc Kacang Hijau,santan kelapa
+T0310,Minuman Jus,Jus Abc Kacang Hijau,gula merah
+T0310,Minuman Jus,Jus Abc Kacang Hijau,garam
+T0310,Minuman Jus,Jus Abc Kacang Hijau,pengemulsi
+T0310,Minuman Jus,Jus Abc Kacang Hijau,pengatur keasaman
+T0311,Saus Tomat,Del Monte Tomato Ketchup,pasta tomat
+T0311,Saus Tomat,Del Monte Tomato Ketchup,air
+T0311,Saus Tomat,Del Monte Tomato Ketchup,gula
+T0311,Saus Tomat,Del Monte Tomato Ketchup,garam
+T0311,Saus Tomat,Del Monte Tomato Ketchup,pati modifikasi
+T0311,Saus Tomat,Del Monte Tomato Ketchup,cuka
+T0311,Saus Tomat,Del Monte Tomato Ketchup,bawang putih
+T0311,Saus Tomat,Del Monte Tomato Ketchup,natrium benzoat
+T0311,Saus Tomat,Del Monte Tomato Ketchup,perisa
+T0312,Kecap Manis,Kecap Sedaap Kedelai Hitam,gula
+T0312,Kecap Manis,Kecap Sedaap Kedelai Hitam,air
+T0312,Kecap Manis,Kecap Sedaap Kedelai Hitam,kedelai hitam
+T0312,Kecap Manis,Kecap Sedaap Kedelai Hitam,garam
+T0312,Kecap Manis,Kecap Sedaap Kedelai Hitam,natrium benzoat
+T0312,Kecap Manis,Kecap Sedaap Kedelai Hitam,disodium inosinat
+T0313,Minuman Soda,Coca-Cola Zero Sugar,air
+T0313,Minuman Soda,Coca-Cola Zero Sugar,pewarna makanan
+T0313,Minuman Soda,Coca-Cola Zero Sugar,pengatur keasaman
+T0313,Minuman Soda,Coca-Cola Zero Sugar,aspartam
+T0313,Minuman Soda,Coca-Cola Zero Sugar,acesulfame-k
+T0313,Minuman Soda,Coca-Cola Zero Sugar,natrium benzoat
+T0313,Minuman Soda,Coca-Cola Zero Sugar,kafein
+T0314,Minuman Teh,Mountea Rasa Apel,air
+T0314,Minuman Teh,Mountea Rasa Apel,gula
+T0314,Minuman Teh,Mountea Rasa Apel,ekstrak teh
+T0314,Minuman Teh,Mountea Rasa Apel,pengatur keasaman
+T0314,Minuman Teh,Mountea Rasa Apel,perisa
+T0314,Minuman Teh,Mountea Rasa Apel,pemanis buatan
+T0314,Minuman Teh,Mountea Rasa Apel,natrium benzoat
+T0315,Jelly Drink,Inaco Mini Jelly Variety,air
+T0315,Jelly Drink,Inaco Mini Jelly Variety,gula
+T0315,Jelly Drink,Inaco Mini Jelly Variety,nata de coco
+T0315,Jelly Drink,Inaco Mini Jelly Variety,karagenan
+T0315,Jelly Drink,Inaco Mini Jelly Variety,pengatur keasaman
+T0315,Jelly Drink,Inaco Mini Jelly Variety,perisa
+T0315,Jelly Drink,Inaco Mini Jelly Variety,pemanis buatan
+T0315,Jelly Drink,Inaco Mini Jelly Variety,natrium benzoat
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,susu sapi
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,air
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,gula
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,susu bubuk full cream
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,penstabil
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,perisa
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,kultur bakteri
+T0316,Yogurt Drink,Cimory Yogurt Drink Blueberry,natrium benzoat
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,tepung terigu
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,air
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,gula
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,cokelat
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,margarin
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,ragi
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,garam
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,pengemulsi
+T0317,Roti Kasur,Sari Roti Roti Kasur Cokelat,kalsium propionat
+T0318,Roti Sobek,Myroti Roti Sobek Manis,tepung terigu
+T0318,Roti Sobek,Myroti Roti Sobek Manis,air
+T0318,Roti Sobek,Myroti Roti Sobek Manis,gula
+T0318,Roti Sobek,Myroti Roti Sobek Manis,margarin
+T0318,Roti Sobek,Myroti Roti Sobek Manis,ragi
+T0318,Roti Sobek,Myroti Roti Sobek Manis,garam
+T0318,Roti Sobek,Myroti Roti Sobek Manis,pengemulsi
+T0318,Roti Sobek,Myroti Roti Sobek Manis,susu bubuk
+T0318,Roti Sobek,Myroti Roti Sobek Manis,kalsium propionat
+T0319,Roti Burger,Sari Roti Bun Burger,tepung terigu
+T0319,Roti Burger,Sari Roti Bun Burger,air
+T0319,Roti Burger,Sari Roti Bun Burger,gula
+T0319,Roti Burger,Sari Roti Bun Burger,margarin
+T0319,Roti Burger,Sari Roti Bun Burger,ragi
+T0319,Roti Burger,Sari Roti Bun Burger,garam
+T0319,Roti Burger,Sari Roti Bun Burger,lemak roti
+T0319,Roti Burger,Sari Roti Bun Burger,pengemulsi
+T0319,Roti Burger,Sari Roti Bun Burger,kalsium propionat
+T0320,Roti Tawar,Sari Roti Tawar Kupas,tepung terigu
+T0320,Roti Tawar,Sari Roti Tawar Kupas,air
+T0320,Roti Tawar,Sari Roti Tawar Kupas,gula
+T0320,Roti Tawar,Sari Roti Tawar Kupas,minyak nabati
+T0320,Roti Tawar,Sari Roti Tawar Kupas,ragi
+T0320,Roti Tawar,Sari Roti Tawar Kupas,garam
+T0320,Roti Tawar,Sari Roti Tawar Kupas,pengemulsi
+T0320,Roti Tawar,Sari Roti Tawar Kupas,kalsium propionat
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,tepung terigu
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,air
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,selai srikaya
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,gula
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,margarin
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,telur
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,ragi
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,pengemulsi
+T0321,Roti Manis,Sharon Roti Manis Isi Srikaya,kalsium propionat
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,tepung terigu
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,air
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,gula
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,margarin
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,ragi
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,garam
+T0322,Roti Tawar,Lauws Roti Tawar Klasik,kalsium propionat
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,tepung terigu
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,gula
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,margarin
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,air
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,telur
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,ragi
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,garam
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,pengemulsi
+T0323,Roti Sisir,Sari Roti Roti Sisir Mentega,kalsium propionat
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,tepung terigu
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,kacang merah
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,gula
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,margarin
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,air
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,ragi
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,garam
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,pengemulsi
+T0324,Roti Manis,Myroti Roti Isi Kacang Merah,kalsium propionat
+T0325,Roti Tawar,Sari Roti Tawar Raisin,tepung terigu
+T0325,Roti Tawar,Sari Roti Tawar Raisin,kismis
+T0325,Roti Tawar,Sari Roti Tawar Raisin,gula
+T0325,Roti Tawar,Sari Roti Tawar Raisin,air
+T0325,Roti Tawar,Sari Roti Tawar Raisin,margarin
+T0325,Roti Tawar,Sari Roti Tawar Raisin,ragi
+T0325,Roti Tawar,Sari Roti Tawar Raisin,garam
+T0325,Roti Tawar,Sari Roti Tawar Raisin,pengemulsi
+T0325,Roti Tawar,Sari Roti Tawar Raisin,kalsium propionat
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,tepung terigu
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,cokelat
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,keju
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,gula
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,margarin
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,ragi
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,air
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,pengemulsi
+T0326,Roti Sobek,Sharon Roti Sobek Cokelat Keju,kalsium propionat
+T0327,Mie Instan,Indomie Goreng Rendang,tepung terigu
+T0327,Mie Instan,Indomie Goreng Rendang,minyak nabati
+T0327,Mie Instan,Indomie Goreng Rendang,bumbu rendang
+T0327,Mie Instan,Indomie Goreng Rendang,garam
+T0327,Mie Instan,Indomie Goreng Rendang,tepung tapioka
+T0327,Mie Instan,Indomie Goreng Rendang,msg
+T0327,Mie Instan,Indomie Goreng Rendang,gula
+T0327,Mie Instan,Indomie Goreng Rendang,pewarna makanan
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,tepung terigu
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,minyak nabati
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,garam
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,msg
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,bubuk ayam
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,bawang putih
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,bawang merah
+T0328,Mie Instan,Supermi Rasa Ayam Bawang,seledri
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,tepung terigu
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,minyak nabati
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,garam
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,tepung tapioka
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,msg
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,bumbu rasa ayam
+T0329,Mie Instan,Sarimi Isi 2 Ayam Bawang,bawang merah
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,tepung terigu
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,minyak nabati
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,garam
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,tepung tapioka
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,msg
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,perisa
+T0330,Mie Instan,Mie Sedaap Ayam Bawang Telur,telur bubuk
+T0331,Mie Instan,Mie Sedaap Soto Madura,tepung terigu
+T0331,Mie Instan,Mie Sedaap Soto Madura,minyak nabati
+T0331,Mie Instan,Mie Sedaap Soto Madura,garam
+T0331,Mie Instan,Mie Sedaap Soto Madura,bumbu soto madura
+T0331,Mie Instan,Mie Sedaap Soto Madura,msg
+T0331,Mie Instan,Mie Sedaap Soto Madura,jeruk nipis bubuk
+T0332,Mie Instan,Indomie Goreng Ayam Pop,tepung terigu
+T0332,Mie Instan,Indomie Goreng Ayam Pop,minyak nabati
+T0332,Mie Instan,Indomie Goreng Ayam Pop,bumbu ayam pop
+T0332,Mie Instan,Indomie Goreng Ayam Pop,cabai
+T0332,Mie Instan,Indomie Goreng Ayam Pop,msg
+T0332,Mie Instan,Indomie Goreng Ayam Pop,gula
+T0332,Mie Instan,Indomie Goreng Ayam Pop,garam
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,tepung terigu
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,minyak nabati
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,garam
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,msg
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,gula
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,bubuk ayam
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,bawang putih
+T0333,Mie Instan,Indomie Kuah Ayam Spesial,rempah
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,tepung terigu
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,minyak nabati
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,garam
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,kriuk ayam
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,msg
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,gula
+T0334,Mie Instan,Mie Sedaap Goreng Ayam Krispi,bawang putih
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,tepung terigu
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,minyak nabati
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,garam
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,sayuran kering
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,msg
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,bubuk soto
+T0335,Mie Instan,Sarimi Gelas Rasa Soto Ayam,ketumbar
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,tepung terigu
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,minyak nabati
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,bumbu seblak
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,kencur
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,cabai
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,kerupuk
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,msg
+T0336,Mie Instan,Indomie Seblak Hot Jeletot,garam
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,tepung terigu
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,minyak nabati
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,bubuk laksa
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,krimer nabati
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,cabai
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,msg
+T0337,Mie Instan,Mie Sedaap Singapore Spicy Laksa,gula
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,tepung terigu
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,minyak nabati
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,cabai
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,garam
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,gula
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,msg
+T0338,Mie Instan,Indomie Goreng Cabe Ijo,bubuk ayam
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,tepung terigu
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,bubuk brokoli
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,minyak nabati
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,serpihan ayam
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,garam
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,msg
+T0339,Mie Instan,Supermi Nutrimi Rasa Steak Ayam,jamur kering
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,tepung terigu
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,minyak nabati
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,cabai
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,garam
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,gula
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,msg
+T0340,Mie Instan,Mie Sedaap Korean Spicy Soup,pengental
+T0341,Mie Instan,Indomie Rasa Soto Banjar,tepung terigu
+T0341,Mie Instan,Indomie Rasa Soto Banjar,minyak nabati
+T0341,Mie Instan,Indomie Rasa Soto Banjar,bumbu soto banjar
+T0341,Mie Instan,Indomie Rasa Soto Banjar,limau bubuk
+T0341,Mie Instan,Indomie Rasa Soto Banjar,garam
+T0341,Mie Instan,Indomie Rasa Soto Banjar,gula
+T0341,Mie Instan,Indomie Rasa Soto Banjar,msg
+T0342,Snack Kentang,Pringles Potato Chips Original,kentang kering
+T0342,Snack Kentang,Pringles Potato Chips Original,minyak nabati
+T0342,Snack Kentang,Pringles Potato Chips Original,pati jagung
+T0342,Snack Kentang,Pringles Potato Chips Original,pati gandum
+T0342,Snack Kentang,Pringles Potato Chips Original,pengemulsi
+T0342,Snack Kentang,Pringles Potato Chips Original,garam
+T0342,Snack Kentang,Pringles Potato Chips Original,maltodextrin
+T0343,Snack Kentang,Pringles Sour Cream & Onion,kentang kering
+T0343,Snack Kentang,Pringles Sour Cream & Onion,minyak nabati
+T0343,Snack Kentang,Pringles Sour Cream & Onion,bumbu krim asam
+T0343,Snack Kentang,Pringles Sour Cream & Onion,bubuk bawang
+T0343,Snack Kentang,Pringles Sour Cream & Onion,msg
+T0343,Snack Kentang,Pringles Sour Cream & Onion,garam
+T0343,Snack Kentang,Pringles Sour Cream & Onion,whey bubuk
+T0344,Snack Jagung,Chiki Balls Rasa Keju,jagung
+T0344,Snack Jagung,Chiki Balls Rasa Keju,minyak kelapa sawit
+T0344,Snack Jagung,Chiki Balls Rasa Keju,bumbu rasa keju
+T0344,Snack Jagung,Chiki Balls Rasa Keju,garam
+T0344,Snack Jagung,Chiki Balls Rasa Keju,susu bubuk
+T0344,Snack Jagung,Chiki Balls Rasa Keju,msg
+T0344,Snack Jagung,Chiki Balls Rasa Keju,pewarna makanan
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,jagung
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,minyak kelapa sawit
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,bumbu rasa ayam
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,gula
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,garam
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,msg
+T0345,Snack Jagung,Chiki Balls Rasa Ayam,bawang putih
+T0346,Snack Jagung,Chiki Balls Rasa Cokelat,jagung
+T0346,Snack Jagung,Chiki Balls Rasa Cokelat,gula
+T0346,Snack Jagung,Chiki Balls Rasa Cokelat,minyak kelapa sawit
+T0346,Snack Jagung,Chiki Balls Rasa Cokelat,bubuk kakao
+T0346,Snack Jagung,Chiki Balls Rasa Cokelat,whey bubuk
+T0346,Snack Jagung,Chiki Balls Rasa Cokelat,lesitin kedelai
+T0347,Snack Singkong,Kusuka Keripik Singkong Original,singkong
+T0347,Snack Singkong,Kusuka Keripik Singkong Original,minyak kelapa sawit
+T0347,Snack Singkong,Kusuka Keripik Singkong Original,garam
+T0347,Snack Singkong,Kusuka Keripik Singkong Original,gula
+T0347,Snack Singkong,Kusuka Keripik Singkong Original,msg
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,singkong
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,minyak kelapa sawit
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,bumbu balado
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,cabai
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,gula
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,garam
+T0348,Snack Singkong,Kusuka Keripik Singkong Balado,msg
+T0349,Snack Singkong,Qtela Keripik Singkong Original,singkong
+T0349,Snack Singkong,Qtela Keripik Singkong Original,minyak kelapa sawit
+T0349,Snack Singkong,Qtela Keripik Singkong Original,garam
+T0349,Snack Singkong,Qtela Keripik Singkong Original,msg
+T0350,Snack Singkong,Qtela Keripik Singkong Balado,singkong
+T0350,Snack Singkong,Qtela Keripik Singkong Balado,minyak kelapa sawit
+T0350,Snack Singkong,Qtela Keripik Singkong Balado,bumbu balado
+T0350,Snack Singkong,Qtela Keripik Singkong Balado,gula
+T0350,Snack Singkong,Qtela Keripik Singkong Balado,garam
+T0350,Snack Singkong,Qtela Keripik Singkong Balado,msg
+T0351,Snack Ubi,Qtela Keripik Ubi Ungu,ubi ungu
+T0351,Snack Ubi,Qtela Keripik Ubi Ungu,minyak kelapa sawit
+T0351,Snack Ubi,Qtela Keripik Ubi Ungu,gula
+T0351,Snack Ubi,Qtela Keripik Ubi Ungu,garam
+T0352,Snack Rumput Laut,Tao Kae Noi Seaweed Original,rumput laut
+T0352,Snack Rumput Laut,Tao Kae Noi Seaweed Original,minyak dedak padi
+T0352,Snack Rumput Laut,Tao Kae Noi Seaweed Original,garam
+T0352,Snack Rumput Laut,Tao Kae Noi Seaweed Original,disodium inosinat
+T0352,Snack Rumput Laut,Tao Kae Noi Seaweed Original,disodium guanilat
+T0353,Snack Rumput Laut,Mamasuka Rumput Laut Panggang,rumput laut
+T0353,Snack Rumput Laut,Mamasuka Rumput Laut Panggang,minyak jagung
+T0353,Snack Rumput Laut,Mamasuka Rumput Laut Panggang,minyak wijen
+T0353,Snack Rumput Laut,Mamasuka Rumput Laut Panggang,garam
+T0353,Snack Rumput Laut,Mamasuka Rumput Laut Panggang,msg
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,tepung terigu
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,gula
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,minyak nabati
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,bubuk kakao
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,fruktosa
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,pati jagung
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,garam
+T0354,Biskuit,Oreo Sandwich Cookies Chocolate,lesitin kedelai
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,tepung terigu
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,gula
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,minyak nabati
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,bubuk kakao
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,pati jagung
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,garam
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,lesitin kedelai
+T0355,Biskuit,Oreo Sandwich Cookies Strawberry,perisa
+T0356,Biskuit,Ritz Crackers,tepung terigu
+T0356,Biskuit,Ritz Crackers,minyak nabati
+T0356,Biskuit,Ritz Crackers,gula
+T0356,Biskuit,Ritz Crackers,fruktosa
+T0356,Biskuit,Ritz Crackers,garam
+T0356,Biskuit,Ritz Crackers,pengembang
+T0356,Biskuit,Ritz Crackers,lesitin kedelai
+T0357,Wafer,Nissin Wafer Chocolate,tepung terigu
+T0357,Wafer,Nissin Wafer Chocolate,gula
+T0357,Wafer,Nissin Wafer Chocolate,minyak nabati
+T0357,Wafer,Nissin Wafer Chocolate,bubuk kakao
+T0357,Wafer,Nissin Wafer Chocolate,susu bubuk
+T0357,Wafer,Nissin Wafer Chocolate,pati jagung
+T0357,Wafer,Nissin Wafer Chocolate,garam
+T0357,Wafer,Nissin Wafer Chocolate,lesitin kedelai
+T0358,Wafer,Tango Wafer Cokelat,tepung terigu
+T0358,Wafer,Tango Wafer Cokelat,gula
+T0358,Wafer,Tango Wafer Cokelat,minyak nabati
+T0358,Wafer,Tango Wafer Cokelat,bubuk kakao
+T0358,Wafer,Tango Wafer Cokelat,susu bubuk
+T0358,Wafer,Tango Wafer Cokelat,maltodextrin
+T0358,Wafer,Tango Wafer Cokelat,garam
+T0358,Wafer,Tango Wafer Cokelat,lesitin kedelai
+T0359,Wafer,Tango Wafer Vanila,tepung terigu
+T0359,Wafer,Tango Wafer Vanila,gula
+T0359,Wafer,Tango Wafer Vanila,minyak nabati
+T0359,Wafer,Tango Wafer Vanila,susu bubuk
+T0359,Wafer,Tango Wafer Vanila,maltodextrin
+T0359,Wafer,Tango Wafer Vanila,garam
+T0359,Wafer,Tango Wafer Vanila,lesitin kedelai
+T0359,Wafer,Tango Wafer Vanila,perisa
+T0360,Wafer,Wafello Chocolate Blast,tepung terigu
+T0360,Wafer,Wafello Chocolate Blast,gula
+T0360,Wafer,Wafello Chocolate Blast,minyak nabati
+T0360,Wafer,Wafello Chocolate Blast,bubuk kakao
+T0360,Wafer,Wafello Chocolate Blast,whey bubuk
+T0360,Wafer,Wafello Chocolate Blast,garam
+T0360,Wafer,Wafello Chocolate Blast,lesitin kedelai
+T0360,Wafer,Wafello Chocolate Blast,pengembang
+T0361,Biskuit,Slai O Lai Strawberry,tepung terigu
+T0361,Biskuit,Slai O Lai Strawberry,gula
+T0361,Biskuit,Slai O Lai Strawberry,selai stroberi
+T0361,Biskuit,Slai O Lai Strawberry,minyak nabati
+T0361,Biskuit,Slai O Lai Strawberry,susu bubuk
+T0361,Biskuit,Slai O Lai Strawberry,garam
+T0361,Biskuit,Slai O Lai Strawberry,pengemulsi
+T0361,Biskuit,Slai O Lai Strawberry,pengatur keasaman
+T0362,Biskuit,Good Time Choco Chip Cookies,tepung terigu
+T0362,Biskuit,Good Time Choco Chip Cookies,choco chips
+T0362,Biskuit,Good Time Choco Chip Cookies,gula
+T0362,Biskuit,Good Time Choco Chip Cookies,margarin
+T0362,Biskuit,Good Time Choco Chip Cookies,bubuk kakao
+T0362,Biskuit,Good Time Choco Chip Cookies,telur
+T0362,Biskuit,Good Time Choco Chip Cookies,pengembang
+T0362,Biskuit,Good Time Choco Chip Cookies,lesitin kedelai
+T0362,Biskuit,Good Time Choco Chip Cookies,garam
+T0363,Biskuit,Roma Biscuit Kelapa Cream,tepung terigu
+T0363,Biskuit,Roma Biscuit Kelapa Cream,gula
+T0363,Biskuit,Roma Biscuit Kelapa Cream,minyak nabati
+T0363,Biskuit,Roma Biscuit Kelapa Cream,krim kelapa
+T0363,Biskuit,Roma Biscuit Kelapa Cream,susu bubuk
+T0363,Biskuit,Roma Biscuit Kelapa Cream,tepung tapioka
+T0363,Biskuit,Roma Biscuit Kelapa Cream,garam
+T0363,Biskuit,Roma Biscuit Kelapa Cream,pengemulsi
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,susu bubuk full cream
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,gula
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,bubuk kakao
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,susu bubuk skim
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,krimer nabati
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,maltodextrin
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,mineral
+T0364,Susu Bubuk,Dancow Fortigro Chocolate,vitamin
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,ekstrak malt
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,susu bubuk skim
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,gula
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,bubuk kakao
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,minyak nabati
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,mineral
+T0365,Susu Bubuk,Milo Activ-Go Bubuk,vitamin
+T0366,Susu Cair,Bear Brand Original,susu sapi
+T0367,Susu Uht,Indomilk Kids Cokelat,susu sapi
+T0367,Susu Uht,Indomilk Kids Cokelat,air
+T0367,Susu Uht,Indomilk Kids Cokelat,gula
+T0367,Susu Uht,Indomilk Kids Cokelat,susu bubuk skim
+T0367,Susu Uht,Indomilk Kids Cokelat,lemak susu
+T0367,Susu Uht,Indomilk Kids Cokelat,bubuk kakao
+T0367,Susu Uht,Indomilk Kids Cokelat,penstabil
+T0367,Susu Uht,Indomilk Kids Cokelat,vitamin
+T0368,Susu Uht,Frisian Flag Milky Cokelat,susu sapi
+T0368,Susu Uht,Frisian Flag Milky Cokelat,air
+T0368,Susu Uht,Frisian Flag Milky Cokelat,gula
+T0368,Susu Uht,Frisian Flag Milky Cokelat,susu bubuk skim
+T0368,Susu Uht,Frisian Flag Milky Cokelat,bubuk kakao
+T0368,Susu Uht,Frisian Flag Milky Cokelat,penstabil
+T0368,Susu Uht,Frisian Flag Milky Cokelat,pengemulsi
+T0368,Susu Uht,Frisian Flag Milky Cokelat,vitamin
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,susu sapi
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,air
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,gula
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,konsentrat stroberi
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,penstabil
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,kultur yogurt
+T0369,Yogurt,Greenfields Yogurt Drink Strawberry,perisa
+T0370,Yogurt,Kin Bulgarian Yogurt Original,susu sapi
+T0370,Yogurt,Kin Bulgarian Yogurt Original,air
+T0370,Yogurt,Kin Bulgarian Yogurt Original,gula
+T0370,Yogurt,Kin Bulgarian Yogurt Original,penstabil
+T0370,Yogurt,Kin Bulgarian Yogurt Original,kultur bakteri bulgaria
+T0371,Es Krim,Walls Paddle Pop Rainbow,air
+T0371,Es Krim,Walls Paddle Pop Rainbow,gula
+T0371,Es Krim,Walls Paddle Pop Rainbow,minyak nabati
+T0371,Es Krim,Walls Paddle Pop Rainbow,susu bubuk skim
+T0371,Es Krim,Walls Paddle Pop Rainbow,sirup glukosa
+T0371,Es Krim,Walls Paddle Pop Rainbow,penstabil
+T0371,Es Krim,Walls Paddle Pop Rainbow,pengemulsi
+T0371,Es Krim,Walls Paddle Pop Rainbow,pewarna makanan
+T0372,Es Krim,Aice Mochi Chocolate,air
+T0372,Es Krim,Aice Mochi Chocolate,gula
+T0372,Es Krim,Aice Mochi Chocolate,tepung ketan
+T0372,Es Krim,Aice Mochi Chocolate,sirup glukosa
+T0372,Es Krim,Aice Mochi Chocolate,minyak nabati
+T0372,Es Krim,Aice Mochi Chocolate,bubuk kakao
+T0372,Es Krim,Aice Mochi Chocolate,pengemulsi
+T0372,Es Krim,Aice Mochi Chocolate,penstabil
+T0373,Mentega,Blue Band Cake & Cookie,minyak nabati
+T0373,Mentega,Blue Band Cake & Cookie,air
+T0373,Mentega,Blue Band Cake & Cookie,garam
+T0373,Mentega,Blue Band Cake & Cookie,pengemulsi
+T0373,Mentega,Blue Band Cake & Cookie,vitamin
+T0373,Mentega,Blue Band Cake & Cookie,antioksidan
+T0373,Mentega,Blue Band Cake & Cookie,perisa
+T0374,Margarin,Simas Margarin,minyak nabati
+T0374,Margarin,Simas Margarin,air
+T0374,Margarin,Simas Margarin,garam
+T0374,Margarin,Simas Margarin,pengemulsi
+T0374,Margarin,Simas Margarin,pewarna makanan
+T0374,Margarin,Simas Margarin,antioksidan
+T0374,Margarin,Simas Margarin,vitamin
+T0375,Keju,Kraft Cheddar Olahan,keju cheddar
+T0375,Keju,Kraft Cheddar Olahan,air
+T0375,Keju,Kraft Cheddar Olahan,padatan susu
+T0375,Keju,Kraft Cheddar Olahan,pengemulsi
+T0375,Keju,Kraft Cheddar Olahan,garam
+T0375,Keju,Kraft Cheddar Olahan,pengatur keasaman
+T0375,Keju,Kraft Cheddar Olahan,kalsium propionat
+T0376,Keju,Prochiz Cheddar Cheese,keju cheddar
+T0376,Keju,Prochiz Cheddar Cheese,air
+T0376,Keju,Prochiz Cheddar Cheese,pati modifikasi
+T0376,Keju,Prochiz Cheddar Cheese,pengemulsi
+T0376,Keju,Prochiz Cheddar Cheese,minyak nabati
+T0376,Keju,Prochiz Cheddar Cheese,garam
+T0376,Keju,Prochiz Cheddar Cheese,kalsium propionat
+T0377,Kecap Asin,Indofood Kecap Asin,air
+T0377,Kecap Asin,Indofood Kecap Asin,kedelai
+T0377,Kecap Asin,Indofood Kecap Asin,gandum
+T0377,Kecap Asin,Indofood Kecap Asin,garam
+T0377,Kecap Asin,Indofood Kecap Asin,gula
+T0377,Kecap Asin,Indofood Kecap Asin,msg
+T0377,Kecap Asin,Indofood Kecap Asin,natrium benzoat
+T0378,Saus Sambal,Belibis Sambal Terasi,cabai
+T0378,Saus Sambal,Belibis Sambal Terasi,gula
+T0378,Saus Sambal,Belibis Sambal Terasi,terasi
+T0378,Saus Sambal,Belibis Sambal Terasi,minyak nabati
+T0378,Saus Sambal,Belibis Sambal Terasi,garam
+T0378,Saus Sambal,Belibis Sambal Terasi,air
+T0378,Saus Sambal,Belibis Sambal Terasi,msg
+T0378,Saus Sambal,Belibis Sambal Terasi,natrium benzoat
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,garam
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,msg
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,gula
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,bawang putih
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,bawang merah
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,ekstrak daging ayam
+T0379,Bumbu Instan,Sajiku Bumbu Nasi Goreng Spesial,rempah
+T0380,Bumbu Instan,Royco Kaldu Ayam,garam
+T0380,Bumbu Instan,Royco Kaldu Ayam,gula
+T0380,Bumbu Instan,Royco Kaldu Ayam,msg
+T0380,Bumbu Instan,Royco Kaldu Ayam,minyak nabati
+T0380,Bumbu Instan,Royco Kaldu Ayam,daging ayam bubuk
+T0380,Bumbu Instan,Royco Kaldu Ayam,bawang putih
+T0380,Bumbu Instan,Royco Kaldu Ayam,bawang merah
+T0380,Bumbu Instan,Royco Kaldu Ayam,kunyit
+T0381,Bumbu Instan,Masako Rasa Ayam,garam
+T0381,Bumbu Instan,Masako Rasa Ayam,gula
+T0381,Bumbu Instan,Masako Rasa Ayam,msg
+T0381,Bumbu Instan,Masako Rasa Ayam,ekstrak daging ayam
+T0381,Bumbu Instan,Masako Rasa Ayam,lemak ayam
+T0381,Bumbu Instan,Masako Rasa Ayam,bawang putih
+T0381,Bumbu Instan,Masako Rasa Ayam,rempah
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,garam
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,msg
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,gula
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,bawang putih
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,merica
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,ekstrak daging sapi
+T0382,Bumbu Instan,Sasa Bumbu Kuah Bakso,anti kempal
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,garam
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,msg
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,gula
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,bawang putih
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,bawang merah
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,daun bawang kering
+T0383,Bumbu Instan,Bumbu Racik Sayur Sop,pala
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,garam
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,tepung ketan
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,msg
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,ketumbar
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,bawang putih
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,kunyit bubuk
+T0384,Bumbu Instan,Sajiku Bumbu Ayam Goreng,jahe bubuk
+T0385,Bumbu Instan,Bumbu Racik Nasi Goreng,garam
+T0385,Bumbu Instan,Bumbu Racik Nasi Goreng,msg
+T0385,Bumbu Instan,Bumbu Racik Nasi Goreng,gula
+T0385,Bumbu Instan,Bumbu Racik Nasi Goreng,bawang merah
+T0385,Bumbu Instan,Bumbu Racik Nasi Goreng,bawang putih
+T0385,Bumbu Instan,Bumbu Racik Nasi Goreng,pewarna makanan
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,tepung terigu
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,pati jagung
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,garam
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,bawang putih
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,msg
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,merica bubuk
+T0386,Bumbu Instan,Mamasuka Tepung Bumbu Krispi,pengembang
+T0387,Bumbu Instan,Kobe Tepung Pisang Goreng,tepung terigu
+T0387,Bumbu Instan,Kobe Tepung Pisang Goreng,gula
+T0387,Bumbu Instan,Kobe Tepung Pisang Goreng,tepung beras
+T0387,Bumbu Instan,Kobe Tepung Pisang Goreng,garam
+T0387,Bumbu Instan,Kobe Tepung Pisang Goreng,vanili bubuk
+T0387,Bumbu Instan,Kobe Tepung Pisang Goreng,pengembang
+T0388,Penyedap Rasa,Moto Msg Cap Mobil,msg
+T0389,Penyedap Rasa,Sasa Inti Penyedap Rasa,msg
+T0390,Penyedap Rasa,Ajinomoto Msg Umami,msg
+T0391,Minuman Teh,Teh Pucuk Harum,air
+T0391,Minuman Teh,Teh Pucuk Harum,gula
+T0391,Minuman Teh,Teh Pucuk Harum,teh melati
+T0391,Minuman Teh,Teh Pucuk Harum,perisa
+T0391,Minuman Teh,Teh Pucuk Harum,vitamin
+T0392,Minuman Teh,Nu Green Tea Honey,air
+T0392,Minuman Teh,Nu Green Tea Honey,gula
+T0392,Minuman Teh,Nu Green Tea Honey,teh hijau
+T0392,Minuman Teh,Nu Green Tea Honey,madu
+T0392,Minuman Teh,Nu Green Tea Honey,vitamin
+T0392,Minuman Teh,Nu Green Tea Honey,perisa
+T0393,Minuman Teh,Frestea Rasa Apel,air
+T0393,Minuman Teh,Frestea Rasa Apel,gula
+T0393,Minuman Teh,Frestea Rasa Apel,ekstrak teh
+T0393,Minuman Teh,Frestea Rasa Apel,pengatur keasaman
+T0393,Minuman Teh,Frestea Rasa Apel,perisa
+T0393,Minuman Teh,Frestea Rasa Apel,vitamin
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,air
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,gula
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,susu sapi
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,kopi instan
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,krimer nabati
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,pengemulsi
+T0394,Minuman Kopi,Kopiko 78C Coffee Drink,pengatur keasaman
+T0395,Minuman Kopi,Luak White Koffie Original,gula
+T0395,Minuman Kopi,Luak White Koffie Original,krimer nabati
+T0395,Minuman Kopi,Luak White Koffie Original,kopi instan
+T0396,Minuman Kopi,Nescafe Original Can,air
+T0396,Minuman Kopi,Nescafe Original Can,gula
+T0396,Minuman Kopi,Nescafe Original Can,kopi instan
+T0396,Minuman Kopi,Nescafe Original Can,susu bubuk skim
+T0396,Minuman Kopi,Nescafe Original Can,pengemulsi
+T0396,Minuman Kopi,Nescafe Original Can,pengatur keasaman
+T0397,Minuman Jus,Buavita Jus Jambu,air
+T0397,Minuman Jus,Buavita Jus Jambu,puree jambu
+T0397,Minuman Jus,Buavita Jus Jambu,gula
+T0397,Minuman Jus,Buavita Jus Jambu,fruktosa
+T0397,Minuman Jus,Buavita Jus Jambu,vitamin
+T0397,Minuman Jus,Buavita Jus Jambu,penstabil
+T0397,Minuman Jus,Buavita Jus Jambu,pewarna makanan
+T0398,Minuman Jus,Jungle Juice Apel,konsentrat sari buah apel
+T0398,Minuman Jus,Jungle Juice Apel,air
+T0398,Minuman Jus,Jungle Juice Apel,tanpa pengawet
+T0398,Minuman Jus,Jungle Juice Apel,pewarna makanan
+T0398,Minuman Jus,Jungle Juice Apel,tanpa gula tambahan
+T0399,Minuman Sari Buah,Pulpy Orange Original,air
+T0399,Minuman Sari Buah,Pulpy Orange Original,gula
+T0399,Minuman Sari Buah,Pulpy Orange Original,bulir jeruk
+T0399,Minuman Sari Buah,Pulpy Orange Original,konsentrat jeruk
+T0399,Minuman Sari Buah,Pulpy Orange Original,pengatur keasaman
+T0399,Minuman Sari Buah,Pulpy Orange Original,perisa
+T0399,Minuman Sari Buah,Pulpy Orange Original,vitamin
+T0400,Minuman Isotonik,You C 1000 Lemon,air
+T0400,Minuman Isotonik,You C 1000 Lemon,gula
+T0400,Minuman Isotonik,You C 1000 Lemon,fruktosa
+T0400,Minuman Isotonik,You C 1000 Lemon,sari buah lemon
+T0400,Minuman Isotonik,You C 1000 Lemon,vitamin
+T0400,Minuman Isotonik,You C 1000 Lemon,perisa
+T0401,Minuman Herbal,Larutan Cap Kaki Tiga,air
+T0401,Minuman Herbal,Larutan Cap Kaki Tiga,gypsum fibrosum
+T0401,Minuman Herbal,Larutan Cap Kaki Tiga,galcareum vitrum
+T0401,Minuman Herbal,Larutan Cap Kaki Tiga,tanpa pengawet
+T0402,Minuman Herbal,Adem Sari Serbuk,ekstrak jeruk nipis
+T0402,Minuman Herbal,Adem Sari Serbuk,ekstrak alyxia stellata
+T0402,Minuman Herbal,Adem Sari Serbuk,ekstrak kayu manis
+T0402,Minuman Herbal,Adem Sari Serbuk,gula
+T0402,Minuman Herbal,Adem Sari Serbuk,pengatur keasaman
+T0402,Minuman Herbal,Adem Sari Serbuk,vitamin
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,gula
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,pengatur keasaman
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,taurin
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,kafein
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,vitamin
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,ekstrak ginseng
+T0403,Minuman Energi,Kuku Bima Ener-G Serbuk,pemanis buatan
+T0404,Sirup,Freiss Indofood Syrup Jeruk,gula
+T0404,Sirup,Freiss Indofood Syrup Jeruk,air
+T0404,Sirup,Freiss Indofood Syrup Jeruk,konsentrat jeruk
+T0404,Sirup,Freiss Indofood Syrup Jeruk,pengatur keasaman
+T0404,Sirup,Freiss Indofood Syrup Jeruk,perisa
+T0404,Sirup,Freiss Indofood Syrup Jeruk,natrium benzoat
+T0404,Sirup,Freiss Indofood Syrup Jeruk,pewarna makanan
+T0405,Sirup,Marjan Boundoin Syrup Rose,gula
+T0405,Sirup,Marjan Boundoin Syrup Rose,air
+T0405,Sirup,Marjan Boundoin Syrup Rose,pengatur keasaman
+T0405,Sirup,Marjan Boundoin Syrup Rose,perisa
+T0405,Sirup,Marjan Boundoin Syrup Rose,natrium benzoat
+T0405,Sirup,Marjan Boundoin Syrup Rose,pewarna makanan
+T0406,Sereal,Koko Krunch Chocolate Cereal,tepung gandum
+T0406,Sereal,Koko Krunch Chocolate Cereal,gula
+T0406,Sereal,Koko Krunch Chocolate Cereal,bubuk kakao
+T0406,Sereal,Koko Krunch Chocolate Cereal,ekstrak malt
+T0406,Sereal,Koko Krunch Chocolate Cereal,minyak nabati
+T0406,Sereal,Koko Krunch Chocolate Cereal,garam
+T0406,Sereal,Koko Krunch Chocolate Cereal,mineral
+T0406,Sereal,Koko Krunch Chocolate Cereal,vitamin
+T0407,Sereal,Simba Choco Chips Cereal,tepung terigu
+T0407,Sereal,Simba Choco Chips Cereal,gula
+T0407,Sereal,Simba Choco Chips Cereal,pati jagung
+T0407,Sereal,Simba Choco Chips Cereal,bubuk kakao
+T0407,Sereal,Simba Choco Chips Cereal,maltodextrin
+T0407,Sereal,Simba Choco Chips Cereal,garam
+T0407,Sereal,Simba Choco Chips Cereal,lesitin kedelai
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,tepung terigu
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,oat
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,gula
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,selai stroberi
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,margarin
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,pengemulsi
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,pengembang
+T0408,Sereal,Oatbits Oat Biscuits Strawberry,perisa
+T0409,Oatmeal,Quaker Instant Oatmeal,100 oat utuh
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,gula
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,padatan susu
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,lemak kakao
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,kakao massa
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,minyak nabati
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,lesitin kedelai
+T0410,Cokelat,Cadbury Dairy Milk Chocolate,perisa
+T0411,Permen,Relaxa Permen Wangi Barley,gula
+T0411,Permen,Relaxa Permen Wangi Barley,sirup glukosa
+T0411,Permen,Relaxa Permen Wangi Barley,ekstrak barley
+T0411,Permen,Relaxa Permen Wangi Barley,perisa
+T0411,Permen,Relaxa Permen Wangi Barley,pewarna makanan
+T0412,Permen,Kopiko Candy Cafe Mocha,gula
+T0412,Permen,Kopiko Candy Cafe Mocha,sirup glukosa
+T0412,Permen,Kopiko Candy Cafe Mocha,minyak nabati
+T0412,Permen,Kopiko Candy Cafe Mocha,ekstrak kopi
+T0412,Permen,Kopiko Candy Cafe Mocha,susu bubuk
+T0412,Permen,Kopiko Candy Cafe Mocha,garam
+T0412,Permen,Kopiko Candy Cafe Mocha,lesitin kedelai
+T0412,Permen,Kopiko Candy Cafe Mocha,perisa
+T0413,Permen,Foxs Crystal Clear Berries,gula
+T0413,Permen,Foxs Crystal Clear Berries,sirup glukosa
+T0413,Permen,Foxs Crystal Clear Berries,pengatur keasaman
+T0413,Permen,Foxs Crystal Clear Berries,perisa
+T0413,Permen,Foxs Crystal Clear Berries,pewarna makanan
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,gula
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,bubuk kakao
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,karagenan
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,konnyaku bubuk
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,susu bubuk
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,serat pangan
+T0414,Agar-Agar,Nutrijell Rasa Cokelat,vitamin
+T0415,Agar-Agar,Nutrijell Rasa Mangga,gula
+T0415,Agar-Agar,Nutrijell Rasa Mangga,karagenan
+T0415,Agar-Agar,Nutrijell Rasa Mangga,konnyaku bubuk
+T0415,Agar-Agar,Nutrijell Rasa Mangga,pengatur keasaman
+T0415,Agar-Agar,Nutrijell Rasa Mangga,serat pangan
+T0415,Agar-Agar,Nutrijell Rasa Mangga,perisa
+T0415,Agar-Agar,Nutrijell Rasa Mangga,vitamin
+T0415,Agar-Agar,Nutrijell Rasa Mangga,pewarna makanan
+T0416,Saus Sambal,Sasa Sambal Bangkok,gula
+T0416,Saus Sambal,Sasa Sambal Bangkok,cabai
+T0416,Saus Sambal,Sasa Sambal Bangkok,bawang putih
+T0416,Saus Sambal,Sasa Sambal Bangkok,air
+T0416,Saus Sambal,Sasa Sambal Bangkok,garam
+T0416,Saus Sambal,Sasa Sambal Bangkok,pati modifikasi
+T0416,Saus Sambal,Sasa Sambal Bangkok,pengatur keasaman
+T0416,Saus Sambal,Sasa Sambal Bangkok,natrium benzoat
+T0417,Kecap Manis,Kecap Manis Nasional,gula
+T0417,Kecap Manis,Kecap Manis Nasional,air
+T0417,Kecap Manis,Kecap Manis Nasional,kedelai
+T0417,Kecap Manis,Kecap Manis Nasional,garam
+T0417,Kecap Manis,Kecap Manis Nasional,natrium benzoat
+T0418,Kecap Asin,Kecap Asin Nasional,air
+T0418,Kecap Asin,Kecap Asin Nasional,kedelai
+T0418,Kecap Asin,Kecap Asin Nasional,gandum
+T0418,Kecap Asin,Kecap Asin Nasional,garam
+T0418,Kecap Asin,Kecap Asin Nasional,gula
+T0418,Kecap Asin,Kecap Asin Nasional,natrium benzoat
+T0418,Kecap Asin,Kecap Asin Nasional,msg
+T0419,Saus Tiram,Sasa Saus Tiram,air
+T0419,Saus Tiram,Sasa Saus Tiram,gula
+T0419,Saus Tiram,Sasa Saus Tiram,ekstrak tiram
+T0419,Saus Tiram,Sasa Saus Tiram,garam
+T0419,Saus Tiram,Sasa Saus Tiram,pati modifikasi
+T0419,Saus Tiram,Sasa Saus Tiram,msg
+T0419,Saus Tiram,Sasa Saus Tiram,natrium benzoat
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,cabai
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,air
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,gula
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,garam
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,pati modifikasi
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,bawang putih
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,pengatur keasaman
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,msg
+T0420,Saus Cabai,Indofood Saus Ekstra Pedas,natrium benzoat
+T0421,Kecap Manis,Abc Kecap Manis Pouch,gula
+T0421,Kecap Manis,Abc Kecap Manis Pouch,sari komposisi kedelai
+T0421,Kecap Manis,Abc Kecap Manis Pouch,air
+T0421,Kecap Manis,Abc Kecap Manis Pouch,garam
+T0421,Kecap Manis,Abc Kecap Manis Pouch,natrium benzoat
+T0422,Minuman Soda,Fanta Rasa Jeruk,air
+T0422,Minuman Soda,Fanta Rasa Jeruk,gula
+T0422,Minuman Soda,Fanta Rasa Jeruk,pengatur keasaman
+T0422,Minuman Soda,Fanta Rasa Jeruk,perisa
+T0422,Minuman Soda,Fanta Rasa Jeruk,natrium benzoat
+T0422,Minuman Soda,Fanta Rasa Jeruk,pewarna makanan
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,air
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,gula
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,pewarna makanan
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,pengatur keasaman
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,perisa
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,natrium benzoat
+T0423,Minuman Soda,Coca-Cola Rasa Vanilla,kafein
+T0424,Minuman Soda,Sprite Zero Sugar,air
+T0424,Minuman Soda,Sprite Zero Sugar,pengatur keasaman
+T0424,Minuman Soda,Sprite Zero Sugar,aspartam
+T0424,Minuman Soda,Sprite Zero Sugar,acesulfame-k
+T0424,Minuman Soda,Sprite Zero Sugar,natrium benzoat
+T0424,Minuman Soda,Sprite Zero Sugar,perisa
+T0425,Minuman Soda,Big Cola Kola,air
+T0425,Minuman Soda,Big Cola Kola,gula
+T0425,Minuman Soda,Big Cola Kola,pewarna makanan
+T0425,Minuman Soda,Big Cola Kola,pengatur keasaman
+T0425,Minuman Soda,Big Cola Kola,natrium benzoat
+T0425,Minuman Soda,Big Cola Kola,perisa
+T0426,Saus Tomat,Sasa Saus Tomat,air
+T0426,Saus Tomat,Sasa Saus Tomat,pasta tomat
+T0426,Saus Tomat,Sasa Saus Tomat,gula
+T0426,Saus Tomat,Sasa Saus Tomat,garam
+T0426,Saus Tomat,Sasa Saus Tomat,pati modifikasi
+T0426,Saus Tomat,Sasa Saus Tomat,pengatur keasaman
+T0426,Saus Tomat,Sasa Saus Tomat,natrium benzoat
+T0427,Sirup,Sirup Sunquick Orange,gula
+T0427,Sirup,Sirup Sunquick Orange,konsentrat jeruk
+T0427,Sirup,Sirup Sunquick Orange,air
+T0427,Sirup,Sirup Sunquick Orange,pengatur keasaman
+T0427,Sirup,Sirup Sunquick Orange,perisa
+T0427,Sirup,Sirup Sunquick Orange,vitamin
+T0427,Sirup,Sirup Sunquick Orange,natrium benzoat
+T0427,Sirup,Sirup Sunquick Orange,pewarna makanan
+T0428,Sirup,Sirup Marjan Squash Mangga,air
+T0428,Sirup,Sirup Marjan Squash Mangga,gula
+T0428,Sirup,Sirup Marjan Squash Mangga,konsentrat mangga
+T0428,Sirup,Sirup Marjan Squash Mangga,pengatur keasaman
+T0428,Sirup,Sirup Marjan Squash Mangga,perisa
+T0428,Sirup,Sirup Marjan Squash Mangga,natrium benzoat
+T0428,Sirup,Sirup Marjan Squash Mangga,pewarna makanan
+T0429,Minuman Jus,Country Choice Jus Apel,air
+T0429,Minuman Jus,Country Choice Jus Apel,konsentrat apel
+T0429,Minuman Jus,Country Choice Jus Apel,gula
+T0429,Minuman Jus,Country Choice Jus Apel,pengatur keasaman
+T0429,Minuman Jus,Country Choice Jus Apel,vitamin
+T0429,Minuman Jus,Country Choice Jus Apel,natrium benzoat
+T0429,Minuman Jus,Country Choice Jus Apel,perisa
+T0430,Minuman Perisa,Fanta Rasa Coco Pandan,air
+T0430,Minuman Perisa,Fanta Rasa Coco Pandan,gula
+T0430,Minuman Perisa,Fanta Rasa Coco Pandan,pengatur keasaman
+T0430,Minuman Perisa,Fanta Rasa Coco Pandan,perisa
+T0430,Minuman Perisa,Fanta Rasa Coco Pandan,natrium benzoat
+T0430,Minuman Perisa,Fanta Rasa Coco Pandan,pewarna makanan
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,cabai
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,minyak nabati
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,bumbu rendang
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,gula
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,garam
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,pati modifikasi
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,msg
+T0431,Sambal Tradisional,Sambal Abc Nusantara Rendang,natrium benzoat
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,cabai
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,air
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,gula
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,minyak nabati
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,garam
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,bawang merah
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,pati modifikasi
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,msg
+T0432,Sambal Tradisional,Sambal Indofood Pedas Dower,natrium benzoat
+T0433,Minuman Perisa,Sari Puspa Jeruk,air
+T0433,Minuman Perisa,Sari Puspa Jeruk,gula
+T0433,Minuman Perisa,Sari Puspa Jeruk,ekstrak jeruk
+T0433,Minuman Perisa,Sari Puspa Jeruk,pengatur keasaman
+T0433,Minuman Perisa,Sari Puspa Jeruk,vitamin
+T0433,Minuman Perisa,Sari Puspa Jeruk,pemanis buatan
+T0433,Minuman Perisa,Sari Puspa Jeruk,natrium benzoat
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,air
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,gula
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,fruktosa
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,pengatur keasaman
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,garam
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,kalium klorida
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,vitamin
+T0434,Minuman Isotonik,Mizone Rasa Cranberry,natrium benzoat
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,air
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,nata de coco
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,gula
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,fruktosa
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,pengatur keasaman
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,perisa
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,natrium benzoat
+T0435,Jelly Drink,Mogu Mogu Nata De Coco Strawberry,pewarna makanan
+T0436,Saus Sambal,Sasa Sambal Seafood,cabai
+T0436,Saus Sambal,Sasa Sambal Seafood,air
+T0436,Saus Sambal,Sasa Sambal Seafood,gula
+T0436,Saus Sambal,Sasa Sambal Seafood,bawang putih
+T0436,Saus Sambal,Sasa Sambal Seafood,garam
+T0436,Saus Sambal,Sasa Sambal Seafood,pati modifikasi
+T0436,Saus Sambal,Sasa Sambal Seafood,ekstrak udang
+T0436,Saus Sambal,Sasa Sambal Seafood,msg
+T0436,Saus Sambal,Sasa Sambal Seafood,natrium benzoat
+T0437,Saus Sambal,Sasa Sambal Jawa,cabai
+T0437,Saus Sambal,Sasa Sambal Jawa,air
+T0437,Saus Sambal,Sasa Sambal Jawa,gula merah
+T0437,Saus Sambal,Sasa Sambal Jawa,gula
+T0437,Saus Sambal,Sasa Sambal Jawa,garam
+T0437,Saus Sambal,Sasa Sambal Jawa,bawang merah
+T0437,Saus Sambal,Sasa Sambal Jawa,pati modifikasi
+T0437,Saus Sambal,Sasa Sambal Jawa,pengatur keasaman
+T0437,Saus Sambal,Sasa Sambal Jawa,natrium benzoat
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,air
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,gula
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,kopi instan
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,susu bubuk skim
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,krimer nabati
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,pengemulsi
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,perisa
+T0438,Minuman Kopi,Good Day Coffee Freeze Mochaccino,natrium benzoat
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,air
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,susu sapi
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,gula
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,kopi instan
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,krimer nabati
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,pengemulsi
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,pengatur keasaman
+T0439,Minuman Kopi,Kopi Tora Cafe Milky Latte,natrium benzoat
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,tepung terigu
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,air
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,gula
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,mentega
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,ragi
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,garam
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,lemak roti
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,pengemulsi
+T0440,Roti Tawar,Sari Roti Tawar Double Soft,kalsium propionat
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,tepung terigu
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,cokelat
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,selai srikaya
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,gula
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,margarin
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,ragi
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,garam
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,pengemulsi
+T0441,Roti Sobek,Myroti Roti Sobek Cokelat Srikaya,kalsium propionat
+T0442,Roti Pita,Sari Roti Pita Bread,tepung terigu
+T0442,Roti Pita,Sari Roti Pita Bread,air
+T0442,Roti Pita,Sari Roti Pita Bread,gula
+T0442,Roti Pita,Sari Roti Pita Bread,margarin
+T0442,Roti Pita,Sari Roti Pita Bread,ragi
+T0442,Roti Pita,Sari Roti Pita Bread,garam
+T0442,Roti Pita,Sari Roti Pita Bread,pengemulsi
+T0442,Roti Pita,Sari Roti Pita Bread,kalsium propionat
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,tepung terigu
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,tepung gandum
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,air
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,gula
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,minyak nabati
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,ragi
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,garam
+T0443,Roti Tawar,Sari Roti Tawar Gandum Spesial,kalsium propionat
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,tepung terigu
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,cokelat
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,gula
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,margarin
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,telur
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,ragi
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,air
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,pengemulsi
+T0444,Roti Manis,Sharon Roti Manis Cokelat Melts,kalsium propionat
+T0445,Roti Kasur,Sharon Roti Kasur Keju,tepung terigu
+T0445,Roti Kasur,Sharon Roti Kasur Keju,air
+T0445,Roti Kasur,Sharon Roti Kasur Keju,gula
+T0445,Roti Kasur,Sharon Roti Kasur Keju,margarin
+T0445,Roti Kasur,Sharon Roti Kasur Keju,serpihan keju
+T0445,Roti Kasur,Sharon Roti Kasur Keju,ragi
+T0445,Roti Kasur,Sharon Roti Kasur Keju,garam
+T0445,Roti Kasur,Sharon Roti Kasur Keju,pengemulsi
+T0445,Roti Kasur,Sharon Roti Kasur Keju,kalsium propionat
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,tepung terigu
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,gula
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,margarin
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,air
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,ragi
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,garam
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,pengemulsi
+T0446,Roti Sisir,Myroti Roti Sisir Margarin Manis,kalsium propionat
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,tepung terigu
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,krim keju
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,gula
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,margarin
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,air
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,ragi
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,garam
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,pengemulsi
+T0447,Roti Manis,Sari Roti Roti Isi Krim Keju,kalsium propionat
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,tepung terigu
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,cokelat
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,keju olahan
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,gula
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,margarin
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,ragi
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,garam
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,pengemulsi
+T0448,Roti Sobek,Sari Roti Roti Sobek Isi Cokelat Keju,kalsium propionat
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,tepung terigu
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,air
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,gula
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,mentega putih
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,ragi
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,garam
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,pengemulsi
+T0449,Roti Tawar,Sharon Roti Tawar Kupas Putih,kalsium propionat
+T0450,Mie Instan,Indomie Goreng Aceh,tepung terigu
+T0450,Mie Instan,Indomie Goreng Aceh,minyak nabati
+T0450,Mie Instan,Indomie Goreng Aceh,bumbu khas aceh
+T0450,Mie Instan,Indomie Goreng Aceh,cabai
+T0450,Mie Instan,Indomie Goreng Aceh,msg
+T0450,Mie Instan,Indomie Goreng Aceh,gula
+T0450,Mie Instan,Indomie Goreng Aceh,garam
+T0450,Mie Instan,Indomie Goreng Aceh,pewarna makanan
+T0451,Mie Instan,Supermi Rasa Kaldu Ayam,tepung terigu
+T0451,Mie Instan,Supermi Rasa Kaldu Ayam,minyak nabati
+T0451,Mie Instan,Supermi Rasa Kaldu Ayam,garam
+T0451,Mie Instan,Supermi Rasa Kaldu Ayam,msg
+T0451,Mie Instan,Supermi Rasa Kaldu Ayam,bubuk kaldu ayam
+T0451,Mie Instan,Supermi Rasa Kaldu Ayam,bawang putih
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,tepung terigu
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,minyak nabati
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,garam
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,tepung tapioka
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,msg
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,bumbu rasa bakso
+T0452,Mie Instan,Sarimi Isi 2 Baso Sapi,sayuran kering
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,tepung terigu
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,minyak nabati
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,garam
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,bumbu ayam bakar
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,jeruk limau
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,msg
+T0453,Mie Instan,Mie Sedaap Goreng Ayam Bakar Limau,sambal cobek
+T0454,Mie Instan,Mie Sedaap Soto Rasa Asli,tepung terigu
+T0454,Mie Instan,Mie Sedaap Soto Rasa Asli,minyak nabati
+T0454,Mie Instan,Mie Sedaap Soto Rasa Asli,garam
+T0454,Mie Instan,Mie Sedaap Soto Rasa Asli,bumbu soto
+T0454,Mie Instan,Mie Sedaap Soto Rasa Asli,serpihan bawang goreng
+T0454,Mie Instan,Mie Sedaap Soto Rasa Asli,msg
+T0455,Mie Instan,Indomie Goreng Sambal Matah,tepung terigu
+T0455,Mie Instan,Indomie Goreng Sambal Matah,minyak nabati
+T0455,Mie Instan,Indomie Goreng Sambal Matah,bumbu sambal matah
+T0455,Mie Instan,Indomie Goreng Sambal Matah,serai
+T0455,Mie Instan,Indomie Goreng Sambal Matah,bawang merah
+T0455,Mie Instan,Indomie Goreng Sambal Matah,msg
+T0455,Mie Instan,Indomie Goreng Sambal Matah,gula
+T0456,Mie Instan,Indomie Kuah Soto Mie,tepung terigu
+T0456,Mie Instan,Indomie Kuah Soto Mie,minyak nabati
+T0456,Mie Instan,Indomie Kuah Soto Mie,garam
+T0456,Mie Instan,Indomie Kuah Soto Mie,bumbu soto
+T0456,Mie Instan,Indomie Kuah Soto Mie,cabai
+T0456,Mie Instan,Indomie Kuah Soto Mie,minyak soto
+T0456,Mie Instan,Indomie Kuah Soto Mie,msg
+T0457,Mie Instan,Mie Sedaap Goreng Korean Spicy Chicken,tepung terigu
+T0457,Mie Instan,Mie Sedaap Goreng Korean Spicy Chicken,minyak nabati
+T0457,Mie Instan,Mie Sedaap Goreng Korean Spicy Chicken,bumbu ayam pedas korea
+T0457,Mie Instan,Mie Sedaap Goreng Korean Spicy Chicken,cabai
+T0457,Mie Instan,Mie Sedaap Goreng Korean Spicy Chicken,msg
+T0457,Mie Instan,Mie Sedaap Goreng Korean Spicy Chicken,gula
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,tepung terigu
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,minyak nabati
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,garam
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,sayuran kering
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,msg
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,bubuk ayam
+T0458,Mie Instan,Sarimi Gelas Rasa Ayam Bawang,bawang merah
+T0459,Mie Instan,Indomie Rasa Coto Makassar,tepung terigu
+T0459,Mie Instan,Indomie Rasa Coto Makassar,minyak nabati
+T0459,Mie Instan,Indomie Rasa Coto Makassar,bumbu coto makassar
+T0459,Mie Instan,Indomie Rasa Coto Makassar,bubuk kacang
+T0459,Mie Instan,Indomie Rasa Coto Makassar,msg
+T0459,Mie Instan,Indomie Rasa Coto Makassar,garam
+T0459,Mie Instan,Indomie Rasa Coto Makassar,gula
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,tepung terigu
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,minyak nabati
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,bubuk kari laksa
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,krimer nabati
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,ketumbar
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,msg
+T0460,Mie Instan,Mie Sedaap Curry Spicy Laksa,gula
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,tepung terigu
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,minyak nabati
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,bumbu rica-rica
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,jahe
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,serai
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,cabai
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,msg
+T0461,Mie Instan,Indomie Goreng Sambal Rica-Rica,garam
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,tepung terigu
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,bubuk bayam
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,minyak nabati
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,wortel kering
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,kol kering
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,garam
+T0462,Mie Instan,Supermi Nutrimi Rasa Sup Sayuran,msg
+T0463,Mie Instan,Mie Sedaap Cheese Buldak,tepung terigu
+T0463,Mie Instan,Mie Sedaap Cheese Buldak,minyak nabati
+T0463,Mie Instan,Mie Sedaap Cheese Buldak,bubuk keju
+T0463,Mie Instan,Mie Sedaap Cheese Buldak,bumbu ayam buldak
+T0463,Mie Instan,Mie Sedaap Cheese Buldak,msg
+T0463,Mie Instan,Mie Sedaap Cheese Buldak,pengental
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,tepung terigu
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,minyak nabati
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,bumbu soto lamongan
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,bubuk koya
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,garam
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,gula
+T0464,Mie Instan,Indomie Rasa Soto Lamongan,msg
+T0465,Snack Kentang,Pringles Potato Chips Bbq,kentang kering
+T0465,Snack Kentang,Pringles Potato Chips Bbq,minyak nabati
+T0465,Snack Kentang,Pringles Potato Chips Bbq,pati jagung
+T0465,Snack Kentang,Pringles Potato Chips Bbq,bumbu rasa barbeku
+T0465,Snack Kentang,Pringles Potato Chips Bbq,msg
+T0465,Snack Kentang,Pringles Potato Chips Bbq,garam
+T0466,Snack Kentang,Pringles Cheesy Cheese,kentang kering
+T0466,Snack Kentang,Pringles Cheesy Cheese,minyak nabati
+T0466,Snack Kentang,Pringles Cheesy Cheese,bubuk keju
+T0466,Snack Kentang,Pringles Cheesy Cheese,whey bubuk
+T0466,Snack Kentang,Pringles Cheesy Cheese,pengemulsi
+T0466,Snack Kentang,Pringles Cheesy Cheese,garam
+T0466,Snack Kentang,Pringles Cheesy Cheese,msg
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,jagung
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,minyak kelapa sawit
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,bumbu balado
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,cabai
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,garam
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,susu bubuk
+T0467,Snack Jagung,Chiki Balls Rasa Sambal Balado,msg
+T0468,Snack Jagung,Chiki Twist Rasa Ayam Panggang,jagung
+T0468,Snack Jagung,Chiki Twist Rasa Ayam Panggang,minyak kelapa sawit
+T0468,Snack Jagung,Chiki Twist Rasa Ayam Panggang,bumbu rasa ayam panggang
+T0468,Snack Jagung,Chiki Twist Rasa Ayam Panggang,gula
+T0468,Snack Jagung,Chiki Twist Rasa Ayam Panggang,garam
+T0468,Snack Jagung,Chiki Twist Rasa Ayam Panggang,msg
+T0469,Snack Jagung,Chiki Puff Rasa Keju,jagung
+T0469,Snack Jagung,Chiki Puff Rasa Keju,gula
+T0469,Snack Jagung,Chiki Puff Rasa Keju,minyak kelapa sawit
+T0469,Snack Jagung,Chiki Puff Rasa Keju,keju bubuk
+T0469,Snack Jagung,Chiki Puff Rasa Keju,susu bubuk
+T0469,Snack Jagung,Chiki Puff Rasa Keju,pengemulsi
+T0470,Snack Singkong,Kusuka Keripik Singkong Barbeque,singkong
+T0470,Snack Singkong,Kusuka Keripik Singkong Barbeque,minyak kelapa sawit
+T0470,Snack Singkong,Kusuka Keripik Singkong Barbeque,bumbu barbeku
+T0470,Snack Singkong,Kusuka Keripik Singkong Barbeque,garam
+T0470,Snack Singkong,Kusuka Keripik Singkong Barbeque,gula
+T0470,Snack Singkong,Kusuka Keripik Singkong Barbeque,msg
+T0471,Snack Singkong,Kusuka Keripik Singkong Rumput Laut,singkong
+T0471,Snack Singkong,Kusuka Keripik Singkong Rumput Laut,minyak kelapa sawit
+T0471,Snack Singkong,Kusuka Keripik Singkong Rumput Laut,serpihan rumput laut
+T0471,Snack Singkong,Kusuka Keripik Singkong Rumput Laut,gula
+T0471,Snack Singkong,Kusuka Keripik Singkong Rumput Laut,garam
+T0471,Snack Singkong,Kusuka Keripik Singkong Rumput Laut,msg
+T0472,Snack Singkong,Qtela Keripik Singkong Barbeque,singkong
+T0472,Snack Singkong,Qtela Keripik Singkong Barbeque,minyak kelapa sawit
+T0472,Snack Singkong,Qtela Keripik Singkong Barbeque,bumbu barbeku
+T0472,Snack Singkong,Qtela Keripik Singkong Barbeque,garam
+T0472,Snack Singkong,Qtela Keripik Singkong Barbeque,msg
+T0473,Snack Singkong,Qtela Keripik Singkong Daun Jeruk,singkong
+T0473,Snack Singkong,Qtela Keripik Singkong Daun Jeruk,minyak kelapa sawit
+T0473,Snack Singkong,Qtela Keripik Singkong Daun Jeruk,daun jeruk kering
+T0473,Snack Singkong,Qtela Keripik Singkong Daun Jeruk,bumbu spesial
+T0473,Snack Singkong,Qtela Keripik Singkong Daun Jeruk,garam
+T0473,Snack Singkong,Qtela Keripik Singkong Daun Jeruk,msg
+T0474,Snack Ubi,Qtela Keripik Ubi Manis,ubi manis
+T0474,Snack Ubi,Qtela Keripik Ubi Manis,minyak kelapa sawit
+T0474,Snack Ubi,Qtela Keripik Ubi Manis,margarin
+T0474,Snack Ubi,Qtela Keripik Ubi Manis,gula
+T0474,Snack Ubi,Qtela Keripik Ubi Manis,garam
+T0475,Snack Rumput Laut,Tao Kae Noi Seaweed Spicy,rumput laut
+T0475,Snack Rumput Laut,Tao Kae Noi Seaweed Spicy,minyak dedak padi
+T0475,Snack Rumput Laut,Tao Kae Noi Seaweed Spicy,cabai
+T0475,Snack Rumput Laut,Tao Kae Noi Seaweed Spicy,garam
+T0475,Snack Rumput Laut,Tao Kae Noi Seaweed Spicy,disodium inosinat
+T0476,Snack Rumput Laut,Mamasuka Rumput Laut Rasa Pedas,rumput laut
+T0476,Snack Rumput Laut,Mamasuka Rumput Laut Rasa Pedas,minyak jagung
+T0476,Snack Rumput Laut,Mamasuka Rumput Laut Rasa Pedas,minyak wijen
+T0476,Snack Rumput Laut,Mamasuka Rumput Laut Rasa Pedas,cabai
+T0476,Snack Rumput Laut,Mamasuka Rumput Laut Rasa Pedas,garam
+T0476,Snack Rumput Laut,Mamasuka Rumput Laut Rasa Pedas,msg
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,tepung terigu
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,gula
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,minyak nabati
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,bubuk kakao
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,fruktosa
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,pati jagung
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,garam
+T0477,Biskuit,Oreo Sandwich Cookies Vanilla,lesitin kedelai
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,tepung terigu
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,gula ekstra
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,minyak nabati
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,bubuk kakao
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,pati jagung
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,garam
+T0478,Biskuit,Oreo Sandwich Cookies Double Stuf,lesitin kedelai
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,tepung terigu
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,minyak nabati
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,keju bubuk
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,gula
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,fruktosa
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,garam
+T0479,Biskuit,Ritz Cheese Crackers Sandwich,lesitin kedelai
+T0480,Wafer,Nissin Wafer Milk,tepung terigu
+T0480,Wafer,Nissin Wafer Milk,gula
+T0480,Wafer,Nissin Wafer Milk,minyak nabati
+T0480,Wafer,Nissin Wafer Milk,susu bubuk
+T0480,Wafer,Nissin Wafer Milk,pati jagung
+T0480,Wafer,Nissin Wafer Milk,garam
+T0480,Wafer,Nissin Wafer Milk,lesitin kedelai
+T0481,Wafer,Tango Wafer Strawberry,tepung terigu
+T0481,Wafer,Tango Wafer Strawberry,gula
+T0481,Wafer,Tango Wafer Strawberry,minyak nabati
+T0481,Wafer,Tango Wafer Strawberry,susu bubuk
+T0481,Wafer,Tango Wafer Strawberry,perisa
+T0481,Wafer,Tango Wafer Strawberry,garam
+T0481,Wafer,Tango Wafer Strawberry,lesitin kedelai
+T0482,Wafer,Tango Wafer Bubblegum,tepung terigu
+T0482,Wafer,Tango Wafer Bubblegum,gula
+T0482,Wafer,Tango Wafer Bubblegum,minyak nabati
+T0482,Wafer,Tango Wafer Bubblegum,susu bubuk
+T0482,Wafer,Tango Wafer Bubblegum,perisa
+T0482,Wafer,Tango Wafer Bubblegum,lesitin kedelai
+T0483,Wafer,Wafello Caramel Blast,tepung terigu
+T0483,Wafer,Wafello Caramel Blast,gula
+T0483,Wafer,Wafello Caramel Blast,minyak nabati
+T0483,Wafer,Wafello Caramel Blast,pewarna makanan
+T0483,Wafer,Wafello Caramel Blast,whey bubuk
+T0483,Wafer,Wafello Caramel Blast,garam
+T0483,Wafer,Wafello Caramel Blast,lesitin kedelai
+T0484,Biskuit,Slai O Lai Blueberry,tepung terigu
+T0484,Biskuit,Slai O Lai Blueberry,gula
+T0484,Biskuit,Slai O Lai Blueberry,selai blueberry
+T0484,Biskuit,Slai O Lai Blueberry,minyak nabati
+T0484,Biskuit,Slai O Lai Blueberry,susu bubuk
+T0484,Biskuit,Slai O Lai Blueberry,garam
+T0484,Biskuit,Slai O Lai Blueberry,pengemulsi
+T0484,Biskuit,Slai O Lai Blueberry,pengatur keasaman
+T0485,Biskuit,Good Time Double Choco Cookies,tepung terigu
+T0485,Biskuit,Good Time Double Choco Cookies,choco chips ekstra
+T0485,Biskuit,Good Time Double Choco Cookies,gula
+T0485,Biskuit,Good Time Double Choco Cookies,margarin
+T0485,Biskuit,Good Time Double Choco Cookies,bubuk kakao
+T0485,Biskuit,Good Time Double Choco Cookies,telur
+T0485,Biskuit,Good Time Double Choco Cookies,lesitin kedelai
+T0486,Biskuit,Roma Biscuit Susu Cream,tepung terigu
+T0486,Biskuit,Roma Biscuit Susu Cream,gula
+T0486,Biskuit,Roma Biscuit Susu Cream,minyak nabati
+T0486,Biskuit,Roma Biscuit Susu Cream,krim susu
+T0486,Biskuit,Roma Biscuit Susu Cream,susu bubuk
+T0486,Biskuit,Roma Biscuit Susu Cream,tepung tapioka
+T0486,Biskuit,Roma Biscuit Susu Cream,garam
+T0486,Biskuit,Roma Biscuit Susu Cream,pengemulsi
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,susu bubuk full cream
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,gula
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,susu bubuk skim
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,krimer nabati
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,maltodextrin
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,mineral
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,vitamin
+T0487,Susu Bubuk,Dancow Fortigro Vanilla,perisa
+T0488,Susu Bubuk,Milo Activ-Go Uht,air
+T0488,Susu Bubuk,Milo Activ-Go Uht,ekstrak malt
+T0488,Susu Bubuk,Milo Activ-Go Uht,susu sapi
+T0488,Susu Bubuk,Milo Activ-Go Uht,gula
+T0488,Susu Bubuk,Milo Activ-Go Uht,bubuk kakao
+T0488,Susu Bubuk,Milo Activ-Go Uht,lemak susu
+T0488,Susu Bubuk,Milo Activ-Go Uht,mineral
+T0488,Susu Bubuk,Milo Activ-Go Uht,vitamin
+T0488,Susu Bubuk,Milo Activ-Go Uht,pengemulsi
+T0489,Susu Cair,Bear Brand Gold White Tea,susu sapi
+T0489,Susu Cair,Bear Brand Gold White Tea,ekstrak teh putih
+T0489,Susu Cair,Bear Brand Gold White Tea,gula
+T0489,Susu Cair,Bear Brand Gold White Tea,maltodextrin
+T0489,Susu Cair,Bear Brand Gold White Tea,vitamin
+T0489,Susu Cair,Bear Brand Gold White Tea,mineral
+T0490,Susu Uht,Indomilk Kids Vanilla,susu sapi
+T0490,Susu Uht,Indomilk Kids Vanilla,air
+T0490,Susu Uht,Indomilk Kids Vanilla,gula
+T0490,Susu Uht,Indomilk Kids Vanilla,susu bubuk skim
+T0490,Susu Uht,Indomilk Kids Vanilla,lemak susu
+T0490,Susu Uht,Indomilk Kids Vanilla,penstabil
+T0490,Susu Uht,Indomilk Kids Vanilla,vitamin
+T0490,Susu Uht,Indomilk Kids Vanilla,perisa
+T0491,Susu Uht,Frisian Flag Milky Stroberi,susu sapi
+T0491,Susu Uht,Frisian Flag Milky Stroberi,air
+T0491,Susu Uht,Frisian Flag Milky Stroberi,gula
+T0491,Susu Uht,Frisian Flag Milky Stroberi,susu bubuk skim
+T0491,Susu Uht,Frisian Flag Milky Stroberi,penstabil
+T0491,Susu Uht,Frisian Flag Milky Stroberi,pengemulsi
+T0491,Susu Uht,Frisian Flag Milky Stroberi,perisa
+T0491,Susu Uht,Frisian Flag Milky Stroberi,vitamin
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,susu sapi
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,air
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,gula
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,konsentrat blueberry
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,penstabil
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,kultur yogurt
+T0492,Yogurt,Greenfields Yogurt Drink Blueberry,perisa
+T0493,Yogurt,Kin Bulgarian Yogurt Strawberry,susu sapi
+T0493,Yogurt,Kin Bulgarian Yogurt Strawberry,air
+T0493,Yogurt,Kin Bulgarian Yogurt Strawberry,gula
+T0493,Yogurt,Kin Bulgarian Yogurt Strawberry,konsentrat stroberi
+T0493,Yogurt,Kin Bulgarian Yogurt Strawberry,penstabil
+T0493,Yogurt,Kin Bulgarian Yogurt Strawberry,kultur bakteri bulgaria
+T0494,Es Krim,Walls Paddle Pop Choco Magma,air
+T0494,Es Krim,Walls Paddle Pop Choco Magma,gula
+T0494,Es Krim,Walls Paddle Pop Choco Magma,minyak nabati
+T0494,Es Krim,Walls Paddle Pop Choco Magma,susu bubuk skim
+T0494,Es Krim,Walls Paddle Pop Choco Magma,bubuk kakao
+T0494,Es Krim,Walls Paddle Pop Choco Magma,penstabil
+T0494,Es Krim,Walls Paddle Pop Choco Magma,pengemulsi
+T0495,Es Krim,Aice Mochi Strawberry,air
+T0495,Es Krim,Aice Mochi Strawberry,gula
+T0495,Es Krim,Aice Mochi Strawberry,tepung ketan
+T0495,Es Krim,Aice Mochi Strawberry,sirup glukosa
+T0495,Es Krim,Aice Mochi Strawberry,minyak nabati
+T0495,Es Krim,Aice Mochi Strawberry,pasta stroberi
+T0495,Es Krim,Aice Mochi Strawberry,pengemulsi
+T0495,Es Krim,Aice Mochi Strawberry,penstabil
+T0496,Mentega,Blue Band Serbaguna,minyak nabati
+T0496,Mentega,Blue Band Serbaguna,air
+T0496,Mentega,Blue Band Serbaguna,garam
+T0496,Mentega,Blue Band Serbaguna,pengemulsi
+T0496,Mentega,Blue Band Serbaguna,vitamin
+T0496,Mentega,Blue Band Serbaguna,antioksidan
+T0496,Mentega,Blue Band Serbaguna,pewarna makanan
+T0497,Margarin,Palmia Margarin Serbaguna,minyak nabati
+T0497,Margarin,Palmia Margarin Serbaguna,air
+T0497,Margarin,Palmia Margarin Serbaguna,garam
+T0497,Margarin,Palmia Margarin Serbaguna,pengemulsi
+T0497,Margarin,Palmia Margarin Serbaguna,pewarna makanan
+T0497,Margarin,Palmia Margarin Serbaguna,antioksidan
+T0497,Margarin,Palmia Margarin Serbaguna,vitamin
+T0498,Keju,Kraft Quick Melt Cheese,keju cheddar
+T0498,Keju,Kraft Quick Melt Cheese,air
+T0498,Keju,Kraft Quick Melt Cheese,minyak nabati
+T0498,Keju,Kraft Quick Melt Cheese,pengemulsi
+T0498,Keju,Kraft Quick Melt Cheese,garam
+T0498,Keju,Kraft Quick Melt Cheese,pengatur keasaman
+T0498,Keju,Kraft Quick Melt Cheese,kalsium propionat
+T0499,Keju,Prochiz Gold Cheddar,keju cheddar
+T0499,Keju,Prochiz Gold Cheddar,air
+T0499,Keju,Prochiz Gold Cheddar,padatan susu
+T0499,Keju,Prochiz Gold Cheddar,pengemulsi
+T0499,Keju,Prochiz Gold Cheddar,minyak nabati
+T0499,Keju,Prochiz Gold Cheddar,garam
+T0499,Keju,Prochiz Gold Cheddar,kalsium propionat
